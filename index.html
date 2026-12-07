@@ -1,0 +1,1160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Jesse 张西峤 — 车手、滑雪者、小说作者。赛车、滑雪、美食与两部长篇小说《隐藏的斯库基尔河》《匹兹堡没有海》。">
+<meta property="og:title" content="ZXQ · Jesse 张西峤">
+<meta property="og:description" content="车手 · 滑雪者 · 小说作者">
+<meta property="og:image" content="https://zhangxiqiao.com/assets/bmw.jpg">
+<meta property="og:url" content="https://zhangxiqiao.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2315130f'/%3E%3Ctext x='32' y='42' font-family='Arial Black,Arial' font-weight='900' font-size='24' text-anchor='middle' fill='%23ff4d00'%3EZXQ%3C/text%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ZXQ Full Throttle</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,200;0,6..72,300;1,6..72,200;1,6..72,300&family=Noto+Serif+SC:wght@200;400;900&display=swap">
+<style>
+/* Layout: two-tone paper/ink, every block drawn with 1px rules inside an ink frame. Line-field hero, slot-roll headline, 3D corridor about column, capsule that opens into a 3D letter scene, novels on a bulging grid, perspective crawl, GO. */
+:root{
+  --paper:#ecebe5; --paper-2:#e2e0d8; --ink:#15130f; --mute:#6b665c; --accent:#ff4a1c; --accent-d:#9b2a0c;
+  --f-display:"Anton","Noto Serif SC",Impact,sans-serif;
+  --f-serif:"Newsreader","Noto Serif SC",Georgia,serif;
+  --f-zh:"Noto Serif SC","Songti SC",serif;
+  --f-mono:"DM Mono",ui-monospace,Menlo,monospace;
+  --fr:8px; --hd:56px;
+  --hatch:repeating-linear-gradient(-45deg,transparent 0 3px,var(--ink) 3px 4px,transparent 4px 9px);
+  color-scheme:light;
+}
+:root[data-contrast="dark"]{--paper:#15130f;--paper-2:#1e1c17;--ink:#ecebe5;--mute:#9c968a;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+html{background:var(--ink)}
+body{background:var(--paper);color:var(--ink);font:300 18px/1.5 var(--f-serif);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+:lang(zh-CN) body{font-family:var(--f-zh);font-weight:400;font-size:16px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ink)}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+::selection{background:var(--ink);color:var(--paper)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mono{font-family:var(--f-mono);font-size:11px;font-weight:400;letter-spacing:.1em;text-transform:uppercase;line-height:1.35}
+.view[hidden]{display:none!important}
+
+.frame{position:fixed;inset:0;z-index:80;pointer-events:none;border:var(--fr) solid var(--ink);border-top-width:calc(var(--fr) + env(safe-area-inset-top,0px));border-bottom-width:calc(var(--fr) + env(safe-area-inset-bottom,0px));border-left-width:max(var(--fr),env(safe-area-inset-left,0px));border-right-width:max(var(--fr),env(safe-area-inset-right,0px))}
+.site{padding-left:max(var(--fr),env(safe-area-inset-left,0px));padding-right:max(var(--fr),env(safe-area-inset-right,0px))}
+
+.hd{position:sticky;top:calc(env(safe-area-inset-top,0px) + var(--fr));z-index:60;display:flex;height:var(--hd);background:var(--paper);border-bottom:1px solid var(--ink);margin-top:calc(env(safe-area-inset-top,0px) + var(--fr))}
+.hd>*{border-right:1px solid var(--ink);display:flex;align-items:center;flex:none}
+.hd>*:last-child{border-right:0}
+.hd-logo{width:var(--hd);justify-content:center;text-decoration:none;font-family:var(--f-display);font-size:19px;letter-spacing:.02em;line-height:1}
+.hd-logo span{display:block;border:1.5px solid currentColor;padding:4px 3px 2px}
+.hd-meta{padding:0 14px;font-size:8px;line-height:1.25;width:190px}
+.hd-nav{flex:1 1 auto;justify-content:space-around;gap:4px;padding:0 10px}
+.hd-nav a{text-decoration:none;position:relative;padding-block:4px}
+.hd-nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:100% 50%;transition:transform .5s cubic-bezier(.86,0,.07,1)}
+.hd-nav a:hover::after{transform:scaleX(1);transform-origin:0 50%}
+.hd-ic{width:var(--hd);justify-content:center;flex-direction:column;gap:0}
+.hd-ic button{width:100%;flex:1;display:grid;place-items:center;font-family:var(--f-mono);font-size:10px;letter-spacing:.06em;transition:background .3s,color .3s}
+.hd-ic button+button{border-top:1px solid var(--ink)}
+.hd-ic button:hover{background:var(--ink);color:var(--paper)}
+.hd-txt{flex-direction:column;align-items:stretch;justify-content:center;width:260px}
+.hd-txt span{display:flex;align-items:center;gap:6px;flex:1;padding:0 12px;font-size:13px;font-style:italic;white-space:nowrap}
+.hd-txt span+span{border-top:1px solid var(--ink)}
+.hd-txt a{font-style:normal;text-decoration:none;border-bottom:1px solid currentColor}
+.hd-spd{width:92px;flex-direction:column;justify-content:center;font-family:var(--f-display);font-size:24px;line-height:1;font-variant-numeric:tabular-nums}
+.hd-spd small{font-family:var(--f-mono);font-size:8px;letter-spacing:.14em;margin-top:3px}
+@media (max-width:1100px){.hd-txt{display:none}}
+@media (max-width:760px){:root{--fr:6px;--hd:50px}.hd-meta,.hd-nav,.hd-spd{display:none}.hd-sp{flex:1 1 auto}}
+@media (min-width:761px){.hd-sp{display:none!important}}
+
+.strip{height:22px;border-block:1px solid var(--ink);overflow:hidden;display:flex;align-items:center;white-space:nowrap;font-family:var(--f-mono);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase}
+.strip>div{display:flex;flex:none;animation:strip 60s linear infinite}
+.strip.rev>div{animation-direction:reverse}
+.strip span{padding:0 18px;display:flex;align-items:center;gap:18px}
+.strip span::before{content:"✦";font-size:9px}
+@keyframes strip{to{transform:translateX(-50%)}}
+
+.hero{display:flex;flex-direction:column;min-height:calc(100svh - var(--hd) - 2 * var(--fr) - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));position:relative}
+.waves{flex:1 1 auto;min-height:240px;position:relative}
+.waves canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-title{border-top:1px solid var(--ink);display:flex;align-items:center;justify-content:space-between;padding:14px 12px 10px;font-family:var(--f-display);line-height:.82;font-weight:400;margin:0;text-transform:uppercase;user-select:none;flex-wrap:wrap}
+.hero-title .word{display:flex}
+.hero-title .star{width:.32em;height:.32em;flex:none;animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.ch{display:inline-block;position:relative;overflow:hidden;vertical-align:top;clip-path:inset(0 -.02em)}
+.ci{display:block;position:relative;will-change:transform}
+.ci b{display:block;font-weight:inherit}
+.ci .cp{position:absolute;left:0;top:0}
+.ch[data-d="v"] .cp:nth-child(2){transform:translateY(-100%)}.ch[data-d="v"] .cp:nth-child(3){transform:translateY(-200%)}
+.ch[data-d="vn"] .cp:nth-child(2){transform:translateY(100%)}.ch[data-d="vn"] .cp:nth-child(3){transform:translateY(200%)}
+.ch[data-d="h"] .cp:nth-child(2){transform:translateX(-100%)}.ch[data-d="h"] .cp:nth-child(3){transform:translateX(-200%)}
+.ch[data-d="hn"] .cp:nth-child(2){transform:translateX(100%)}.ch[data-d="hn"] .cp:nth-child(3){transform:translateX(200%)}
+
+.about{position:relative;padding-block:16vh 20vh;overflow:hidden;overflow:clip;border-top:1px solid var(--ink)}
+.room{position:absolute;inset:0;pointer-events:none}
+.room canvas{position:sticky;top:0;width:100%;height:100vh;display:block}
+.col{position:relative;z-index:2;margin:0 auto;width:min(44rem,90vw);border:1px solid var(--ink);background:var(--paper);will-change:transform}
+.bar{margin:0;background:var(--ink);color:var(--paper);text-align:center;font-family:var(--f-mono);font-weight:500;font-size:11px;line-height:24px;letter-spacing:.16em;text-transform:uppercase;padding-bottom:1px}
+.col-text{padding:clamp(28px,7vw,72px);font-size:clamp(22px,2.4vw,31px);line-height:1.45;font-weight:200}
+:lang(zh-CN) .col-text{font-weight:200;font-size:clamp(19px,2vw,26px);line-height:1.9}
+.col-text p{margin:0}.col-text p+p{margin-top:1em}
+.ul{position:relative;display:inline-block;text-decoration:none;font-style:italic}
+:lang(zh-CN) .ul{font-style:normal;font-weight:400}
+.ul::before,.ul::after{content:"";position:absolute;left:0;right:0;bottom:.12em;height:1px;background:currentColor}
+.ul::after{height:2px;transform:scaleX(0);transform-origin:100% 50%;transition:transform .45s cubic-bezier(.86,0,.07,1)}
+.ul:hover::after{transform:scaleX(1);transform-origin:0 50%}
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:calc(min(44rem,90vw) / 4 / .76);background:var(--hatch);overflow:hidden}
+.cell{position:relative;background:var(--paper);overflow:hidden;cursor:pointer;text-decoration:none;color:inherit;display:block}
+.cell::before{content:"";position:absolute;inset:-1px 0 0 -1px;border:1px solid var(--ink);z-index:4;pointer-events:none}
+.cell .in{position:absolute;inset:0;padding:12px;display:flex;flex-direction:column;justify-content:space-between;transition:transform 1s cubic-bezier(.23,1,.32,1)}
+.cell .nm{font-family:var(--f-display);font-size:clamp(34px,6.4vw,62px);line-height:.85;text-transform:uppercase}
+.cell .zh{font-family:var(--f-zh);font-weight:900;font-size:clamp(13px,1.6vw,17px);letter-spacing:.1em}
+.cell .k{display:flex;justify-content:space-between;gap:6px}
+.cell img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.23,1,.32,1),filter .6s}
+.cell.ph img{filter:grayscale(1) contrast(1.05)}
+.cell.ph:hover img{filter:none;transform:scale(1.08)}
+.cell .mask{position:absolute;inset:-1px;z-index:3;background:var(--ink);clip-path:inset(100% 0 0 0);transition:clip-path .8s cubic-bezier(.86,0,.07,1);display:grid;place-items:center;color:var(--paper)}
+.cell .mask svg{width:26px;height:26px;transition:transform .8s cubic-bezier(.55,.055,.675,.19)}
+.cell.tx:hover .mask{clip-path:inset(0 0 0 0)}
+.cell.tx:hover .mask svg{transform:rotate(180deg) scale(1.4)}
+.cell.tx .mask .nm2{position:absolute;left:12px;bottom:12px;font-family:var(--f-mono);font-size:10px;letter-spacing:.12em}
+.cell.st{display:grid;place-items:center}
+.cell.st svg{width:40%;height:40%;animation:spin 10s linear infinite}
+@media (max-width:600px){.cell .in{padding:8px}.cell .k{display:none}}
+
+.frames{position:relative;height:620vh;border-top:1px solid var(--ink)}
+.fr-stage{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;background:var(--paper);
+  background-image:linear-gradient(var(--ink) 1px,transparent 1px),linear-gradient(90deg,var(--ink) 1px,transparent 1px);background-size:calc(100% / 12) calc(100% / 8);background-position:-1px -1px}
+@media (max-width:760px){.fr-stage{background-size:calc(100% / 6) calc(100% / 10)}}
+.fr-dark{position:absolute;inset:0;background:var(--ink);color:var(--paper);will-change:clip-path}
+:root[data-contrast="dark"] .fr-dark{background:#090807}
+.fr-cap{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;font-family:var(--f-display);font-size:min(9.6vh,64px);line-height:.86;text-transform:uppercase;color:var(--paper)}
+:root[data-contrast="dark"] .fr-cap{color:var(--ink)}
+.fr-ring{position:absolute;left:50%;top:50%;border:1px solid var(--ink);border-radius:999px;transform:translate(-50%,-50%);pointer-events:none;background:var(--paper)}
+.fr-scene{position:absolute;inset:0;perspective:40rem;overflow:hidden}
+.fr-dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1.5px);background-size:22px 22px}
+.lt{position:absolute;left:0;top:0;font-family:var(--f-display);font-size:min(20vh,240px);line-height:.85;color:var(--accent);text-shadow:.012em .012em 0 var(--accent-d),.024em .024em 0 var(--accent-d),.036em .036em 0 var(--accent-d),.05em .05em 0 #3b0f03;will-change:transform;pointer-events:none;user-select:none}
+.card{position:absolute;left:50%;top:50%;width:clamp(230px,25vw,440px);margin:0;cursor:zoom-in;will-change:transform;z-index:3}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:#000;box-shadow:0 30px 60px -20px rgba(0,0,0,.7)}
+.card.tall .ph{aspect-ratio:3/4}
+.card.tall{width:clamp(180px,17vw,300px)}
+.card img{width:100%;height:100%;object-fit:cover}
+.card figcaption{display:flex;justify-content:space-between;gap:10px;margin-top:8px;font-family:var(--f-mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.fr-ui{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);display:flex;justify-content:space-between;align-items:center;padding:0 calc(var(--fr) + 18px);z-index:5;color:#ecebe5}
+.fr-ui .bar2{flex:1;max-width:280px;height:1px;background:rgba(236,235,229,.25);margin:0 16px;position:relative}
+.fr-ui .bar2 i{position:absolute;inset:0;background:var(--accent);transform-origin:left;transform:scaleX(0)}
+.pillbtn{display:inline-flex;align-items:center;gap:8px;border:1px solid currentColor;border-radius:999px;padding:7px 14px;text-decoration:none;transition:background .3s,color .3s}
+.pillbtn:hover{background:var(--accent);border-color:var(--accent);color:#15130f}
+@media (max-width:760px){.lt{font-size:13vh}.card{width:62vw}.card.tall{width:44vw}}
+
+.works{position:relative;border-top:1px solid var(--ink);overflow:hidden}
+.bulge{position:absolute;inset:0;pointer-events:none}
+.bulge canvas{width:100%;height:100%;display:block}
+.works-in{position:relative;z-index:2}
+.w-title{border-bottom:1px solid var(--ink);font-family:var(--f-display);font-size:clamp(90px,21vw,330px);line-height:.82;text-transform:uppercase;text-align:center;margin:0;padding:6vh 0 3vh;font-weight:400;display:flex;justify-content:center}
+.books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--ink);background:var(--paper)}
+@media (max-width:860px){.books{grid-template-columns:minmax(0,1fr)}}
+.bk{position:relative;display:grid;grid-template-rows:auto 1fr;border-right:1px solid var(--ink);text-decoration:none;color:inherit;cursor:pointer;overflow:hidden}
+.bk:last-child{border-right:0}
+@media (max-width:860px){.bk{border-right:0;border-bottom:1px solid var(--ink)}.bk:last-child{border-bottom:0}}
+.bk-stage{display:grid;place-items:center;padding:7vh 20px 5vh;border-bottom:1px solid var(--ink);background:var(--hatch)}
+.shell{background:var(--paper);padding:26px;border:1px solid var(--ink);border-radius:999px 999px 0 0;display:grid;place-items:center;perspective:1200px}
+.cov{width:min(250px,52vw);aspect-ratio:2/3;transform-style:preserve-3d;transform:rotateY(-22deg) rotateX(4deg);will-change:transform;position:relative}
+.cov .f{position:absolute;inset:0;overflow:hidden;transform:translateZ(14px);box-shadow:0 40px 60px -26px rgba(0,0,0,.55)}
+.cov .f img,.cov .f canvas{width:100%;height:100%;object-fit:cover;display:block}
+.cov .sp{position:absolute;top:0;bottom:0;left:-14px;width:28px;transform:rotateY(-90deg);background:#0b3a40}
+.cov .pg{position:absolute;top:2px;bottom:2px;right:-13px;width:26px;transform:rotateY(90deg);background:repeating-linear-gradient(90deg,#f4efe2 0 1px,#d6cdb8 1px 2px)}
+.cov .t{position:absolute;inset:0;padding:18px;display:flex;flex-direction:column;justify-content:space-between;color:#f2f0ea;transform:translateZ(15px)}
+.cov .t b{font-family:var(--f-zh);font-weight:900;font-size:22px;writing-mode:vertical-rl;align-self:flex-end;letter-spacing:.14em}
+.cov .t span{font-family:var(--f-mono);font-size:8px;letter-spacing:.16em}
+.bk-info{padding:24px clamp(18px,3vw,36px) 30px;display:grid;gap:10px;align-content:start}
+.bk-info .key{display:flex;justify-content:space-between;color:var(--mute)}
+.bk-info h3{margin:0;font-family:var(--f-zh);font-weight:900;font-size:clamp(36px,4.4vw,66px);line-height:1.08}
+.bk-info .en{font-style:italic;font-size:clamp(22px,2.2vw,32px);font-weight:200}
+.bk-info p{margin:0;color:var(--mute)}
+.bk-info .go-in{justify-self:start;margin-top:8px}
+
+.cat{border-top:1px solid var(--ink)}
+.cat-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+@media (max-width:860px){.cat-grid{grid-template-columns:minmax(0,1fr)}}
+.cat-stage{position:relative;background:var(--hatch);border-right:1px solid var(--ink);min-height:min(92vh,860px);perspective:1100px;overflow:hidden}
+@media (max-width:860px){.cat-stage{border-right:0;border-bottom:1px solid var(--ink);min-height:118vw}}
+.cat-ph{position:absolute;margin:0;background:var(--paper);padding:12px 12px 40px;border:1px solid var(--ink);cursor:zoom-in;will-change:transform;transform-style:preserve-3d;box-shadow:0 40px 60px -30px rgba(0,0,0,.45)}
+.cat-ph img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+.cat-ph::after{font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;position:absolute;left:12px;right:12px;bottom:13px;display:flex;justify-content:space-between}
+.cat-ph.c1{width:42%;left:10%;top:7%;transform:rotate(-5deg)}
+.cat-ph.c1::after{content:"KABU · 01"}
+.cat-ph.c2{width:34%;right:8%;bottom:6%;transform:rotate(6deg)}
+.cat-ph.c2::after{content:"KABU · 02"}
+.cat-ph.c3{width:30%;right:7%;top:6%;transform:rotate(7deg)}
+.cat-ph.c3::after{content:"KABU · 03"}
+.cat-ph.c4{width:28%;left:5%;bottom:5%;transform:rotate(-8deg)}
+.cat-ph.c4::after{content:"KABU · 04"}
+.cat-ph.c4 img{aspect-ratio:3/5}
+.cat-ph.c5{width:27%;left:38%;top:36%;transform:rotate(3deg)}
+.cat-ph.c5::after{content:"KABU · 05"}
+.cat-ph{transition:z-index 0s}.cat-ph:hover{z-index:5}
+.cat-star{position:absolute;z-index:6;width:64px;height:64px;left:31%;top:58%;color:var(--accent);animation:spin 12s linear infinite}
+.cat-r{display:flex;flex-direction:column}
+.cat-r>*{margin:0;border-bottom:1px solid var(--ink);padding:clamp(18px,2.6vw,34px)}
+.cat-r>*:last-child{border-bottom:0}
+.cat-title{font-family:var(--f-display);font-weight:400;font-size:clamp(100px,14vw,240px);line-height:.82;text-transform:uppercase;display:flex;align-items:flex-end;justify-content:space-between;gap:.1em}
+.cat-title>span{display:flex}
+.cat-title small{font-family:var(--f-zh);font-weight:900;font-size:.24em;letter-spacing:.1em;padding-bottom:.12em}
+.cat-p{font-weight:200;font-size:clamp(22px,2.2vw,32px);line-height:1.45}
+:lang(zh-CN) .cat-p{font-weight:400;font-size:clamp(18px,1.7vw,24px);line-height:1.9}
+.cat-facts{display:grid;padding:0!important;flex:1;grid-auto-rows:minmax(46px,1fr)}
+.cat-facts>span{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);align-items:center;border-bottom:1px solid var(--ink)}
+.cat-facts>span:last-child{border-bottom:0}
+.cat-facts>span>*{padding:0 clamp(18px,2.6vw,34px)}
+.cat-facts>span>:first-child{color:var(--mute);border-right:1px solid var(--ink);align-self:stretch;display:flex;align-items:center}
+.cat-facts .live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-right:8px;animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{50%{opacity:.2}}
+.crawl{position:relative;height:620vh;border-top:1px solid var(--ink)}
+.cr-stage{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden}
+.cr-stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.cr-persp{position:absolute;inset:0;perspective:620px;perspective-origin:50% 12%}
+.cr-text{position:absolute;left:50%;top:100%;width:min(900px,96vw);transform-origin:50% 0;text-align:center;font-family:var(--f-display);text-transform:uppercase;line-height:.86;font-size:clamp(70px,13vw,190px);will-change:transform}
+.cr-text div{background:var(--paper);display:block;padding-top:.04em}
+:lang(zh-CN) .cr-text>div:not(.gc){font-family:var(--f-zh);font-weight:900;line-height:1.1;font-size:.86em}
+.cr-text .gc{margin:.5em 0 0;border:1px solid var(--ink);font-size:16px;line-height:1.3;text-align:left;padding:0;text-transform:none}
+.cr-text .gc-h{display:flex;justify-content:space-between;gap:10px;padding:9px 14px;border-bottom:1px solid var(--ink)}
+.gc-h b{font-weight:500;color:var(--accent)}
+.gc-ph{aspect-ratio:16/10;overflow:hidden;background:var(--ink);clip-path:inset(0 calc((1 - var(--p,0))*100%) 0 0)}
+.gc-ph img{width:100%;height:100%;object-fit:cover;transform:scale(calc(1.18 - var(--p,0)*.18));filter:grayscale(calc(1 - var(--p,0)))}
+.cr-text .gc-line{display:block;height:3px;background:var(--accent);transform-origin:left;transform:scaleX(var(--p,0))}
+.cr-text .gc-end{margin-top:.5em;padding-bottom:8vh}
+.ge-t{line-height:.86}
+:lang(zh-CN) .ge-t{font-family:var(--f-zh);font-weight:900;line-height:1.1;font-size:.86em}
+.cr-text .ge-p{margin-top:.35em;border:1px solid var(--ink);font-size:16px;text-transform:none;text-align:left;line-height:1.5;padding:clamp(18px,3vw,36px)}
+.ge-p p{margin:0 0 1em;font-family:var(--f-serif);font-weight:300;font-size:clamp(19px,2.3vw,30px);line-height:1.5}
+:lang(zh-CN) .ge-p p{font-family:var(--f-zh);font-weight:400;font-size:clamp(17px,2vw,26px);line-height:1.85}
+.ge-p .mono{display:block;color:var(--accent);margin-top:.4em}
+.cr-text .gc-f{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;border-top:1px solid var(--ink);padding:10px 14px 12px}
+.gc-f b{font-family:var(--f-display);font-weight:400;font-size:clamp(46px,8.4vw,120px);line-height:.85;text-transform:uppercase}
+.gc-f span{display:grid;justify-items:end;gap:4px;text-align:right;padding-bottom:.3em;flex:none}
+.gc-f small{display:block;font-family:var(--f-zh);font-weight:900;font-size:15px;letter-spacing:.1em;margin-top:4px}
+
+.cr-sun{position:absolute;left:50%;top:12%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;z-index:2}
+.cr-sun svg{width:30px;height:30px;animation:spin 8s linear infinite}
+
+.go-sec{position:relative;height:100vh;height:100svh;min-height:520px;border-top:1px solid var(--ink);overflow:hidden;display:grid;place-items:center}
+.go-sec canvas{position:absolute;inset:0;width:100%;height:100%}
+.go{position:relative;z-index:2;width:clamp(88px,9vw,130px);aspect-ratio:1;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-family:var(--f-display);font-size:clamp(28px,2.8vw,40px);text-decoration:none;will-change:transform;transition:background .3s}
+.go:hover{background:var(--accent)}
+.go-note{position:absolute;z-index:2;left:0;right:0;top:12%;text-align:center;padding:0 20px}
+.go-note p{margin:8px auto 0;max-width:30ch;font-size:clamp(20px,2.2vw,30px);font-weight:200;font-style:italic;background:var(--paper);display:inline-block;padding:4px 10px}
+:lang(zh-CN) .go-note p{font-style:normal}
+.ft{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-top:1px solid var(--ink);height:56px;margin-bottom:calc(env(safe-area-inset-bottom,0px) + var(--fr))}
+.ft>*{padding:0 16px}
+.ft .r{text-align:right}
+.ft .logo{font-family:var(--f-display);font-size:20px;border:1.5px solid currentColor;padding:4px 4px 2px;line-height:1}
+
+.wipe{position:fixed;inset:0;z-index:90;background:var(--ink);color:var(--paper);display:grid;place-items:center;visibility:hidden;pointer-events:none;clip-path:inset(100% 0 0 0)}
+.wipe .wt{font-family:var(--f-display);font-size:clamp(70px,17vw,260px);line-height:.82;text-transform:uppercase;display:flex}
+.wipe .mono{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 30px);text-align:center;color:var(--accent)}
+
+.d-top{display:flex;justify-content:space-between;align-items:stretch;border-bottom:1px solid var(--ink);height:44px}
+.d-top>*{display:flex;align-items:center;padding:0 16px}
+.d-top .back{border-right:1px solid var(--ink);text-decoration:none;gap:10px;transition:background .3s,color .3s}
+.d-top .back:hover{background:var(--ink);color:var(--paper)}
+.d-top .k{border-left:1px solid var(--ink)}
+.arw{width:16px;height:16px;flex:none}
+.d-title{margin:0;padding:18px 12px 8px;font-family:var(--f-display);font-weight:400;font-size:clamp(80px,19vw,330px);line-height:.82;text-transform:uppercase;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:0 .2em;transform-origin:50% 0}
+.d-title .word{display:flex}
+.d-title small{font-family:var(--f-zh);font-weight:900;font-size:.2em;letter-spacing:.1em;padding-bottom:.1em}
+.d-intro{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);border-block:1px solid var(--ink)}
+.d-intro p{margin:0;padding:clamp(24px,4vw,56px);font-weight:200;font-size:clamp(22px,2.5vw,36px);line-height:1.35;border-right:1px solid var(--ink)}
+:lang(zh-CN) .d-intro p{font-weight:400;font-size:clamp(18px,1.9vw,26px);line-height:1.85}
+.d-intro .terms{display:grid;grid-auto-rows:1fr}
+.d-intro .terms>span{display:flex;align-items:center;justify-content:space-between;padding:0 18px;border-bottom:1px solid var(--ink);min-height:44px}
+.d-intro .terms>span:last-child{border-bottom:0}
+@media (max-width:760px){.d-intro{grid-template-columns:minmax(0,1fr)}.d-intro p{border-right:0;border-bottom:1px solid var(--ink)}}
+.d-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:var(--hatch);border-bottom:1px solid var(--ink);grid-auto-flow:dense}
+.d-grid>*{position:relative;background:var(--paper);margin:0}
+.d-grid>*::before{content:"";position:absolute;inset:-1px 0 0 -1px;border:1px solid var(--ink);z-index:3;pointer-events:none}
+.d-grid figure{grid-column:span 2;cursor:zoom-in;display:flex;flex-direction:column}
+.d-grid .L{grid-column:span 4}.d-grid .M{grid-column:span 3}
+.d-grid .ph{overflow:hidden;aspect-ratio:var(--ar,4/5);background:var(--paper-2)}
+.d-grid img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.23,1,.32,1)}
+.d-grid figure:hover img{transform:scale(1.06)}
+.d-grid figcaption{display:flex;justify-content:space-between;gap:10px;padding:8px 12px;border-top:1px solid var(--ink)}
+.d-grid .q{display:flex;align-items:center;padding:clamp(20px,3vw,40px);font-weight:200;font-style:italic;font-size:clamp(26px,3vw,48px);line-height:1.15}
+:lang(zh-CN) .d-grid .q{font-style:normal;font-weight:900;font-size:clamp(22px,2.4vw,38px);line-height:1.4}
+.d-grid .note{display:flex;align-items:center;padding:24px;color:var(--mute)}
+@media (max-width:860px){.d-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.d-grid figure,.d-grid .M{grid-column:span 1}.d-grid .L,.d-grid .q,.d-grid .note{grid-column:1/-1!important}}
+.g-tabs{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--ink);background:var(--paper)}
+.g-tab{padding:14px 18px;border-right:1px solid var(--ink);position:relative;transition:background .3s,color .3s}
+.g-tab sup{font-size:8px;margin-left:4px;opacity:.6}
+.g-tab:hover{background:var(--paper-2)}
+.g-tab.on{background:var(--ink);color:var(--paper)}
+@media (max-width:760px){.g-tab{padding:11px 12px;border-bottom:1px solid var(--ink);margin-bottom:-1px}}
+.masonry figure[hidden]{display:none}
+.masonry{columns:3 260px;column-gap:0;border-bottom:1px solid var(--ink);background:var(--paper)}
+.masonry figure{break-inside:avoid;margin:0;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);cursor:zoom-in}
+.masonry .ph{overflow:hidden;aspect-ratio:var(--ar)}
+.masonry img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.23,1,.32,1)}
+.masonry figure:hover img{transform:scale(1.05)}
+.masonry figcaption{display:flex;justify-content:space-between;gap:10px;padding:8px 12px;border-top:1px solid var(--ink)}
+.contact{border-top:1px solid var(--ink)}
+.ct-head{display:flex;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--ink)}
+.ct-title{border-bottom:0;padding:5vh 0 4vh;font-size:clamp(70px,15vw,250px)}
+.ct-m .mono{text-transform:none}
+.ct-copy{justify-self:end;border:1px solid currentColor;border-radius:999px;padding:5px 12px;font-family:var(--f-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;position:relative;z-index:2}
+.ct-copy:hover{background:var(--ink);color:var(--paper)}
+.ct-k{display:flex;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--ink);color:var(--mute)}
+.ct{display:grid;grid-template-columns:56px minmax(0,1fr) auto auto;align-items:center;gap:20px;text-decoration:none;border-bottom:1px solid var(--ink);padding:14px 16px;position:relative;overflow:hidden}
+.ct::before{content:"";position:absolute;inset:0;background:var(--accent);clip-path:inset(0 100% 0 0);transition:clip-path .8s cubic-bezier(.86,0,.07,1)}
+.ct:hover::before{clip-path:inset(0 0 0 0)}
+.ct>*{position:relative;transition:color .5s,transform .8s cubic-bezier(.86,0,.07,1)}
+.ct:hover>*{color:#15130f}
+.ct b{font-family:var(--f-display);font-weight:400;font-size:clamp(48px,9vw,150px);line-height:.88;text-transform:uppercase}
+.ct:hover b{transform:translateX(.12em)}
+.ct-m{display:grid;gap:4px;text-align:right}
+.ct-d{font-style:italic;font-size:clamp(16px,1.4vw,22px)}
+:lang(zh-CN) .ct-d{font-style:normal}
+.ct .arw{width:clamp(28px,4vw,56px);height:clamp(28px,4vw,56px)}
+.ct:hover .arw{transform:rotate(-45deg)}
+@media (max-width:760px){.ct-copy{justify-self:start}.ct{grid-template-columns:minmax(0,1fr) auto;gap:6px 12px}.ct-n{display:none}.ct-m{grid-row:2;text-align:left}.ct .arw{grid-row:1/3;grid-column:2}}
+.d-next{display:flex;justify-content:space-between;align-items:center;gap:20px;text-decoration:none;border-bottom:1px solid var(--ink);padding:18px 16px;position:relative;overflow:hidden}
+.d-next::before{content:"";position:absolute;inset:0;background:var(--ink);clip-path:inset(100% 0 0 0);transition:clip-path .7s cubic-bezier(.86,0,.07,1)}
+.d-next:hover::before{clip-path:inset(0 0 0 0)}
+.d-next>*{position:relative;transition:color .5s}
+.d-next:hover>*{color:var(--paper)}
+.d-next b{font-family:var(--f-display);font-weight:400;font-size:clamp(56px,11vw,180px);line-height:.85;text-transform:uppercase}
+.d-next b.zh{font-family:var(--f-zh);font-weight:900;font-size:clamp(34px,6.4vw,110px);line-height:1.1}
+.d-next .arw{width:clamp(36px,6vw,80px);height:clamp(36px,6vw,80px)}
+.nv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);border-bottom:1px solid var(--ink);border-top:1px solid var(--ink)}
+@media (max-width:860px){.nv{grid-template-columns:minmax(0,1fr)}}
+.nv-l{border-right:1px solid var(--ink);background:var(--hatch);display:grid;place-items:center;padding:6vh 24px}
+@media (max-width:860px){.nv-l{border-right:0;border-bottom:1px solid var(--ink)}}
+.nv-l .cov{width:min(340px,64vw)}
+.nv-r{display:flex;flex-direction:column}
+.nv-r>*{border-bottom:1px solid var(--ink);padding:clamp(18px,2.6vw,34px)}
+.nv-r>*:last-child{border-bottom:0}
+.nv-r h2{margin:0;font-family:var(--f-zh);font-weight:900;font-size:clamp(44px,6vw,100px);line-height:1.04}
+.nv-r .en{display:block;font-weight:200;font-style:italic;font-size:clamp(24px,2.8vw,42px);margin-top:6px}
+.nv-quote{font-family:var(--f-zh);font-weight:200;font-size:clamp(22px,2.4vw,34px);line-height:1.7}
+.nv-syn{display:grid;gap:1em}.nv-syn .mono{color:var(--mute)}.nv-syn p{margin:0;font-weight:300;font-size:clamp(17px,1.3vw,20px);line-height:1.75;text-indent:2em}
+:lang(en) .nv-syn p{text-indent:0;font-size:clamp(18px,1.4vw,21px);line-height:1.6}
+.nv-meta{display:grid;grid-template-columns:auto 1fr;margin:0;padding:0!important}
+.nv-meta dt,.nv-meta dd{margin:0;padding:12px clamp(18px,2.6vw,34px);border-bottom:1px solid var(--ink)}
+.nv-meta dt{border-right:1px solid var(--ink);color:var(--mute)}
+.nv-meta dt:last-of-type,.nv-meta dd:last-of-type{border-bottom:0}
+.rd{background:#15130f;color:#ecebe5;border-bottom:1px solid var(--ink);--pw:440px;--ph:620px;overflow:hidden}
+.rd-head,.rd-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:0 16px;min-height:48px;border-bottom:1px solid rgba(236,235,229,.2);flex-wrap:wrap}
+.rd-foot{border-bottom:0;border-top:1px solid rgba(236,235,229,.2)}
+.rd-head b{color:var(--accent);font-weight:400}
+.rd-toc{display:flex;gap:6px;flex-wrap:wrap}
+.rd-toc button,.rd-foot button{border:1px solid rgba(236,235,229,.35);border-radius:999px;padding:6px 12px;transition:background .3s,color .3s,border-color .3s}
+.rd-toc button:hover,.rd-foot button:hover,.rd-toc button.on{background:var(--accent);border-color:var(--accent);color:#15130f}
+.rd-bar{flex:1;max-width:420px;height:1px;background:rgba(236,235,229,.25);position:relative}
+.rd-bar i{position:absolute;inset:0;background:var(--accent);transform-origin:left;transform:scaleX(0);transition:transform .6s cubic-bezier(.7,0,.2,1)}
+.rd-hint{text-align:center;color:rgba(236,235,229,.5);margin:0;padding:0 16px 22px}
+.rd-stage{position:relative;display:grid;place-items:center;padding:4vh 16px 4vh;perspective:2600px}
+.rd-book{position:relative;display:flex;width:calc(var(--pw) * 2);height:var(--ph);transform-style:preserve-3d;transition:transform .9s cubic-bezier(.7,0,.2,1)}
+.rd-book.closed{transform:translateX(calc(var(--pw) * -.5))}
+.rd-book.single{width:var(--pw)}
+.rd-book.single .rd-l{display:none}
+.rd-pg{position:relative;width:var(--pw);height:var(--ph);background:#f4f0e6;color:#1f1b16;overflow:hidden;flex:none;cursor:pointer;
+  font-family:"Noto Serif SC","Songti SC",serif;font-weight:400;font-size:16px;line-height:1.95;text-align:justify}
+.rd-l{box-shadow:-18px 24px 50px -20px rgba(0,0,0,.6)}
+.rd-r{box-shadow:18px 24px 50px -20px rgba(0,0,0,.6)}
+.rd-l::after,.rd-r::after{content:"";position:absolute;inset:0;pointer-events:none}
+.rd-l::after{background:linear-gradient(90deg,transparent 80%,rgba(0,0,0,.14))}
+.rd-r::after{background:linear-gradient(90deg,rgba(0,0,0,.16),transparent 14%)}
+.rd-pg.empty{background:transparent;box-shadow:none;cursor:default}
+.rd-pg.empty::after{display:none}
+.rd-pg.isCover::after{background:linear-gradient(90deg,rgba(255,255,255,.08),transparent 4%)}
+.rd-pg .cv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rd-measure{position:absolute;left:-9999px;top:0;visibility:hidden}
+.pc{position:absolute;inset:0;padding:calc(var(--ph) * .085) calc(var(--pw) * .1) calc(var(--ph) * .09)}
+.pc .rh{position:absolute;left:calc(var(--pw) * .1);right:calc(var(--pw) * .1);top:calc(var(--ph) * .035);font-size:8.5px;letter-spacing:.14em;color:#8c8578;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc .tx{height:100%;overflow:hidden}
+.rd-measure .tx{height:100%}
+.tx p{margin:0;text-indent:2em}
+.tx p.cn{text-indent:0}
+.tx .sep{text-align:center;color:#9b2a0c;font-size:11px;letter-spacing:.4em;margin:.6em 0}
+.tx p.br{text-align-last:justify}
+.tx h4{margin:.9em 0 .5em;text-align:center;font-weight:900;font-size:15px;letter-spacing:.3em;color:#9b2a0c}
+.tx .ch1{padding:calc(var(--ph) * .08) 0 1.6em;text-align:center}
+.tx .ch1 span{display:block;font-family:var(--f-mono);font-size:10px;letter-spacing:.3em;color:#9b2a0c}
+.tx .ch1 b{display:block;font-weight:900;font-size:30px;line-height:1.3;margin-top:.35em;letter-spacing:.08em}
+.tx .ch1::after{content:"";display:block;width:36px;height:1px;background:#1f1b16;margin:1.1em auto 0}
+.pn{position:absolute;bottom:calc(var(--ph) * .035);left:0;right:0;text-align:center;font-family:var(--f-mono);font-size:10px;color:#8c8578}
+.ttl{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px}
+.ttl .mono{font-size:9px;letter-spacing:.3em;color:#9b2a0c}
+.ttl b{font-weight:900;font-size:30px;letter-spacing:.06em;line-height:1.3}
+.ttl i{font-family:var(--f-serif);font-style:italic;font-weight:300;font-size:20px}
+.ttl em{font-style:normal;margin-top:30px;color:#8c8578}
+.ttl.part b{font-size:46px}
+.ttl.end svg{width:30px;height:30px;color:var(--accent);margin-bottom:10px}
+.ttl.end span{max-width:16em;color:#6b665c}
+.leaf{position:absolute;top:0;width:var(--pw);height:var(--ph);transform-style:preserve-3d;z-index:5;pointer-events:none}
+.leaf.rt,.leaf.sl{left:var(--pw);transform-origin:0 50%}
+.leaf.sl{left:0}
+.leaf.lt{left:0;transform-origin:100% 50%}
+.leaf .fa,.leaf .fb{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.leaf .fb{transform:rotateY(180deg)}
+.leaf .shd{position:absolute;inset:0;pointer-events:none;opacity:0}
+.leaf.rt .fa .shd,.leaf.sl .fa .shd{background:linear-gradient(90deg,rgba(0,0,0,.05),rgba(0,0,0,.55))}
+.leaf.rt .fb .shd,.leaf.lt .fa .shd{background:linear-gradient(270deg,rgba(0,0,0,.05),rgba(0,0,0,.5))}
+.leaf.lt .fb .shd{background:linear-gradient(90deg,rgba(0,0,0,.05),rgba(0,0,0,.5))}
+.leaf.sl .fb{background:#e9e4d8}
+@media (max-width:760px){.rd-pg{font-size:15px;line-height:1.9}.rd-head{padding:10px 16px}.rd-stage{padding:4vh 12px}}
+.d-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px;margin-bottom:calc(env(safe-area-inset-bottom,0px) + var(--fr))}
+
+.lb{position:fixed;inset:0;z-index:95;background:#15130f;color:#ecebe5;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.lb[hidden]{display:none}
+.lb-top,.lb-bot{display:flex;justify-content:space-between;align-items:stretch;height:48px;border-color:rgba(236,235,229,.25);border-style:solid;border-width:0}
+.lb-top{border-bottom-width:1px;margin-top:env(safe-area-inset-top,0px)}.lb-bot{border-top-width:1px;margin-bottom:env(safe-area-inset-bottom,0px)}
+.lb-top>*,.lb-bot>*{display:flex;align-items:center;padding:0 18px}
+.lb button{border-left:1px solid rgba(236,235,229,.25)}
+.lb-bot button:first-child{border-left:0;border-right:1px solid rgba(236,235,229,.25)}
+.lb button:hover{background:var(--accent);color:#15130f}
+.lb-stage{display:grid;place-items:center;min-height:0;padding:18px}
+.lb-stage img{max-width:100%;max-height:100%;object-fit:contain}
+.lb-cap{font-style:italic;font-size:19px}
+
+@media (prefers-reduced-motion:reduce){.strip>div,.hero-title .star,.cell.st svg,.cr-sun svg{animation:none}}
+</style>
+</head>
+<body>
+
+
+<div class="frame" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+</svg>
+<div class="wipe" id="wipe" aria-hidden="true"><div class="wt" id="wipeT"></div><span class="mono" id="wipeS"></span></div>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <div class="lb-top mono"><span id="lbKey"></span><button type="button" id="lbClose">ESC ✕</button></div>
+  <div class="lb-stage"><img id="lbImg" alt=""></div>
+  <div class="lb-bot mono"><button type="button" id="lbPrev">← PREV</button><span class="lb-cap" id="lbCap"></span><button type="button" id="lbNext">NEXT →</button></div>
+</div>
+
+<div class="site">
+<header class="hd">
+  <a class="hd-logo" href="#top" aria-label="ZXQ home"><span>ZXQ</span></a>
+  <div class="hd-meta mono"><span data-i18n="meta">ZXQ<br>车手 · 滑雪者 · 小说作者<br>宾夕法尼亚，美国<br>© 2026</span></div>
+  <nav class="hd-nav mono">
+    <a href="#about" data-i18n="n1">关于</a><a href="#passions" data-i18n="n2">热爱</a><a href="#frames" data-i18n="n3">影像</a><a href="#works" data-i18n="n4">作品</a><a href="#gallery" data-i18n="n5">相册</a><a href="#kabu" data-i18n="n7">卡布</a><a href="#contact" data-i18n="n6">联系</a>
+  </nav>
+  <div class="hd-sp" aria-hidden="true"></div>
+  <div class="hd-ic"><button type="button" id="langBtn" aria-label="Switch language">EN</button><button type="button" id="ctBtn" aria-label="Change contrast">◐</button></div>
+</header>
+
+<main id="top" class="view">
+  <section class="hero" aria-label="Intro">
+    <div class="waves"><canvas id="wavesC" aria-hidden="true"></canvas></div>
+    <h1 class="hero-title" id="heroTitle" aria-label="Driver, Writer"></h1>
+  </section>
+
+  <section class="about" id="about">
+    <div class="room" aria-hidden="true"><canvas id="roomC"></canvas></div>
+    <div class="col" id="col">
+      <h2 class="bar" data-i18n="aboutBar">关于 · ABOUT</h2>
+      <div class="col-text" id="aboutText"></div>
+      <h2 class="bar" id="passions" data-i18n="pasBar">热爱 · PASSIONS</h2>
+      <div class="mosaic" id="mosaic"></div>
+      <h2 class="bar" data-i18n="pasFoot">点击任意一格进入</h2>
+    </div>
+  </section>
+
+  <section class="frames" id="frames" aria-label="Frames">
+    <div class="fr-stage" id="frStage">
+      <div class="fr-ring" id="frRing" aria-hidden="true"></div>
+      <div class="fr-dark" id="frDark">
+        <div class="fr-dots" aria-hidden="true"></div>
+        <div class="fr-scene" id="frScene"></div>
+        <div class="fr-cap" id="frCap" aria-hidden="true"><span>F</span><span>R</span><span>A</span><span>M</span><span>E</span><span>S</span></div>
+        <div class="fr-ui mono"><span id="frCount">00 / 09</span><div class="bar2"><i id="frBar"></i></div><a class="pillbtn" href="#gallery" data-i18n="allPh">全部照片 →</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="works" id="works">
+    <div class="bulge" aria-hidden="true"><canvas id="bulgeC"></canvas></div>
+    <div class="works-in">
+      <h2 class="w-title" id="wTitle" aria-label="Works"></h2>
+      <div class="books">
+        <a class="bk" href="#schuylkill">
+          <div class="bk-stage"><div class="shell"><div class="cov"><div class="sp" style="background:#03070c"></div><div class="pg"></div><div class="f"><img src="assets/schuylkill.jpg" alt="Cover of The Schuylkill River"></div></div></div></div>
+          <div class="bk-info"><span class="key mono"><span>#ZXQ-N01 / 02</span><span>PHILADELPHIA</span></span><h3>隐藏的斯库基尔河</h3><span class="en">The Schuylkill River</span><p data-i18n="b1">内容简介待补充。</p><span class="pillbtn mono go-in"><span data-i18n="readMore">进入作品页</span><svg class="arw"><use href="#arrow"/></svg></span></div>
+        </a>
+        <a class="bk" href="#pittsburgh">
+          <div class="bk-stage"><div class="shell"><div class="cov"><div class="sp" style="background:#1d2a44"></div><div class="pg"></div><div class="f"><img src="assets/pittsburgh.jpg" alt="Cover of Pittsburgh Has No Sea"></div></div></div></div>
+          <div class="bk-info"><span class="key mono"><span>#ZXQ-N02 / 02</span><span>PITTSBURGH</span></span><h3>匹兹堡没有海</h3><span class="en">Pittsburgh Has No Sea</span><p data-i18n="b2">十八岁，陈屿跨过大洋，来到匹兹堡。在这座没有海的城市，他遇见了让自己心动的人，也交到了几个舍不得走散的朋友。陌生的校园、热闹的旅途、说不出口的喜欢——他们一边笨拙地靠近彼此，一边学着长大。</p><span class="pillbtn mono go-in"><span data-i18n="readMore">进入作品页</span><svg class="arw"><use href="#arrow"/></svg></span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cat" id="kabu" aria-label="Kabu the cat">
+    <div class="ct-head"><span class="mono" data-i18n="catK">卡布 · KABU</span><span class="mono">(05)</span></div>
+    <div class="cat-grid">
+      <div class="cat-stage">
+        <figure class="cat-ph c1" data-lb="kabu1" data-r="-5"><img src="assets/kabu1.jpg" alt="Kabu the cat at the window" loading="lazy"></figure>
+        <figure class="cat-ph c3" data-lb="kabu3" data-r="7"><img src="assets/kabu3.jpg" alt="Kabu looking up" loading="lazy"></figure>
+        <figure class="cat-ph c4" data-lb="kabu4" data-r="-8"><img src="assets/kabu4.jpg" alt="Kabu watching a feather toy" loading="lazy"></figure>
+        <figure class="cat-ph c5" data-lb="kabu5" data-r="3"><img src="assets/kabu5.jpg" alt="Kabu walking toward the camera, tail up" loading="lazy"></figure>
+        <figure class="cat-ph c2" data-lb="kabu2" data-r="6"><img src="assets/kabu2.jpg" alt="Kabu the cat sitting" loading="lazy"></figure>
+        <svg class="cat-star" aria-hidden="true"><use href="#star"/></svg>
+      </div>
+      <div class="cat-r">
+        <h2 class="cat-title"><span id="catTitle" aria-label="Kabu"></span><small>卡布</small></h2>
+        <p class="cat-p" data-i18n="catP">卡布是家里真正的主人。每天的工作是巡视窗台、监督日落，偶尔在我写作的时候躺上键盘，替小说加几行没人看得懂的字。</p>
+        <div class="cat-facts mono" id="catFacts"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-label="Contact">
+    <div class="ct-head"><span class="mono" data-i18n="cK2">联系 · CONTACT</span><span class="mono">(06)</span></div>
+    <h2 class="w-title ct-title" id="ctTitle" aria-label="Say hello"></h2>
+    <div class="d-intro"><p id="ctIntro"></p><div class="terms mono" id="ctTerms"></div></div>
+    <div id="ctRows"></div>
+  </section>
+  <footer class="ft mono"><span>© 2026 ZXQ</span><span class="logo">ZXQ</span><span class="r" id="clock">--:--:--</span></footer>
+</main>
+<main id="detail" class="view" hidden></main>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const G=typeof gsap!=='undefined';
+const root=document.documentElement;
+let INK='#15130f',PAPER='#ecebe5';
+function readColors(){const cs=getComputedStyle(root);INK=cs.getPropertyValue('--ink').trim();PAPER=cs.getPropertyValue('--paper').trim();if(RY)RY._d=0}
+
+const PH={
+ car:['雨夜加油站','Rain, fuel, midnight','724/1084'], aston:['车库前的夜','Driveway nights','4/3'], ski:['刻滑，新雪','Carving fresh snow','3/2'],
+ lounge:['热带午后','Tropic afternoon','3/4'], xmas:['冬夜灯火','Winter lights','3/4'], whistler:['惠斯勒的雪道','Whistler runs','4/3'],
+ miami:['迈阿密的阳台','Miami balcony','3/4'], tactical:['装备检查','Gear check','3/4'], plane:['降落航线下','Under the flight path','4/3'],
+ meet:['摩天轮下的车聚','Supercars under the wheel','3/2'], canyon:['大峡谷','Grand Canyon','4/3'], sim:['模拟器座舱','The sim rig','4/3'],
+ bmw:['BMW M 赛道培训','BMW M track training','3/2'], night8:['停车场的尾灯','Taillights after dark','4/3'], sunset:['太平洋日落','Pacific sunset','3/4'],
+ starlight:['星光拱门','Under the star lights','3/4'], antelope:['羚羊峡谷','Antelope Canyon','724/1084'], desert:['沙漠营地','Desert camp','4/3'],
+ rim:['大峡谷边缘','On the rim','3/4'], dbx:['匹兹堡的黄昏','Pittsburgh at dusk','3/4'], helmet:['头盔与城市','Helmet & skyline','3/4'],
+ dbx2:['荧光夹克','Hi-vis afternoon','3/4'], library:['书架之城','City of shelves','3/4'], chichen:['奇琴伊察','Chichén Itzá','3/4'],
+ resort:['海边的夜','Night by the sea','3/4'], lawn:['卡内基梅隆的草坪','The CMU lawn','3/2'], grad:['毕业那天','Graduation day','2/3'],
+ grad2:['台阶上的学位袍','Gown on the steps','3/2'], flowers:['典礼之后','After the ceremony','3/2'], dinner:['等上菜','Waiting for dinner','3/4'],
+ stage:['舞台上','On stage','2/3'], kabu1:['窗边的卡布','Kabu at the window','3/4'], kabu2:['卡布在发呆','Kabu, lost in thought','3/4'], kabu3:['抬头看我','Looking up at me','3/4'], kabu4:['盯着逗猫棒','Eyes on the feather','3/5'], kabu5:['尾巴竖起来了','Tail up, coming over','3/4'],
+ ski2:['刻滑','Carving','3/2'], snowhill:['雾凇雪场','Rime-frosted slopes','3/2'], snowangel:['在雪地上躺一会儿','A break in the snow','4/3'],
+ couloir:['岩壁边的雪道','Along the rock wall','686/1144'], peaks:['雪山全景','Peaks panorama','4/3'], frost:['雾凇林','Frosted trees','3/4'],
+ birch:['山顶的白桦','Birch at the top','3/4'], vista:['阳光下的雪道','Sunlit run','3/4'], f8:['白色法拉利','White Ferrari','3/4'],
+ rpm:['红线之前','Before the redline','3/4'], range1:['射击场','At the range','4/3'], ar:['开箱','Case open','3/4'],
+ kit:['装备摆好','Kit laid out','4/3'], aim:['瞄准','On the scope','4/3'], bench:['靶场的午后','Afternoon at the bench','4/3'],
+ target:['靶纸','The target','3/4'], warriors:['西部半决赛 G5','West semis, Game 5','3/4'], amf1:['F1 围场','F1 paddock','3/4'],
+ garage:['法拉利车库','Ferrari garage','4/3'], leclerc:['迈阿密站，16 号','Miami GP, car 16','1168/672'],
+ merc:['维修区里的梅赛德斯','Mercedes down the pit lane','1188/661'], paddock:['迈阿密围场','Miami paddock','4/3'], talk:['围场里的分享会','A paddock talk','3/4'],
+ safety:['FIA 安全车','FIA safety cars','4/3'], amgarage:['阿斯顿·马丁车库','Aston Martin garage','4/3'],
+ raptors:['场边第一排','Courtside, front row','1290/1068'], cavsraps:['猛龙对骑士','Raptors vs Cavs','1290/1171'], cavs:['骑士主场','Cavs at home','4/3'],
+ warlakers:['勇士对湖人','Warriors vs Lakers','4/3'], cablebus:['墨西哥城的缆车','Cablebús over Mexico City','16/9'], glassdome:['彩色玻璃穹顶','Stained-glass dome','3/4'],
+ seaplane:['温哥华的水上飞机','Seaplane, Vancouver','4/3'], nyc:['曼哈顿夜景','Manhattan at night','4/3'], timessq:['时代广场','Times Square','3/4'],
+ duck:['火焰烤鸭','Duck in flames','9/16'], carpaccio:['红酒与生牛肉','Red wine & carpaccio','3/4'], izakaya:['居酒屋','Izakaya night','360/424'],
+ hotpot:['重庆火锅','Chongqing hot pot','4/3'], bayview:['湖景与一杯酒','A drink over the lake','3/4'], rooftop:['天台鸡尾酒','Rooftop cocktail','3/4'],
+ sarasota:['海边的晚风','Evening by the bay','4/3'], handroll:['手卷与清酒','Hand rolls & a cold drink','3/4'], edition:['泳池边干杯','Cheers by the pool','3/4'],
+ pasta:['意面午餐','Pasta lunch','3/4'], margarita:['玛格丽特','Margaritas','3/4'],
+ italian:['意式餐厅的下午','Afternoon at the trattoria','3/4'], dimsum:['精致粤菜','Fine Cantonese','4/3'], cake:['生日蛋糕','Birthday cake','3/4'],
+ astons:['三台阿斯顿·马丁','Three Aston Martins','4/3'], steak:['牛排与烤土豆','Steak & roast potatoes','3/4'], baipork:['挂着的白肉','Hanging pork slices','4/3'],
+ hotpot2:['鸳鸯锅','Split hot pot','4/3'], brunch:['早午餐','Brunch','4/3'], kbbq:['韩式烤肉','Korean BBQ','4/3'],
+ waves:['浪花与台阶','Waves and stairs','1048/1400'], inuk:['惠斯勒山顶','Whistler summit','4/3']
+};
+const HOB=[
+ {id:'racing',en:'Racing',zh:'赛车',terms:['Apex','Trail-brake','Lap delta','Heel-toe'],
+  i:['赛车对我来说是一门精确的手艺。在 BMW M 的赛道培训里学刹车点和走线，回到家坐进模拟器继续跑圈。速度是结果，干净的一圈才是目标。','Racing is a craft of precision. I learned brake points and lines at BMW M track training, then kept lapping at home in the sim rig. Speed is the result; a clean lap is the goal.'],
+  g:[{p:'bmw',s:'L'},{p:'car',s:'S',ar:'4/5'},{p:'sim',s:'M'},{p:'helmet',s:'M',ar:'4/5'},{q:['一圈，再一圈。','One more lap.'],s:'L'}]},
+ {id:'throttle',en:'Throttle',zh:'飙车',terms:['7,800 rpm','Launch','Redline','Night run'],
+  i:['深夜的直道、引擎的回声、被雨打湿的车漆。和朋友们把车停在摩天轮下，或者停在机场跑道的尽头，看飞机从头顶落下。','Empty straights at night, the echo of an engine, paint wet with rain. Parking with friends under a Ferris wheel, or at the end of a runway, watching planes land overhead.'],
+  g:[{p:'meet',s:'L'},{p:'car',s:'S',ar:'4/5'},{p:'aston',s:'M'},{p:'plane',s:'M'},{p:'night8',s:'S',ar:'4/5'},{p:'dbx',s:'S',ar:'4/5'},{p:'dbx2',s:'S',ar:'4/5'},{p:'astons',s:'L',ar:'16/10'},{p:'f8',s:'S',ar:'4/5'},{p:'rpm',s:'S',ar:'4/5'},{q:['油门踩下去的那一秒，世界很安静。','The second you floor it, the world goes quiet.'],s:'M'}]},
+ {id:'skiing',en:'Skiing',zh:'滑雪',terms:['Carve','Edge angle','Black run','Whistler'],
+  i:['冬天最好的去处是惠斯勒。坐缆车到山顶，在石头人旁边停一下，然后立刃、压雪、换刃，把雪道刻成一道干净的弧线。','Winter means Whistler. Ride the lift to the summit, pause by the inukshuk, then edge, press and switch, carving the run into one clean arc.'],
+  g:[{p:'ski2',s:'L'},{p:'couloir',s:'S',ar:'4/5'},{p:'inuk',s:'M'},{p:'peaks',s:'M'},{p:'frost',s:'S',ar:'4/5'},{p:'birch',s:'S',ar:'4/5'},{p:'vista',s:'S',ar:'4/5'},{p:'snowangel',s:'L'},{p:'ski',s:'S',ar:'4/5'},{p:'whistler',s:'M'},{p:'snowhill',s:'M'},{q:['雪很安静，刃很响。','The snow is quiet. The edges are loud.'],s:'L'}]},
+ {id:'food',en:'Food',zh:'美食',terms:['Hot pot','Omakase','Natural wine','Last call'],
+  i:['吃饭是我认识一座城市最快的方式。重庆火锅的红油、居酒屋的炸鸡和柠檬沙瓦、桌边点火的烤鸭，还有每座城市天台上的那一杯。','Eating is the fastest way I get to know a city. The red oil of Chongqing hot pot, izakaya fried chicken with a lemon sour, a duck set on fire tableside, and one drink on a rooftop in every city.'],
+  g:[{p:'hotpot',s:'L',ar:'16/10'},{p:'duck',s:'S',ar:'4/5'},{p:'carpaccio',s:'M',ar:'4/5'},{p:'handroll',s:'M',ar:'4/5'},{p:'izakaya',s:'S',ar:'4/5'},{p:'pasta',s:'S',ar:'4/5'},{p:'steak',s:'S',ar:'4/5'},{p:'hotpot2',s:'M'},{p:'baipork',s:'M'},{p:'italian',s:'S',ar:'4/5'},{p:'cake',s:'S',ar:'4/5'},{p:'dimsum',s:'M'},{p:'kbbq',s:'M'},{p:'brunch',s:'L',ar:'16/10'},{p:'margarita',s:'S',ar:'4/5'},{p:'sarasota',s:'L',ar:'16/10'},{p:'edition',s:'S',ar:'4/5'},{p:'rooftop',s:'S',ar:'4/5'},{p:'bayview',s:'S',ar:'4/5'},{q:['先吃饭，再说。','Food first. Everything else later.'],s:'L'}]},
+ {id:'shooting',en:'Shooting',zh:'射击',terms:['10 m','25 m','X-ring','Plate carrier'],
+  i:['射击是把整个世界缩小成一个准星。穿好装备、检查器材、调整呼吸，在扣下扳机前的那半秒，什么都不用想。','Shooting shrinks the whole world to one reticle. Gear on, kit checked, breathing settled, and for the half second before the trigger breaks, nothing else exists.'],
+  g:[{p:'aim',s:'L'},{p:'target',s:'S',ar:'4/5'},{p:'bench',s:'M'},{p:'kit',s:'M'},{p:'tactical',s:'S',ar:'4/5'},{p:'ar',s:'S',ar:'4/5'},{p:'range1',s:'S',ar:'4/5'},{q:['呼吸、停顿、扣压。','Breathe. Hold. Squeeze.'],s:'L'}]},
+ {id:'travel',en:'Travel',zh:'旅行',terms:['Departures','Gate open','TZ ±12','Window seat'],
+  i:['从羚羊峡谷的光束、奇琴伊察的金字塔，到大峡谷的护栏边、沙漠里的帐篷和墨西哥城的书架之城。每到一个地方，我都会想：这里能写成哪一章？','From the light beams of Antelope Canyon and the pyramid at Chichén Itzá to the Grand Canyon rim, a tent in the desert and a city of bookshelves in Mexico City. Everywhere I go, I wonder which chapter it could become.'],
+  g:[{p:'cablebus',s:'L',ar:'16/9'},{p:'glassdome',s:'S',ar:'4/5'},{p:'antelope',s:'M',ar:'4/5'},{p:'chichen',s:'M',ar:'4/5'},{p:'nyc',s:'L',ar:'16/10'},{p:'timessq',s:'S',ar:'4/5'},{p:'seaplane',s:'M'},{p:'desert',s:'L'},{p:'rim',s:'S',ar:'4/5'},{p:'library',s:'S',ar:'4/5'},{p:'resort',s:'S',ar:'4/5'},{p:'miami',s:'S',ar:'4/5'},{p:'canyon',s:'S',ar:'4/5'},{p:'starlight',s:'S',ar:'4/5'},{p:'sunset',s:'S'},{p:'lounge',s:'S'},{p:'waves',s:'M'},{p:'plane',s:'L'},{q:['下一站？','Next stop?'],s:'M'}]},
+ {id:'events',en:'Game Day',zh:'赛事',terms:['Pit lane','Paddock','Game 5','Courtside'],
+  i:['我喜欢看比赛，尤其是 F1 和篮球。在迈阿密的维修区看 16 号法拉利驶过，在围场里戴上车队的耳机；也会穿上 30 号球衣，坐进勇士主场的看台，等季后赛开场。','I love live sport, F1 and basketball most of all. Watching the No. 16 Ferrari roll down the pit lane in Miami, putting on team headsets in the paddock, or pulling on a No. 30 jersey to wait for tip-off at a Warriors playoff game.'],
+  g:[{p:'leclerc',s:'L',ar:'16/9'},{p:'merc',s:'M',ar:'16/9'},{p:'amgarage',s:'M',ar:'16/9'},{p:'paddock',s:'L',ar:'16/10'},{p:'amf1',s:'S',ar:'4/5'},{p:'garage',s:'M'},{p:'safety',s:'M'},{p:'talk',s:'S',ar:'4/5'},{p:'warlakers',s:'L',ar:'16/10'},{p:'warriors',s:'S',ar:'4/5'},{p:'raptors',s:'M'},{p:'cavsraps',s:'M'},{p:'cavs',s:'L',ar:'16/10'},{q:['现场的声音，屏幕给不了。','No screen gives you the sound of being there.'],s:'L'}]}
+];
+const NOV={
+ schuylkill:{zh:'隐藏的斯库基尔河',en:'The Schuylkill River',vol:'Vol. I',img:'assets/schuylkill.jpg',sp:'#03070c',tags:[['长篇小说','Novel']],place:['费城','Philadelphia'],
+  q:['体面之下藏着一桩无人知晓的罪，可一场写得足够诚恳的忏悔，会不会只是另一张面具？','Beneath the composure lies a crime no one knows of. Could a confession written honestly enough be just another mask?'],syn:[["斯库基尔河穿过费城，荷兰语意为“隐藏的河”，能把掉进去的东西藏在黑水与冰层底下，次日从桥上看，什么都看不出来。", "二十二岁那年，小城出身的工科硕士许言来到费城常春藤名校，把父亲半辈子的积蓄算成每天三十一美元。迎新会角落里，他遇见从容优雅、说话前总先停顿半秒钟的沈光。沈光教他念河名，带他看美术馆里只能从小孔偷看的木门。许言开始模仿他：买同样的深灰色大衣，学他的停顿与句子，爱上他注视过的女孩。", "还有总用“我没事”挡住一切的宋以宁、只会用钱对人好的高致远，以及在川菜馆打工、从不发问却总在深夜留一盒热饭的李恩慈。那年冬天，沈光体面的生活裂开缝隙，一个秘密被许言看见。一月深夜，手机响了四十一秒，他没有接。几天后，沈光的名字出现在全校悼念邮件里。", "十年后，许言重返费城参加沈光奖学金十周年典礼，决定写下那个冬天。子非鱼，安知鱼之乐。体面之下藏着一桩无人知晓的罪，可一场写得足够诚恳的忏悔，会不会只是另一张面具？"],["The Schuylkill runs through Philadelphia. In Dutch its name means “hidden river”: whatever falls in is kept beneath the black water and the ice, and from the bridge the next day you cannot see a thing.", "At twenty-two, Xu Yan, an engineering master’s student from a small town, arrives at an Ivy League school in Philadelphia and turns half of his father’s life savings into thirty-one dollars a day. In a corner of the welcome party he meets Shen Guang, poised and elegant, who always pauses half a second before he speaks. Shen teaches him to say the river’s name and takes him to the museum door you can only peer through a peephole. Xu Yan starts to copy him: the same charcoal coat, the same pauses and sentences, and he falls for the girl Shen once looked at.", "There is also Song Yining, who blocks everything with “I’m fine”; Gao Zhiyuan, who only knows how to be kind with money; and Li Enci, who works at a Sichuan restaurant, never asks questions, yet always leaves a box of hot food late at night. That winter, cracks open in Shen Guang’s graceful life, and Xu Yan sees a secret. Late one January night his phone rings for forty-one seconds. He does not answer. A few days later, Shen Guang’s name appears in a campus-wide memorial email.", "Ten years later, Xu Yan returns to Philadelphia for the tenth anniversary of the Shen Guang Scholarship and decides to write down that winter. You are not a fish; how would you know the joy of fish? Beneath the composure lies a crime no one knows of. But could a confession written honestly enough be just another mask?"]],next:'pittsburgh'},
+ pittsburgh:{zh:'匹兹堡没有海',en:'Pittsburgh Has No Sea',vol:'Vol. II',img:'assets/pittsburgh.jpg',tags:[['长篇小说','Novel'],['青春校园','Campus youth'],['都市情感','Urban romance']],place:['匹兹堡','Pittsburgh'],
+  q:['有些人站在河的那一边，却让我看见了比海更辽阔的青春。','Some people stood on the far side of the river, and showed me a youth wider than any sea.'],syn:[["匹兹堡没有海，却住着一群从海的另一边赶来的年轻人。", "十八岁的陈屿，带着对大学生活的期待来到这里。起初，留学是陌生的街道、听不完的课程，以及隔着时差打回家的电话。后来，生活里渐渐有了等他一起吃饭的朋友，也有了一个让他反复点开聊天框的人。", "他们在宿舍里聊到深夜，临时起意奔赴远方，把一句玩笑记在心里，又把认真的话说得轻描淡写。有人习惯主动，有人总在犹豫；有人看起来什么都不缺，却也会为等不到的消息失眠。", "离开熟悉的生活以后，他们终于可以自己决定去哪里、和谁同行，却未必知道怎样表达喜欢，怎样面对差距，怎样留住一段珍贵的关系。", "这是一群留学生关于友情、爱情与成长的故事。关于那些当时觉得稀松平常，后来却记了很久的日子。"],["Pittsburgh has no sea, yet it is home to a group of young people who came from the other side of one.", "Eighteen-year-old Chen Yu arrives full of hopes for college life. At first, studying abroad means unfamiliar streets, endless lectures and calls home across time zones. Slowly, his life fills with friends who wait for him at dinner, and with one person whose chat he keeps opening again and again.", "They talk in the dorm until late at night, set off for faraway places on a whim, hold on to a passing joke and make light of the things they truly mean. Some always make the first move, some always hesitate; some seem to have everything, yet still lie awake waiting for a message that never comes.", "Away from the lives they knew, they can finally decide where to go and with whom, but not necessarily how to say they like someone, how to face the gaps between them, or how to keep a relationship worth keeping.", "This is a story of friendship, love and growing up among international students. About days that felt ordinary at the time, and that they remembered for a long time after."]],next:'schuylkill'}
+};
+
+const L=a=>a[lang==='zh'?0:1];
+
+/* ================= i18n ================= */
+const T={
+ zh:{meta:'ZXQ<br>车手 · 滑雪者 · 小说作者<br>宾夕法尼亚，美国<br>© 2026',n1:'关于',n2:'热爱',n3:'影像',n4:'作品',n5:'相册',n6:'联系',cK2:'联系 · CONTACT',n7:'卡布',catK:'卡布 · KABU',catP:'卡布是家里真正的主人。每天的工作是巡视窗台、监督日落，偶尔在我写作的时候躺上键盘，替小说加几行没人看得懂的字。',hdt1:'在赛道和雪道之间写作。',hdt2:'两部长篇小说',hdt3:'去读',
+  strip:['车手','滑雪者','吃货','射击','旅行者','小说作者','宾夕法尼亚','全速前进'],
+  aboutBar:'关于 · ABOUT',pasBar:'热爱 · PASSIONS',pasFoot:'点击任意一格进入',
+  about:['<p>我是 Jesse 张西峤。白天和深夜，我都在追速度：在赛道上找刹车点，在空旷的公路上踩下油门，在雪道上压出一道弧线。</p>','<p>安静的时候去射击场屏住呼吸，饿了就满城找好吃的。剩下的日子都在路上，或者坐在 F1 围场和篮球馆的看台上，然后把这一切写进小说。</p>'],
+  allPh:'全部照片 →',b1:"斯库基尔河穿过费城，意为“隐藏的河”。二十二岁那年，许言在费城名校模仿着沈光的大衣、停顿与目光，却在冬天看见了他体面下的裂缝，没接那通四十一秒的电话。十年后他重返故地，写下那个冬天——可一场诚恳的忏悔，会不会只是另一张面具？",b2:"十八岁，陈屿跨过大洋，来到匹兹堡。在这座没有海的城市，他遇见了让自己心动的人，也交到了几个舍不得走散的朋友。陌生的校园、热闹的旅途、说不出口的喜欢——他们一边笨拙地靠近彼此，一边学着长大。",readMore:'进入作品页',
+  crawl:['我的','车库'],crawlEnd:['四台车<br>一条路',['卡宴装得下朋友、雪板和一后备箱的零食，冬天往雪山开；M850i 留给深夜空旷的高速，八缸的声音是最好的歌单；DBX 负责每一次说走就走的长途，从城市一路开到海边；296 平时安静地停着，只在赛道日醒来。','它们性格不同，却都把我带到过想去的地方。有些路是为了到达，有些路只是为了开。我把路上看到的、想到的，一点点写进小说里。'],'下一段路，还在写 →'],goK:'下一站',goP:'赛道、雪山，还是下一本书？<a class="ul" href="#contact">在下方联系我</a>。'},
+ en:{meta:'ZXQ<br>Driver · Skier · Novelist<br>Pennsylvania, USA<br>© 2026',n1:'About',n2:'Passions',n3:'Frames',n4:'Works',n5:'Gallery',n6:'Contact',cK2:'Contact · 联系',n7:'Kabu',catK:'Kabu · 卡布',catP:'Kabu is the real head of the house. Daily duties: patrolling the windowsill, supervising sunsets, and now and then lying on my keyboard to add a few lines to the novel that no one can read.',hdt1:'Writing between the track and the slope.',hdt2:'Two novels',hdt3:'Read',
+  strip:['Driver','Skier','Foodie','Shooter','Traveler','Novelist','Pennsylvania','Full throttle'],
+  aboutBar:'About · 关于',pasBar:'Passions · 热爱',pasFoot:'Pick any tile to go in',
+  about:['<p>I am Jesse, 张西峤. Day or night, I chase speed: finding brake points on the track, opening the throttle on an empty road, carving an arc down the slope.</p>','<p>When it is quiet I hold my breath at the range; when I am hungry I hunt down the best food in town. The rest of the time I am on the road, or trackside at F1 and courtside at basketball games, and then I write it all into novels.</p>'],
+  allPh:'All photos →',b1:"The Schuylkill runs through Philadelphia; its name means “hidden river.” At twenty-two, at an elite school in Philadelphia, Xu Yan copied Shen Guang’s coat, his pauses and his gaze, until one winter he saw the crack beneath Shen’s composure and let a forty-one-second call go unanswered. Ten years later he returns to write that winter. But could an honest confession be just another mask?",b2:"At eighteen, Chen Yu crosses an ocean to Pittsburgh. In this city without a sea he meets someone who makes his heart race, and a few friends he can’t bear to lose. An unfamiliar campus, noisy road trips, feelings he can’t put into words: clumsily, they move closer to one another, and learn to grow up.",readMore:'Open the book page',
+  crawl:['My','Garage'],crawlEnd:['Four cars<br>One road',['The Cayenne fits friends, skis and a trunk full of snacks, and heads for the mountains in winter. The M850i is saved for empty highways after midnight; the V8 is the best playlist. The DBX takes every spur-of-the-moment road trip, from the city all the way to the coast. The 296 sits quietly most days and only wakes up on track days.','Different characters, same idea: each of them has taken me somewhere I wanted to be. Some roads are about arriving. Some are only about driving. Whatever I see and think along the way ends up, bit by bit, in my novels.'],'The next stretch is still being written →'],goK:'Next stop',goP:'The track, the mountain, or the next book? <a class="ul" href="#contact">Get in touch below</a>.'}
+};
+var lang='zh'; try{const s=localStorage.getItem('zxq-lang'); if(s==='en'||s==='zh') lang=s;}catch(e){}
+const GL='01#/\\<>*+=';
+function scramble(el,to,dur=650){
+  if(reduce||to.includes('<')){el.innerHTML=to;return}
+  const from=el.textContent,len=Math.max(from.length,to.length),r=[...Array(len)].map(()=>Math.random()*.6),t0=performance.now();
+  cancelAnimationFrame(el._sr);
+  const step=now=>{const p=Math.min(1,(now-t0)/dur);let o='';for(let i=0;i<len;i++){o+=p>=r[i]+.4?(to[i]||''):p>=r[i]?GL[(Math.random()*GL.length)|0]:(from[i]||'')}el.textContent=o;if(p<1)el._sr=requestAnimationFrame(step);else el.textContent=to};
+  el._sr=requestAnimationFrame(step);
+}
+
+/* ================= slot-roll characters ================= */
+const DIRS=['v','vn','h','hn'];
+function charsHTML(text){return [...text].map(c=>c===' '?'<span class="ch" style="width:.25em"></span>':`<span class="ch" data-d="v"><span class="ci"><b>${c}</b><b class="cp" aria-hidden="true">${c}</b><b class="cp" aria-hidden="true">${c}</b></span></span>`).join('')}
+function roll(ch,delay=0,dur=1.1){
+  if(!G||reduce) return;
+  const d=DIRS[(Math.random()*4)|0]; ch.dataset.d=d; const ci=ch.firstChild;
+  const from={v:{yPercent:200,xPercent:0},vn:{yPercent:-200,xPercent:0},h:{xPercent:200,yPercent:0},hn:{xPercent:-200,yPercent:0}}[d];
+  gsap.fromTo(ci,from,{xPercent:0,yPercent:0,duration:dur,delay,ease:'expo.inOut',overwrite:true});
+}
+function rollAll(el,stagger=.05,base=0){[...el.querySelectorAll('.ch[data-d]')].forEach((c,i)=>roll(c,base+i*stagger))}
+function hoverRoll(el){el.querySelectorAll('.ch[data-d]').forEach(c=>c.addEventListener('pointerenter',()=>{if(!c._busy){c._busy=1;roll(c,0,.9);setTimeout(()=>c._busy=0,900)}}))}
+
+const HT=$('#heroTitle');
+function buildHero(){HT.innerHTML=`<span class="word">${charsHTML('DRIVER')}</span><svg class="star" aria-hidden="true"><use href="#star"/></svg><span class="word">${charsHTML('WRITER')}</span>`;hoverRoll(HT)}
+function fitHero(){
+  const mob=innerWidth<760, star=HT.querySelector('.star');
+  HT.style.flexDirection=mob?'column':'row'; HT.style.alignItems=mob?'flex-start':'center';
+  HT.style.fontSize='100px';
+  const words=[...HT.querySelectorAll('.word')]; const ww=Math.max(...words.map(w=>w.scrollWidth)), tot=words.reduce((a,w)=>a+w.scrollWidth,0);
+  const avail=HT.clientWidth-24;
+  HT.style.fontSize=(mob?avail/ww*100*.98:avail/(tot+32+40)*100)+'px';
+  star.style.alignSelf=mob?'flex-end':''; star.style.margin=mob?'-.34em 0 .02em':'';
+}
+function buildStrips(){}
+
+/* ================= about + mosaic ================= */
+const MOS=[
+ ['t','racing',1,1,2,1],['p','bmw',3,1,1,1,'racing'],
+ ['p','meet',2,2,2,1,'throttle'],['p','sim',4,2,1,1,'racing'],
+ ['t','throttle',1,3,2,1],['p','night8',4,3,1,1,'throttle'],
+ ['p','inuk',1,4,1,1,'skiing'],['t','skiing',2,4,2,1],['p','whistler',4,4,1,1,'skiing'],
+ ['t','food',1,5,2,1],['p','hotpot',3,5,1,1,'food'],['p','duck',4,5,1,1,'food'],
+ ['p','tactical',1,6,1,2,'shooting'],['t','shooting',2,6,2,1],['p','aim',4,6,1,1,'shooting'],
+ ['s','',3,7,1,1],['p','target',4,7,1,1,'shooting'],
+ ['t','travel',1,8,2,1],['p','antelope',3,8,1,1,'travel'],['p','miami',4,8,1,1,'travel'],
+ ['p','leclerc',1,9,2,1,'events'],['t','events',3,9,2,1],['p','warriors',1,10,1,1,'events'],['p','garage',2,10,1,1,'events'],['s','',3,10,1,1],['p','amf1',4,10,1,1,'events']
+];
+function buildAbout(){
+  $('#aboutText').innerHTML=T[lang].about.join('');
+  $('#mosaic').innerHTML=MOS.map(([ty,k,c,r,cs,rs,go])=>{
+    const pos=`grid-column:${c}/span ${cs};grid-row:${r}/span ${rs}`;
+    if(ty==='s') return `<div class="cell st" style="${pos}" aria-hidden="true"><svg><use href="#star"/></svg></div>`;
+    if(ty==='p') return `<a class="cell ph" href="#${go}" style="${pos}" aria-label="${go}"><img src="assets/${k}.jpg" alt="" loading="lazy"></a>`;
+    const h=HOB.find(x=>x.id===k), i=HOB.indexOf(h);
+    return `<a class="cell tx" href="#${k}" style="${pos}"><div class="in"><span class="k mono"><span>#${String(i+1).padStart(2,'0')}/${String(HOB.length).padStart(2,'0')}</span><span>${h.terms[0]}</span></span><div><div class="nm">${h.en}</div><div class="zh">${h.zh}</div></div></div><div class="mask"><svg><use href="#star"/></svg><span class="nm2">${lang==='zh'?'进入 '+h.zh:'Enter '+h.en} →</span></div></a>`;
+  }).join('');
+}
+
+/* ================= frames scene ================= */
+const CARDS=[['bmw',''],['antelope','tall'],['meet',''],['sunset','tall'],['inuk',''],['lawn',''],['chichen','tall'],['leclerc',''],['helmet','tall'],['grad2','']];
+const ROWS=['J','E','S','S','E'];
+function buildScene(){
+  const sc=$('#frScene'); let h='';
+  ROWS.forEach((Lt,r)=>{for(let i=0;i<40;i++) h+=`<span class="lt" data-r="${r}" data-i="${i}">${Lt}</span>`});
+  h+=CARDS.map(([k,c],i)=>`<figure class="card ${c}" data-lb="${k}"><div class="ph"><img src="assets/${k}.jpg" alt="${PH[k][1]}" loading="lazy"></div><figcaption><span>${L(PH[k])}</span><span>#F-${String(i+1).padStart(2,'0')}/${String(CARDS.length).padStart(2,'0')}</span></figcaption></figure>`).join('');
+  sc.innerHTML=h;
+  sc.querySelectorAll('.card').forEach(c=>c.addEventListener('click',()=>openLB(CARDS.map(x=>x[0]),c.dataset.lb)));
+}
+function buildCat(){
+  const F=lang==='zh'?[['名字','卡布 · KABU'],['职位','家里的主人'],['爱好','看窗外、晒太阳、发呆'],['技能','精准地坐在你要用的东西上'],['状态','<span class="live">正在巡视窗台</span>']]
+                     :[['Name','Kabu · 卡布'],['Title','Head of household'],['Hobbies','Window watching, sunbathing, staring'],['Skill','Sitting exactly where you need to be'],['Status','<span class="live">On windowsill patrol</span>']];
+  $('#catFacts').innerHTML=F.map(([a,b])=>`<span><span>${a}</span><span>${b}</span></span>`).join('');
+}
+(function(){const st=document.querySelector('.cat-stage');
+  st.querySelectorAll('.cat-ph').forEach(f=>f.addEventListener('click',()=>openLB(['kabu1','kabu2','kabu3','kabu4','kabu5'],f.dataset.lb)));
+  if(!G||reduce)return;
+  const ph=[...st.querySelectorAll('.cat-ph')], depth=[1,1.3,.8,1.1,1.5];
+  st.addEventListener('pointermove',e=>{const r=st.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;
+    ph.forEach((f,i)=>{const d=depth[i%5],r0=+f.dataset.r;gsap.to(f,{rotateY:px*32*d,rotateX:-py*24*d,rotate:r0+px*5*(i%2?-1:1),x:px*36*d*(i%2?1:-1),y:py*26*d*(i%2?1:-1),duration:.9,ease:'power3.out'})})});
+  st.addEventListener('pointerleave',()=>ph.forEach(f=>gsap.to(f,{rotateY:0,rotateX:0,x:0,y:0,rotate:+f.dataset.r,duration:1.4,ease:'elastic.out(1,.4)'})));
+})();
+const EMAIL='jessezhang04@gmail.com';
+function buildContact(){
+  const U2=k=>UI[lang][k];
+  $('#ctIntro').textContent=U2('cIntro');
+  $('#ctTerms').innerHTML=`<span><span>Jesse · 张西峤</span><span>01</span></span><span><span>Pennsylvania, USA</span><span>02</span></span><span><span>${EMAIL}</span><span>03</span></span>`;
+  const C=[['Email',EMAIL,lang==='zh'?'写信给我':'Write to me','mailto:'+EMAIL],
+           ['Instagram','@jessezhangphotograph',U2('cPh'),'https://www.instagram.com/jessezhangphotograph/'],
+           ['LinkedIn','in/xiqiaozhang',U2('cWork'),'https://www.linkedin.com/in/xiqiaozhang/'],
+           ['YouTube','Jesse Zhang',U2('cVid'),'https://www.youtube.com/channel/UCx23o7QKndnYVAkWQO0DGLw']];
+  $('#ctRows').innerHTML=C.map((c,i)=>`<a class="ct" href="${c[3]}"${i?' target="_blank" rel="noopener noreferrer"':''}><span class="mono ct-n">0${i+1}</span><b>${c[0]}</b><span class="ct-m"><span class="mono">${c[1]}</span><span class="ct-d">${c[2]}</span>${i?'':`<button type="button" class="ct-copy" id="ctCopy">${lang==='zh'?'复制邮箱':'Copy'}</button>`}</span><svg class="arw"><use href="#arrow"/></svg></a>`).join('');
+  $('#ctCopy').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const b=e.currentTarget;
+    const done=()=>{b.textContent=lang==='zh'?'已复制 ✓':'Copied ✓';setTimeout(()=>b.textContent=lang==='zh'?'复制邮箱':'Copy',1600)};
+    (navigator.clipboard?navigator.clipboard.writeText(EMAIL):Promise.reject()).then(done,()=>{const t=document.createElement('textarea');t.value=EMAIL;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(_){}t.remove();done()})});
+}
+const GARAGE=[{"k":"cayenne","b":"Porsche","n":"Cayenne Coupé","zh":"卡宴 Coupé","t":["SUV 轿跑","SUV Coupé"]},{"k":"m850","b":"BMW","n":"M850i","zh":"M850i","t":["双门轿跑","Coupé"]},{"k":"dbx","b":"Aston Martin","n":"DBX","zh":"DBX","t":["SUV","SUV"]},{"k":"f296","b":"Ferrari","n":"296","zh":"296","t":["混动超跑","Hybrid Berlinetta"]}];
+function buildCrawl(){if(!$('#crText'))return;
+  const zh=lang==='zh', N=GARAGE.length;
+  $('#crText').innerHTML=T[lang].crawl.map(w=>`<div>${w}</div>`).join('')+GARAGE.map((c,i)=>
+    `<div class="gc" data-k="${c.k}"><div class="gc-h mono"><span><b>${String(i+1).padStart(2,'0')}</b> / ${String(N).padStart(2,'0')} · ${c.b}</span><span>${zh?'车库':'Garage'}</span></div>`+
+    `<div class="gc-ph"><img src="assets/car-${c.k}.jpg" alt="${c.b} ${c.n}" loading="lazy"></div><i class="gc-line"></i>`+
+    `<div class="gc-f"><b>${c.n}</b><span><i class="mono" style="font-style:normal">${zh?c.t[0]:c.t[1]}</i><small>${c.zh}</small></span></div></div>`).join('')+
+    `<div class="gc-end"><div class="ge-t">${T[lang].crawlEnd[0]}</div><div class="ge-p">${T[lang].crawlEnd[1].map(p=>`<p>${p}</p>`).join('')}<span class="mono">${T[lang].crawlEnd[2]}</span></div></div>`;
+}
+
+function applyLang(anim){
+  root.lang=lang==='zh'?'zh-CN':'en';
+  $('#langBtn').textContent=lang==='zh'?'EN':'中';
+  $$('[data-i18n]').forEach(el=>{const v=T[lang][el.dataset.i18n];if(v==null||Array.isArray(v))return;anim?scramble(el,v):(el.innerHTML=v)});
+  buildStrips(); buildAbout(); buildCrawl(); buildContact(); buildCat();
+  $$('#frScene .card figcaption span:first-child').forEach((s,i)=>s.textContent=L(PH[CARDS[i][0]]));
+  try{localStorage.setItem('zxq-lang',lang)}catch(e){}
+  if(current!=='home') renderDetail(current,true);
+}
+$('#langBtn').onclick=()=>{lang=lang==='zh'?'en':'zh';applyLang(true)};
+$('#ctBtn').onclick=()=>{if(root.dataset.contrast==='dark')delete root.dataset.contrast;else root.dataset.contrast='dark';readColors()};
+
+/* ================= canvases ================= */
+const DPR=Math.min(devicePixelRatio||1,2);
+function mkCanvas(el){const c={el,ctx:el.getContext('2d'),w:0,h:0,vis:false};
+  c.size=()=>{const r=el.getBoundingClientRect();c.w=r.width;c.h=r.height;el.width=Math.max(1,r.width*DPR);el.height=Math.max(1,r.height*DPR);c.ctx.setTransform(DPR,0,0,DPR,0,0);c._d=0};
+  new IntersectionObserver(([e])=>c.vis=e.isIntersecting).observe(el); return c}
+let mx=innerWidth/2,my=innerHeight/2;
+addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY},{passive:true});
+
+const W=mkCanvas($('#wavesC')); const wm={x:-999,y:-999,s:0}, intro={p:reduce?1:0,z:reduce?1:0};
+const ZM={w:0,h:0,sh:null,bl:null,x0:0,x1:0};
+function buildZMask(){
+  const w=Math.round(W.w),h=Math.round(W.h); if(w<2||h<2)return;
+  const S=2, cw=Math.ceil(w/S), chh=Math.ceil(h/S);
+  const c=document.createElement('canvas');c.width=cw;c.height=chh;const x=c.getContext('2d');
+  let fs=chh*.62; x.font=`${fs}px Anton`; const tw=x.measureText('ZXQ').width; fs=Math.min(fs,fs*cw*(w<700?.6:.7)/tw);
+  x.font=`${fs}px Anton`; x.textAlign='center'; x.textBaseline='middle'; x.fillStyle='#fff';
+  const ty=chh*.52; x.fillText('ZXQ',cw/2-(w<700?6:7)*1.3/S,ty);
+  const sh=x.getImageData(0,0,cw,chh).data;
+  const c2=document.createElement('canvas');c2.width=cw;c2.height=chh;const x2=c2.getContext('2d');
+  x2.filter=`blur(${Math.max(4,fs*.06)}px)`; x2.drawImage(c,0,0);
+  const bl=x2.getImageData(0,0,cw,chh).data;
+  ZM.sh=new Float32Array(cw*chh); ZM.bl=new Float32Array(cw*chh);
+  for(let i=0;i<cw*chh;i++){ZM.sh[i]=sh[i*4+3]/255;ZM.bl[i]=bl[i*4+3]/255}
+  const mw=x.measureText('ZXQ').width; ZM.x0=(cw-mw)/2*S; ZM.x1=(cw+mw)/2*S;
+  ZM.w=cw;ZM.h=chh;ZM.S=S;
+}
+function zs(arr,x,y){const i=(x/ZM.S)|0,j=(y/ZM.S)|0;if(i<0||j<0||i>=ZM.w||j>=ZM.h)return 0;return arr[j*ZM.w+i]}
+function drawWaves(t){
+  const {ctx,w,h}=W; ctx.clearRect(0,0,w,h);
+  if(!ZM.sh||Math.abs(ZM.w*ZM.S-w)>3||Math.abs(ZM.h*ZM.S-h)>3) buildZMask();
+  const r=W.el.getBoundingClientRect(), lx=mx-r.left, ly=my-r.top, inside=lx>0&&lx<w&&ly>0&&ly<h;
+  if(wm.x<-900){wm.x=lx;wm.y=ly}
+  wm.x+=((inside?lx:wm.x)-wm.x)*.08; wm.y+=((inside?ly:wm.y)-wm.y)*.08; wm.s+=((inside?1:0)-wm.s)*.05;
+  const gap=w<700?6:7, n=Math.ceil(w/gap)+12, step=4, maxY=h*intro.p;
+  const zp=intro.z, A=gap*2.6, span=Math.max(1,ZM.x1-ZM.x0);
+  const outP=new Path2D(), inP=new Path2D();
+  for(let i=0;i<n;i++){
+    const x0=i*gap-gap*6;
+    // left-to-right assembly of the letters
+    const k=Math.max(0,Math.min(1,zp*1.6-(x0-ZM.x0)/span*.6));
+    const ke=k*k*(3-2*k);
+    let px=0,py=0,pin=false,first=true;
+    for(let y=0;;y+=step){
+      const yy=Math.min(y,maxY);
+      const calm=1-.75*ke*Math.min(1,zs(ZM.bl,x0,yy)*1.6);
+      const fold=Math.sin(x0*.0045+t*.35+Math.sin(yy*.006+t*.25)*1.8)*(22+18*Math.sin(yy*.004-t*.2))*calm;
+      const dx=x0-wm.x, dy=yy-wm.y, g=Math.exp(-(dx*dx+dy*dy)/(2*140*140))*wm.s;
+      const b=zs(ZM.bl,x0,yy)*ke;
+      const relief=b*A*(1+.25*Math.sin(t*1.3+yy*.02));
+      const x=x0+fold+relief+Math.sign(dx)*g*70*(1-Math.exp(-Math.abs(dx)/40));
+      const m=zs(ZM.sh,x0,yy)*ke>.5;
+      if(first){(m?inP:outP).moveTo(x,yy);first=false}
+      else if(m!==pin){(pin?inP:outP).lineTo(x,yy);(m?inP:outP).moveTo(px,py);(m?inP:outP).lineTo(x,yy)}
+      else (m?inP:outP).lineTo(x,yy);
+      px=x;py=yy;pin=m;
+      if(yy>=maxY) break;
+    }
+  }
+  ctx.lineWidth=1; ctx.strokeStyle=INK; ctx.globalAlpha=.85; ctx.stroke(outP); ctx.globalAlpha=1;
+  // iridescent molten fill for ZXQ
+  const sh=(t*.12)%1, gr=ctx.createLinearGradient(ZM.x0-w*.2+sh*w*.4,h*.1,ZM.x1+w*.2+sh*w*.4,h*.9);
+  gr.addColorStop(0,'#ff3d1f'); gr.addColorStop(.3,'#ff8a3d'); gr.addColorStop(.5,'#ffd2a8'); gr.addColorStop(.62,'#ff4a6e'); gr.addColorStop(.85,'#7b4dff'); gr.addColorStop(1,'#ff3d1f');
+  ctx.save();
+  ctx.lineWidth=w<700?1.6:1.8; ctx.strokeStyle=gr; ctx.stroke(inP); ctx.restore();
+  // fine highlight sweep
+  const hx=((t*.18)%1.6-.3)*w, hg=ctx.createLinearGradient(hx-80,0,hx+80,0);
+  hg.addColorStop(0,'rgba(255,255,255,0)');hg.addColorStop(.5,'rgba(255,255,255,.9)');hg.addColorStop(1,'rgba(255,255,255,0)');
+  ctx.lineWidth=.8; ctx.strokeStyle=hg; ctx.globalCompositeOperation=root.dataset.contrast==='dark'?'lighter':'source-over'; ctx.stroke(inP); ctx.globalCompositeOperation='source-over';
+}
+
+const R=mkCanvas($('#roomC'));
+function drawRoom(){
+  const {ctx,w,h}=R; ctx.clearRect(0,0,w,h);
+  const sec=$('#about').getBoundingClientRect(); const off=(-sec.top)*.0022;
+  const cx=w/2, cy=h*.5; ctx.strokeStyle=INK; ctx.lineWidth=1;
+  for(let k=0;k<14;k++){
+    const z=(k+1-(((off%1)+1)%1))*.55; const s=1/z; if(s<.05||s>6) continue;
+    const hw=w*.62*s, hh=h*.62*s; ctx.globalAlpha=Math.min(1,s*.9)*.55;
+    ctx.strokeRect(cx-hw,cy-hh,hw*2,hh*2);
+  }
+  ctx.globalAlpha=.35; ctx.beginPath(); const N=10;
+  for(let j=0;j<=N;j++){const fx=j/N*w, fy=j/N*h;
+    ctx.moveTo(cx,cy);ctx.lineTo(fx,-2); ctx.moveTo(cx,cy);ctx.lineTo(fx,h+2);
+    ctx.moveTo(cx,cy);ctx.lineTo(-2,fy); ctx.moveTo(cx,cy);ctx.lineTo(w+2,fy);}
+  ctx.stroke(); ctx.globalAlpha=1;
+}
+
+const B=mkCanvas($('#bulgeC'));
+const lens={works:{x:.5,y:.5},go:{x:.5,y:.5}};
+function drawGrid(C,Ls,strength,cell){
+  const {ctx,w,h}=C; ctx.clearRect(0,0,w,h);
+  const r=C.el.getBoundingClientRect(); const tx=(mx-r.left)/w, ty=(my-r.top)/h, inside=tx>0&&tx<1&&ty>0&&ty<1;
+  Ls.x+=((inside?tx:.5)-Ls.x)*.06; Ls.y+=((inside?ty:.5)-Ls.y)*.06;
+  const cx=Ls.x*w, cy=Ls.y*h, R2=Math.pow(Math.min(w,h)*.42,2);
+  const map=(x,y)=>{const dx=x-cx,dy=y-cy,f=1+strength*Math.exp(-(dx*dx+dy*dy)/R2);return [cx+dx*f,cy+dy*f]};
+  ctx.strokeStyle=INK; ctx.lineWidth=1; ctx.beginPath();
+  const x0=(w%cell)/2, y0=(h%cell)/2;
+  for(let x=x0;x<=w;x+=cell){for(let y=-cell;y<=h+cell;y+=12){const [a,b]=map(x,y);y===-cell?ctx.moveTo(a,b):ctx.lineTo(a,b)}}
+  for(let y=y0;y<=h;y+=cell){for(let x=-cell;x<=w+cell;x+=12){const [a,b]=map(x,y);x===-cell?ctx.moveTo(a,b):ctx.lineTo(a,b)}}
+  ctx.globalAlpha=.5; ctx.stroke(); ctx.globalAlpha=1;
+}
+
+var RY=null;
+function drawRays(){
+  const {ctx,w,h}=RY; ctx.clearRect(0,0,w,h);
+  const cx=w/2, cy=h*.12; ctx.strokeStyle=INK; ctx.lineWidth=1; ctx.globalAlpha=.45; ctx.beginPath();
+  for(let a=0;a<360;a+=5){const rr=a*Math.PI/180; ctx.moveTo(cx,cy); ctx.lineTo(cx+Math.cos(rr)*w*1.6,cy+Math.sin(rr)*w*1.6)}
+  ctx.stroke(); ctx.globalAlpha=1; RY._d=1;
+}
+function sizeAll(){[W,R,B].forEach(c=>c.size()); ZM.sh=null; fitHero()}
+
+/* frames update */
+function sceneUpdate(){
+  const sec=$('#frames'), r=sec.getBoundingClientRect(), vh=innerHeight, vw=innerWidth;
+  const P=Math.max(0,Math.min(1,-r.top/(r.height-vh)));
+  const capW=Math.min(110,vw*.24), capH=Math.min(vh*.74,560);
+  const t=Math.min(1,Math.max(0,(P-.015)/.1)), e=t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+  const ix=(vw-capW)/2*(1-e), iy=(vh-capH)/2*(1-e), rad=capW/2*(1-e);
+  $('#frDark').style.clipPath=`inset(${iy}px ${ix}px round ${rad}px)`;
+  const ring=$('#frRing'); ring.style.width=capW+30+'px'; ring.style.height=capH+30+'px'; ring.style.opacity=1-e;
+  const cap=$('#frCap'); cap.style.opacity=1-Math.min(1,t*2.2); cap.style.transform=`translate(-50%,-50%) scale(${1+e*.8})`;
+  const lts=$$('#frScene .lt'); const fs=parseFloat(getComputedStyle(lts[0]).fontSize), rowH=vh/ROWS.length, span=fs*.72, NL=Math.min(40,Math.ceil(vw/span)+3), total=span*NL;
+  lts.forEach(el=>{
+    const row=+el.dataset.r, i=+el.dataset.i, dir=row%2?1:-1;
+    if(i>=NL){el.style.opacity=0;return}
+    let x=(i*span + dir*P*vw*1.6 + row*span*.37)%total; if(x<0)x+=total; x-=span*1.5;
+    const u=(x+span/2-vw/2)/(vw/2);
+    const y=row*rowH+(rowH-fs*.85)/2;
+    el.style.transform=`translate3d(${x}px,${y}px,${-Math.abs(u)*180}px) rotateY(${-u*40}deg)`;
+    el.style.opacity=Math.min(1,e*1.3);
+  });
+  const N=CARDS.length, start=.12, dur=.24, step=(1-start-dur-.02)/(N-1);
+  $$('#frScene .card').forEach((c,i)=>{
+    const q=(P-start-i*step)/dur;
+    if(q<0||q>1){c.style.visibility='hidden';return} c.style.visibility='visible';
+    const lane=[-.22,.2,-.06,.24,-.18,.1,-.24,.2,0][i%9];
+    const x=(1-q*2)*(vw*.5+c.offsetWidth*.75), z=-Math.pow(q-.5,2)*1000+60;
+    c.style.transform=`translate(-50%,-50%) translate3d(${x}px,${lane*vh}px,${z}px) rotateY(${(q-.5)*-46}deg)`;
+  });
+  const cur=Math.max(0,Math.min(N,Math.floor((P-start)/step)+1));
+  $('#frCount').textContent=String(cur).padStart(2,'0')+' / '+String(N).padStart(2,'0');
+  $('#frBar').style.transform=`scaleX(${P})`;
+}
+function crawlUpdate(){
+  const r=$('#crawl').getBoundingClientRect(), vh=innerHeight;
+  const P=Math.max(0,Math.min(1,-r.top/(r.height-vh)));
+  const el=$('#crText'), H=el.offsetHeight;
+  el.style.transform=`translateX(-50%) rotateX(52deg) translateY(${-P*(H+vh*.05)}px)`;
+  el.querySelectorAll('.gc').forEach(c=>{const b=c.getBoundingClientRect();const p=Math.max(0,Math.min(1,(vh*1.02-b.top)/(vh*.6)));if(c._p!==p){c._p=p;c.style.setProperty('--p',p.toFixed(3))}});
+}
+
+/* covers */
+let covSrc='';
+function tiltCovers(scope){scope.querySelectorAll('.cov').forEach(cv=>{const host=cv.closest('.bk,.nv-l');if(!host||host._t)return;host._t=1;
+  host.addEventListener('pointermove',e=>{if(!G||reduce)return;const r=host.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;
+    gsap.to(cv,{rotateY:-22+px*56,rotateX:4-py*26,duration:.8,ease:'power3.out'})});
+  host.addEventListener('pointerleave',()=>G&&gsap.to(cv,{rotateY:-22,rotateX:4,duration:1.4,ease:'elastic.out(1,.4)'}))})}
+
+setInterval(()=>{$('#clock').textContent=new Date().toLocaleTimeString('en-GB')},1000);
+
+/* ================= pages ================= */
+const ROUTES={gallery:1,schuylkill:1,pittsburgh:1}; HOB.forEach(h=>ROUTES[h.id]=1);
+const UI={zh:{back:'返回首页',next:'下一项',nextNovel:'另一部作品',allSub:'相册',count:'张照片',open:'点开看大图',syn:'简介',genre:'类型',setting:'故事地点',len:'篇幅',lenV:'长篇',made:'以速度与文字构建',rdK:'试读 · 前三章',rdPrev:'← 上一页',rdNext:'下一页 →',rdHint:'点击书页、方向键或左右滑动翻页',rdEnd:'试读到此结束',rdEnd2:'完整版即将出版。谢谢你读到这里。',rdTitle:'试读本 · 第一至三章',cK:'联系 · CONTACT',cSub:'联系',cIntro:'想聊赛车、滑雪、写作，或者一起做点什么？在下面任何一个地方找到我，我都会回复。',cEl:'在别处',cPh:'摄影与日常',cWork:'工作与履历',cVid:'视频',cMail:'邮箱',cMailV:'稍后公开',cBack:'回到首页'},
+          en:{back:'Back home',next:'Next up',nextNovel:'The other book',allSub:'Gallery',count:'photos',open:'Tap to enlarge',syn:'Synopsis',genre:'Genre',setting:'Setting',len:'Length',lenV:'Full-length',made:'Built with speed & words',rdK:'Read · First three chapters',rdPrev:'← Prev',rdNext:'Next →',rdHint:'Click a page, use arrow keys or swipe to turn',rdEnd:'End of the preview',rdEnd2:'The full novel is coming soon. Thank you for reading this far.',rdTitle:'Preview · Chapters 1–3',cK:'Contact · 联系',cSub:'联系',cIntro:'Want to talk racing, skiing, writing, or build something together? Find me in any of the places below. I always reply.',cEl:'Elsewhere',cPh:'Photography & daily life',cWork:'Work & résumé',cVid:'Video',cMail:'Email',cMailV:'Coming soon',cBack:'Back home'}};
+const U=k=>UI[lang][k];
+const ARW='<svg class="arw"><use href="#arrow"/></svg>', ARWL='<svg class="arw" style="transform:rotate(180deg)"><use href="#arrow"/></svg>';
+var dTitleEl=null, current='home', homeScroll=0, pendingAnchor=null;
+const home=$('#top'), detail=$('#detail');
+function dTitle(en,zh){return `<h1 class="d-title">${en.split(' ').map(w=>`<span class="word">${charsHTML(w.toUpperCase())}</span>`).join('')}<small>${zh}</small></h1>`}
+function fig(p,cls,ar,i,total){const d=PH[p];return `<figure class="${cls}" data-lb="${p}"><div class="ph" style="--ar:${ar||d[2]}"><img src="assets/${p}.jpg" alt="${L([d[0],d[1]])}" loading="lazy"></div><figcaption class="mono"><span>${L([d[0],d[1]])}</span><span>${String(i+1).padStart(2,'0')}/${String(total).padStart(2,'0')}</span></figcaption></figure>`}
+const topBar=k=>`<div class="d-top mono"><a class="back" href="#home">${ARWL}<span>${U('back')}</span></a><span class="k">${k}</span></div>`;
+const foot=()=>`<div class="d-foot mono" style="border-top:1px solid var(--ink)"><span>© 2026 ZXQ</span><span>${U('made')}</span><span>PENNSYLVANIA, USA</span></div>`;
+function photoCats(k){const c=HOB.filter(h=>h.g.some(x=>x.p===k)).map(h=>h.id);if(k.startsWith('kabu'))c.push('kabu');if(!c.length)c.push('life');return c}
+function galCats(){const keys=Object.keys(PH),cnt=id=>keys.filter(k=>id==='all'||photoCats(k).includes(id)).length;
+  return [{id:'all',l:lang==='zh'?'全部':'All'},...HOB.map(h=>({id:h.id,l:lang==='zh'?h.zh:h.en})),{id:'kabu',l:lang==='zh'?'卡布':'Kabu'},{id:'life',l:lang==='zh'?'生活':'Life'}].map(c=>({...c,n:cnt(c.id)}))}
+function bindGallery(){const tabs=detail.querySelectorAll('.g-tab');if(!tabs.length)return;
+  tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.classList.toggle('on',x===t));const c=t.dataset.c;
+    const figs=[...detail.querySelectorAll('.masonry figure')];
+    const show=f=>c==='all'||f.dataset.c.split(' ').includes(c);
+    const apply=()=>{figs.forEach(f=>{f.hidden=!show(f);f.style.clipPath=''});};
+    if(G&&!reduce){gsap.to('.masonry',{opacity:0,y:20,duration:.3,ease:'power2.in',onComplete:()=>{apply();gsap.fromTo('.masonry',{opacity:0,y:30},{opacity:1,y:0,duration:.6,ease:'expo.out'});gsap.fromTo(figs.filter(show),{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0 0 0% 0)',duration:1,stagger:.04,ease:'expo.inOut'})}})}else apply();
+    lbOrder=()=>figs.filter(show).map(f=>f.dataset.lb);
+  }))}
+var lbOrder=null;
+function renderDetail(id,quiet){
+  let h=''; const hi=HOB.findIndex(x=>x.id===id);
+  if(hi>-1){
+    const o=HOB[hi], nx=HOB[(hi+1)%HOB.length], photos=o.g.filter(x=>x.p); let pc=0;
+    h=topBar(`#ZXQ-${String(hi+1).padStart(2,'0')}/${String(HOB.length).padStart(2,'0')}`)+dTitle(o.en,o.zh)+
+      `<div class="d-intro"><p>${L(o.i)}</p><div class="terms mono">${o.terms.map((t,i)=>`<span><span>${t}</span><span>0${i+1}</span></span>`).join('')}</div></div>`+
+      `<div class="d-grid">${o.g.map(x=>{const S={L:'L',M:'M',S:''}[x.s], span=x.s==='L'?4:x.s==='M'?3:2;
+        if(x.p) return fig(x.p,S,x.ar||(x.s==='L'?'16/10':x.s==='M'?'5/4':'4/5'),pc++,photos.length);
+        if(x.q) return `<div class="q" style="grid-column:span ${span}">“${L(x.q)}”</div>`;
+        return `<div class="note mono" style="grid-column:span ${span}">${L(x.n)}</div>`}).join('')}</div>`+
+      `<a class="d-next" href="#${nx.id}"><span class="mono">${U('next')} · ${String((hi+1)%HOB.length+1).padStart(2,'0')}/${String(HOB.length).padStart(2,'0')}</span><b>${nx.en}</b>${ARW}</a>`;
+  } else if(id==='contact'){
+    const C=[['Instagram','@jessezhangphotograph',U('cPh'),'https://www.instagram.com/jessezhangphotograph/'],
+             ['LinkedIn','in/xiqiaozhang',U('cWork'),'https://www.linkedin.com/in/xiqiaozhang/'],
+             ['YouTube','Jesse Zhang',U('cVid'),'https://www.youtube.com/channel/UCx23o7QKndnYVAkWQO0DGLw']];
+    h=topBar('#ZXQ-C / '+U('cK'))+dTitle('Say Hello',U('cSub'))+
+      `<div class="d-intro"><p>${U('cIntro')}</p><div class="terms mono"><span><span>Jesse · 张西峤</span><span>01</span></span><span><span>Pennsylvania, USA</span><span>02</span></span><span><span>${U('cMail')} — ${U('cMailV')}</span><span>03</span></span></div></div>`+
+      `<div class="ct-k mono"><span>${U('cEl')}</span><span>0${C.length}</span></div>`+
+      C.map((c,i)=>`<a class="ct" href="${c[3]}" target="_blank" rel="noopener noreferrer"><span class="mono ct-n">0${i+1}</span><b>${c[0]}</b><span class="ct-m"><span class="mono">${c[1]}</span><span class="ct-d">${c[2]}</span></span>${ARW}</a>`).join('')+
+      `<a class="d-next" href="#home"><span class="mono">${U('cBack')}</span><b>ZXQ</b>${ARW}</a>`;
+  } else if(id==='gallery'){
+    const keys=Object.keys(PH);
+    h=topBar(`#ZXQ-G / ${keys.length}`)+dTitle('Gallery',U('allSub'))+
+      `<div class="d-intro"><p>${keys.length} ${U('count')}</p><div class="terms mono"><span><span>${U('open')}</span><span>↗</span></span></div></div>`+
+      `<div class="g-tabs mono" role="tablist">${galCats().map((c,i)=>`<button type="button" class="g-tab${i?'':' on'}" data-c="${c.id}">${c.l}<sup>${c.n}</sup></button>`).join('')}</div>`+
+      `<div class="masonry">${keys.map((k,i)=>fig(k,'',PH[k][2],i,keys.length).replace('<figure ',`<figure data-c="${photoCats(k).join(' ')}" `)).join('')}</div>`+
+      `<a class="d-next" href="#racing"><span class="mono">${U('next')}</span><b>Passions</b>${ARW}</a>`;
+  } else {
+    const n=NOV[id], nx=NOV[n.next];
+    const face=n.img?`<div class="f"><img src="${n.img}" alt="${n.zh}"></div>`:`<div class="f"><img src="${covSrc}" alt=""></div><div class="t"><span>A NOVEL · ZXQ</span><b>${n.zh}</b><span>${n.en.toUpperCase()}</span></div>`;
+    h=topBar(`#ZXQ-N0${id==='schuylkill'?1:2} · ${n.vol}`)+
+      `<div class="nv"><div class="nv-l"><div class="shell"><div class="cov"><div class="sp" style="background:${n.sp||'#1d2a44'}"></div><div class="pg"></div>${face}</div></div></div>
+       <div class="nv-r"><div><h2>${n.zh}</h2><span class="en">${n.en}</span></div>
+         <div class="nv-quote">${L(n.q)}</div>
+         <dl class="nv-meta mono"><dt>${U('genre')}</dt><dd>${n.tags.map(L).join(' / ')}</dd><dt>${U('setting')}</dt><dd>${L(n.place)}</dd><dt>${U('len')}</dt><dd>${U('lenV')} · ${n.vol}</dd></dl><div class="nv-syn"><span class="mono">${U('syn')}</span>${L(n.syn).map(p=>`<p>${p}</p>`).join('')}</div></div></div>`+
+      (BOOKS[id]?readerHTML(id):'')+
+      `<a class="d-next" href="#${n.next}"><span class="mono">${U('nextNovel')}</span><b class="zh">${nx.zh}</b>${ARW}</a>`;
+  }
+  detail.innerHTML=h+foot();
+  dTitleEl=detail.querySelector('.d-title');
+  hoverRoll(detail); tiltCovers(detail); initReader();
+  lbOrder=null; bindGallery();
+  detail.querySelectorAll('figure[data-lb]').forEach(f=>f.addEventListener('click',()=>openLB(lbOrder?lbOrder():[...detail.querySelectorAll('figure[data-lb]')].map(x=>x.dataset.lb),f.dataset.lb)));
+  if(!quiet&&G&&!reduce){
+    const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){io.unobserve(en.target);gsap.fromTo(en.target,{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0 0 0% 0)',duration:1.2,ease:'expo.inOut'})}}),{rootMargin:'0px 0px -6% 0px'});
+    detail.querySelectorAll('.d-grid figure, .masonry figure, .q, .ct').forEach(el=>{el.style.clipPath='inset(0 0 100% 0)';io.observe(el)});
+  }
+}
+const BOOKS={schuylkill:{zh:'隐藏的斯库基尔河',en:'The Schuylkill River',img:'assets/schuylkill.jpg',t:[[1,"第一章 自首书"],[2,"一"],[0,"消息是在一个星期四的晚上来的。"],[0,"那时候是九点一刻，也许九点二十。上海从傍晚起就在下那种很细的雨，落不到地上，只在三十七楼的落地窗上蒙了一层发白的水汽。窗外是漕河泾一带写字楼的灯，隔着水汽看过去，每一格都晕开一点，像没擦干净的镜头。"],[0,"会议室里的空调开得太足，吹久了太阳穴发紧。长桌对面的大屏幕上还停着第四季度的复盘报表，一条红线往右下走，一条蓝线往右上走。市场部的年轻总监站在幕布旁边，衬衫袖口挽到小臂中间，正用激光笔指着两条线交叉的那个点，解释它们为什么会在十一月中旬撞在一起。他用了好几个英文词，讲到“底层逻辑”和“颗粒度”的时候，声音大了一点。"],[0,"我坐在离门最近的位置，面前摆着一只喝空了一半的纸杯。水已经凉透了，杯口留着一点茶叶末。手机是扣着放在桌面的。屏幕亮起来的时候并没有震动，我开会时习惯连震动也关掉，只是桌面上多了一道极细的白光，从深灰色的手机壳和木纹贴皮的缝隙里漏出来，停了大约五秒钟，又暗下去。"],[0,"我没有马上伸手去翻。"],[0,"三十岁以后，一个人手机里绝大多数在晚上九点以后亮起的消息，都是可以等的。工作群里的抄送、银行的账单提醒、或者哪个很久不联系的人突然群发的节气祝福。真正不能等的消息已经很少了。"],[0,"会议又开了二十多分钟。散会的时候，大家都站起来收拾笔记本电脑，折叠电源线，椅子腿在地面上蹭出杂乱的响声。坐我旁边的项目经理把电脑塞进包里，顺手拍了一下我的肩膀，问我：“许言，去不去楼下吃碗面，或者喝一杯？”"],[0,"“不了，”我把纸杯扔进门边的垃圾桶里，对他笑了笑，“明天还要早起。”"],[0,"我说这句话说了很多年，说得很熟练，像一颗已经磨圆了的鹅卵石，放在嘴里不会割到任何人。对方通常也不会追问你明天到底要早起做什么。大家都在三十岁上下，都需要一颗这样的石头揣在兜里，到了电梯口拿出来互相碰一下，就算体面地道了别。"],[0,"他们去了旁边那趟挤满人的电梯。我慢了两步，等下一班。轿厢下来的时候是空的。我走进去，按了一楼，靠在右侧的不锈钢扶手上，这才把手机从西装口袋里拿出来，翻过来按亮。"],[0,"锁屏界面上停着两条微信消息，来自同一个头像。那是一张很多年前拍的木头长椅，油漆剥落了一半，背景里有一点看不出季节的草地。"],[0,"发信人是李恩慈。"],[0,"我的手指在屏幕边缘停了一下。点进去的时候，上一条聊天记录还停在五年前。那年秋天她在朋友圈发了一张结婚照，没有穿婚纱，只是白衬衫和一条深蓝色的长裙，站在南方某个小城民政局门口的桂花树下。我给她转了一个红包，数额是规矩的吉利数字。第二天早上她收了，回了我两个字：谢谢。后面跟着一个系统自带的双手合十的表情。我一直不太确定那个表情在她那里是礼貌，还是某种宗教习惯。再往上翻，时间就跳到了十年前的费城。"],[0,"今晚她发来的第一条消息没有字，只是一张图片。电梯正在往下走，楼层数字从三十七开始跳，三十二，二十八，二十五。轿厢里很安静，只有钢缆在井道里摩擦的低沉声响。我点开那张原图。"],[0,"那是一张设计得很讲究的电子邀请函，白底，四周压着一圈暗金色的细线。正中间先是一行衬线体的英文，底下是一行小一点的宋体中文："],[0,"“沈光纪念奖学金十周年纪念典礼”"],[0,"日期是一月二十三日。地点在费城，学校那座老教学楼二层的礼堂。"],[0,"我认得那个礼堂。十年前我们去那里听过讲座，也去过别的场合。礼堂里是一排一排暗红色的绒面折叠椅，坐下去的时候弹簧会发出一声很轻的叹息。第一排靠过道那把椅子的木头扶手上，以前不知道被谁用蓝色的圆珠笔刻过一个字，字迹已经磨得发青了，用拇指摸过去，能摸到一道浅槽。"],[0,"邀请函的最下方印着一排主办方和赞助人的名字。排在第一个的是高致远。"],[0,"“叮”的一声，电梯到了。不锈钢门向两边滑开，一楼大堂的冷风裹着外面的潮气涌进来。保安坐在前台后面低头看手机，旋转门外有刚刚下班的人正在撑伞。"],[0,"我没有动。"],[0,"我就那么看着屏幕上的那行小字，直到电梯门在面前停够了七秒钟，又合拢。轿厢顿了一下，不知道被哪一层的住客按了呼叫，开始重新往上升。"],[0,"跳到十六楼的时候，我才反应过来自己应该下去。门在十六楼打开，外面是一整层黑着灯的办公区，玻璃门上挂着U型锁。没有人在等电梯，大概是谁按错了，走了。我伸手按了一楼，等门重新关上。就在门合上的那一秒，我把放大的图片退了出去。看到了李恩慈发来的第二条消息。"],[0,"你会来吗"],[0,"只有四个字，末尾没有标点。李恩慈打字从来不用问号。十年前在费城的时候我就注意到了，那时候我们有一个四五个人的小群，每次她问别人“几点走”或者“吃过了吗”，后面什么标点也没有，像一句陈述句。有一次在餐馆等位，我随口问过她一回。她把塑料菜单往桌子中间推了推，跟我解释，说她父亲教过她，问号在纸上太用力了，像个钩子，会让人觉得你非要一个回答不可。"],[0,"电梯重新回到一楼。这一次我迈了出去。"],[2,"二"],[0,"我应该先告诉你，这是一本自首书。"],[0,"但我大概不会去派出所，也不会去任何有卷宗和印章的地方。从法律上讲，我是一个干净的人。我在上海工作了九年，按时交税，从没收到过一张违章罚单；我每个月月初给老家的父母打一笔钱，每个星期天晚上跟母亲视频二十分钟；三年前我结过一次婚，一年半以前离了，手续办得很安静，财产分割的时候我没有争过一样东西，连律师都说很少见到这么配合的当事人。"],[0,"如果你在某个饭局或者行业会议上遇到我，跟我换过名片，看见上面印着的“许言”两个字，聊过二十分钟供应链或者系统优化，你多半会觉得我是一个可靠、礼貌、甚至有点无趣的人。"],[0,"你这样觉得是对的。我花了十年，才把自己修成现在这个样子。"],[0,"至于我到底要自首什么，你要读到很后面才会知道。我不是故意要吊你的胃口。自首这种事，本来应该一上来就把罪名按在桌子上，哪年哪月，在什么地方，做了什么，签名画押，越快越好。我也想过那样写。只要写两页纸，把那件事说清楚，我就不用再坐在深夜的电脑前，把十年前那个冬天的事重新挖出来。"],[0,"可是那样对他们不公平。"],[0,"如果我第一页就把结局和我的那一点脏东西摊给你看，你接下来看他们每一个人的时候，就都会带着那个结局去看。你会把沈光当成一个单纯的受害者，把别人当成帮凶，把那几个月里所有发生过的事都当成通往某一天夜里的线索。"],[0,"他们不是我的线索。他们每个人都应该先被你看见，像十年前我刚到费城时看见他们那样，站在八月的光里，而不是一开始就作为我这本自首书的背景板站在那儿。"],[0,"我只能先告诉你结果。沈光死在十年前的一月。他在水里待了三天，被人发现的时候，斯库基尔河靠岸的地方正结着一层薄冰。"],[0,"没有人杀了他。费城的警察、学校发给全体师生的邮件、后来无数篇在朋友圈里转来转去的公众号文章，都是这么说的。他们说得对。没有人把着他的肩膀把他推进那条河里。"],[0,"我们只是，每个人都轻轻推了一下。"],[0,"在开始讲那个八月之前，我还有一件事必须提醒你。我已经很久不说谎了。说谎是一件费力气的事，你要记住两套尺寸不一样的东西，像在齿轮箱里硬塞进一颗型号不对的螺丝，早晚会卡死。所以我在这本书里写下的每一件事，只要我写了出来，就都是真的。"],[0,"但你还是不能完全相信我。"],[0,"因为一个人的记忆在脑子里放了十年，就像一只在阁楼上放了十年的行李箱。你以为它一直锁着，原封不动，其实这些年里你在夜里睡不着的时候打开过它很多次，把里面扎手的东西往底下塞一塞，把体面一点的衣服折好，铺在最上面。久而久之，整个箱子看起来很合理，每一件东西都有它放在那里的理由。你要小心这种合理。"],[0,"更何况，一个人自首的时候，总是希望听他自首的人在最后能叹一口气，说一句“其实你当时也没有别的办法”。我说不准自己写下这些字的时候，心里是不是也藏着这样一点念头。自首本来是需要一个坐在桌子对面的人的，可我找了十年，也没有找到一个有资格坐在对面听我把话说完的人。于是我只能写下来，交给你。"],[0,"如果你在后面某个地方，觉得我把一件很重的事说得太轻了，或者我突然开始花好几行字去描写那天的天气、路边的积雪、一只杯子的形状，你最好停下来想一想。"],[0,"那大概就是我最不想说的地方。"],[2,"三"],[0,"我住在徐汇一套七十平米的公寓里，十二楼，朝南。房子是结婚那年租的，离婚以后我也没有搬。前妻搬走的那天是个周六，叫了一辆蓝色的厢式货车，带走了客厅里的布艺沙发、她的落地灯，还有阳台上那几盆我叫不出名字的植物。她站在玄关换鞋的时候，回头看了一眼空了一半的客厅，对我说：“许言，其实你一直都没有住在这里。”"],[0,"我没有反驳她。我只是帮她把最后一箱书搬下楼，看着货车开出小区的大门。从那以后，客厅靠墙的那一块就一直空着。地板上留着四个圆形的浅印，是以前沙发腿待过的地方。我本来打算再去买一张沙发，后来发现不买也过得下去，就一直没有动。"],[0,"那天晚上回到家已经十点半了。我在楼下便利店买了一份便当，拎上来的时候塑料袋上沾着雨。我把西装外套脱下来挂进衣柜，换了件旧T恤，没有开餐厅的大灯，只开了厨房廊下的一盏小射灯，盘腿坐在客厅那块空出来的地板上吃那盒饭。"],[0,"我的背靠着白墙。正对着我的窗户没有拉窗帘，隔着一条马路，能看见对面那栋居民楼。那是一栋九十年代末造的老高层，外墙贴着暗红色的瓷砖。十点半以后，里面的窗户一格一格地亮起来，又一格一格地暗下去。有的窗口透出电视机的蓝光，有的窗口有人影站在阳台上收衣服。我有时候会一边嚼着已经不太热的米饭，一边数那些亮着的格子，想里面住着的人是不是也刚刚在电梯口跟同事碰了碰嘴里的那颗鹅卵石，然后回到各自的地方，把门关上。在这个城市里，每个人关上门以后大概都有一点没法跟别人说的事。大家只是都不说。"],[0,"我的工作也是这样。名片上印着一长串英文头衔，翻译成中文有点绕口。我母亲一直记不住那几个词。每次在老家的小区里遇到以前教过的学生家长，或者楼下的邻居问起，她总是说，许言在上海一家外国人的公司里管系统。她大概以为我管着一台很大、很精密的机器，哪里坏了，拿工具去拧一拧就能好。"],[0,"某种意义上她也没说错。我父亲就是干这个的。"],[0,"吃完饭，我把塑料饭盒冲干净扔进垃圾袋，走到书房，拉开书桌最底下的那个抽屉。抽屉里放着一些平时用不着又舍不得扔的零碎：几张过期的银行卡、两节没拆封的五号电池、一本十年前的旧护照，还有一把螺丝刀。"],[0,"那是一把很老的十字螺丝刀，黄色的硬塑胶柄，因为用得久，透明的黄色已经发暗了，像一块老冰糖。塑胶柄中间有一道裂纹，被我父亲用黑色的绝缘胶布一圈一圈缠过。胶布的边缘起了一点毛，摸上去有一点黏手。"],[0,"这把螺丝刀是十年前的八月底，我出国前一天晚上，我父亲塞进我行李箱侧袋里的。那天晚上家里的客厅摊开了两只二十八寸的箱子，母亲在往里面塞榨菜、常备药和真空包装的羽绒被，一边塞一边念叨费城的冬天冷。父亲一直蹲在阳台门口抽烟，没有插话。等到母亲去厨房切水果的时候，他才走过来，蹲在箱子旁边，把这把螺丝刀往侧袋的网兜里推了推，又拉上拉链。"],[0,"我当时站在他身后，有些好笑地说，爸，美国什么都买得到。"],[0,"他没有抬头，手指在拉链头上按了一下，说，买得到，但是你用不惯。"],[0,"我父亲在市里那家老牌的精密电机厂做了二十四年技术员。他在家里说话从来不超过三句。通常第一句是问饭熟了没有，第二句是让我多吃点菜，第三句就没有了。到了费城以后，每次家里打电话，他也只是在最后接过去，问一句，暖气好不好用。我说好用的，他就会“嗯”一声，把电话还给我妈。出国前塞螺丝刀的那天晚上，他一共说了两句话。那是他很多年里对我说过最长的一段话之一。"],[0,"那把螺丝刀后来跟着我飞越了太平洋，在费城西区那间租来的小房间里待了一年半，只派上过一次用场。再后来，它又跟着我飞回上海，在这个抽屉里躺了九年。"],[0,"至于我父亲离开那家电机厂的事，我是在去了费城三个月以后才知道的。那年十一月底，感恩节放假，我跟母亲视频。她当时正在说小区换了新的物业公司，停车费涨了二十块钱，又说南门外新开了一家卖奶茶的铺子，排队的人一直排到马路牙子上。在这两件事中间，她像顺嘴提起天气一样说了一句，对了，你爸上个月起不去厂里了，厂里这批裁员名单有他，反正也快到退休的年纪了，在家里歇歇也好。"],[0,"她说得太顺了，顺得像在说邻居家的事。我当时对着电脑屏幕愣了几秒钟，只来得及问了一句，那赔偿金给齐了吗。她说给齐了，你不用操心。"],[0,"直到第二年的感恩节，我在视频里问起，父亲才亲口告诉我。再后来我毕业回国，有一回过年回家，在阳台柜子底下翻找旧工具，翻出了父亲那本墨绿色的解除劳动合同证明，上面的红章日期和他说的一样。"],[0,"那个日期是我出国前一年的十月。"],[0,"也就是说，在我拿到宾大的录取通知书、全家人坐在一起算那一年半的学费和生活费够不够的时候，我父亲已经没有工作了。他拿出来的那笔钱，刚好够我读完三个学期。那不是什么“家里历年存下来的闲钱”，而是他在厂里干了二十四年换来的买断工龄的钱，再加上他们原本留着养老的底子。一年多的时间里，他们一个字都没有露出来。"],[0,"我有时候会想，在我还没出国的那个暑假里，我父亲是不是每天早上依然在七点钟起床，穿上那件洗得发灰的深蓝色厂服，拎着保温杯走出家门，在外面某个公园或者修车铺里待上一整天，等到傍晚五点半，再踩着点走上楼梯，掏出钥匙开门。这个细节是我自己猜的。我没有问过他。"],[0,"就像他现在每天在老家给楼上楼下的邻居修电饭煲、修吸尘器、修小孩子的遥控汽车，有时候收人家十块钱零件费，有时候连十块钱也不收。母亲在视频里跟我抱怨过两回，说家里阳台上堆满了别人送来修的破烂。我也只是听着，从来没有问过父亲，他把一辈子的手艺拿去修那些十几块钱的塑料玩具时，心里是什么滋味。"],[0,"每个星期天晚上八点，母亲都会准时给我发来视频请求。接通以后，屏幕里出现的一定是老家客厅的天花板。"],[0,"我家的天花板是十多年前装修时刷的乳白色涂料，靠近阳台的那一角有一块浅黄色的水渍，是楼上漏水留下的，像一片枯叶。正中间是一盏圆形的吸顶灯。灯罩好几年没拆下来洗过了，里面落了一层薄灰，还有两三只小飞虫的影子，黑黑地贴在灯罩底部。"],[0,"每隔几分钟，我就要对着那盏吸顶灯说一句：“妈，你把手机拿正一点，我只能看见灯。”屏幕就会晃动一下，露出她花白了一半的发际线和额头上的几道皱纹，她在那头应一声：“拿正了拿正了，看着呢。”然后不出半分钟，随着她说话的手势，镜头又会滑下去，重新对准那块天花板，和灯罩里那几只小虫子。"],[0,"刚开始在费城的那一年，我以为她只是年纪大了，弄不明白智能手机的前置摄像头。很多年以后我才明白，她不是不会拿手机。她只是不想让我看见她的脸。"],[0,"第一年隔着十二三个小时的时差视频的时候，她不想让我看见她的眼眶是红的；后来我回了上海，结了婚，又离了婚，一个人坐在空了一半的客厅里接她电话的时候，她大概是不想让我从她脸上看出担忧。再往后，这已经变成了一种习惯。只要我们不看着彼此的眼睛，很多话就可以像隔着一层毛玻璃那样，平平常常地说过去。"],[0,"我们家的人都是这样。我们用不问、不看，来让对方觉得一切都还过得去。"],[2,"四"],[0,"我已经有点记不清沈光的脸了。这让我害怕。"],[0,"我关上抽屉，没有开书房的台灯，就着客厅走廊漏进来的一点光，在椅子上坐下来。"],[0,"如果现在让我向一个没见过他的人描述沈光，我能说出很多具体的细节。比如他的手指很长，骨节分明，指甲永远剪得很干净，留出一道极窄的白边；他看书翻页的时候，从来不用指腹去搓纸页，而是用食指和中指的指尖捏住纸的右上角翻过去，动作轻得好像那张纸是什么会疼的东西。"],[0,"我记得他说话的习惯。不管别人问他什么问题，哪怕只是问他今天中午去哪家餐车买饭，或者下周的课交不交作业，他在开口回答之前，总会先看着你，停顿半秒钟。"],[0,"就只有半秒钟。不长，长了会显得傲慢；也不短，短了就像普通的寒暄。他那半秒钟的停顿，像是在把一句话放进嘴里之前，先拿在手心里替你仔细看一看它的样子。每一个跟他说话的人，都会在那半秒钟里不自觉地把背挺直一点，觉得自己刚刚说的那句废话，被他接住了。"],[0,"我还记得他冬天常穿的那件深灰色羊绒大衣。领子很高，质地挺括，走起路来下摆在膝盖上方摆动。费城一刮起大风，我们这些人全都缩在臃肿的羽绒服里，把连帽衫的绳子抽紧，像一只只套在塑料袋里的土豆；只有他，只是把那件大衣的高领立起来，下巴埋进去一点，两只手插在斜裁的口袋里，在落光了叶子的梧桐树底下走得很慢。"],[0,"我还记得他的声音。他讲中文的时候没有明显的南方口音，咬字很清楚，尾音有一点往下降；讲英文的时候，是那种在私立寄宿学校里磨出来的语调，挑不出一点毛病。"],[0,"这些我都记得，像刻在木头上的字一样清楚。可只要我闭上眼睛，想把他的眉毛、眼睛、鼻梁和嘴唇拼回到同一张脸上，那张脸就会像水底的倒影一样晃动起来。我拼出了他的眼睛，嘴角的线条就会变得模糊；我想看清他笑起来时左边嘴角那个浅浅的弧度，整张脸就会退到一片发白的雾后面去。"],[0,"我的手机相册深处存着两张有他的照片。一张是那年十月在公寓厨房里拍的聚会合照，另一张是在博物馆门前的台阶上。我把它们放在一个加密的文件夹里，十年里，一次也没有点开过。我不敢看。"],[0,"人一旦看了照片，照片上那个扁平的像素图形，就会覆盖掉脑子里所有的记忆。以后你再想起这个人，想起来的就不再是活着的他，而是那张两寸见方的照片。那张我已经快要拼不完整的脸，是我仅有的、还没有被别的东西替换掉的一点真东西。我怕看一眼，连这一点也就没有了。"],[0,"比起他的脸，我现在记得最清楚的，反而是那座桥上的风。从我们学校所在的西区往东走，穿过几条立着停车计时器的街，就是斯库基尔河。河上有好几座桥，把大学城和东岸的市中心连在一起。"],[0,"我刚到费城的那两个星期，怎么也念不出这条河的名字。它的拼写太怪了，辅音字母挤在一起，像一串打结的铁丝。第一回在沈光面前念它，是在九月第一个星期六的迎新会上。我结结巴巴地试图按音标把它拼出来，舌头在嘴里拐了两个弯，发出了一个很滑稽的音。"],[0,"沈光听见了，没有笑我。他把语速放慢了一点，看着我说，你不要去想它的拼写，你只要在喉咙里轻轻叹一口气，把尾音卷起来就行了。他念了一遍。那个词从他嘴里出来，真的就像一声很轻的叹息。"],[0,"我回去以后在电脑上查过这个名字的来历。词典上说，这个名字一般认为来自十七世纪的荷兰语，最早的殖民者开着船从特拉华河一路找过来，因为河口被茂密的芦苇和树林挡住了，差点没有发现它，所以给它取名叫“隐藏的河”。"],[0,"过了几天，我们在咖啡馆里写作业，我装作随口提起的样子，把这件事当成一个冷门的知识讲给他听。我说，你知道吗，原来那条河的名字是隐藏的河。"],[0,"他当时正低头在笔记本上写着什么，听完以后，笔尖在纸上停了一下，抬起头对我笑了一笑，说，我知道。"],[0,"他总是知道。"],[0,"那年十一月的一个傍晚，我和他一起走上了河上的一座桥。费城一进十一月，实行了冬令时，下午五点钟天就黑透了。桥栏杆上的铸铁路灯一盏接一盏地亮起来，把橘黄色的光投在人行道的水泥地上，却照不到底下的河水。"],[0,"河水是全黑的。站在桥上往下看，你看不见水在往哪个方向流，只能听见桥墩底下传来的沉闷水声。河面上升上来的风带着一股铁锈和烂树叶的冷气，刮在脸上，像一张细砂纸，一下一下地磨着皮肤。桥底下有一条沿着河岸修的慢跑道。那么冷的傍晚，跑道上还是有好几个人穿着紧身的运动服，戴着发光的臂带，一个接一个地沿着黑漆漆的河岸往前跑，呼出的白气在路灯下一闪就消失了。"],[0,"我们在桥中间停了一会儿。沈光双手撑在铁栏杆上，看着底下那些移动的光点。看了一会儿，他没有转头，忽然问了我一句，许言，你觉得他们快乐吗。"],[0,"我把冻得有些发木的手揣进外套兜里，看了一眼那些在冷风里摆动手臂的人，老老实实地说，我不知道。"],[0,"沈光转过头看了我一眼。路灯的光从侧面打在他脸上，他的睫毛很长，在眼睑底下投出一小片阴影。他说，你不是他们，你当然不知道。"],[0,"我当时大概是冻得有点迟钝，也可能是被他的语气刺了一下，没有多想就顺着他的话顶了一句，我说，那你也不是他们。"],[0,"他看着我，停了半秒钟。然后他对我说了一句话。"],[0,"那句话到底是什么，我以后再告诉你。那是他在那几个月里对我说过的、我直到今天一个字都没有忘掉的几句话之一。这样的话在我的记忆里一共也没有多少，前两年我失眠的时候在脑子里一句一句数过，加起来不到十句。"],[0,"既然只有不到十句，我就不能在第一章里随便把它们用掉。我得把它们留着，放到它们本来该在的那个月份、那场冷风里去。"],[2,"五"],[0,"那天夜里十一点多，我还没有从客厅的地板上站起来。手机放在脚边的木地板上，屏幕早已暗了下去。我坐了一会儿，伸手把它拿起来，解锁，点开微信顶部的搜索框，在里面输入了高致远三个字，停了两秒钟，又按着退格键把它们一个一个删掉了。"],[0,"我原本以为删掉就算了。可现在的软件比人要聪明得多，你删掉的东西，它也记得。过了不到十分钟，我随手往下滑了滑公众号的推荐，排在最上面的那条推送，标题里就跳出了高致远的名字。"],[0,"那是一家很有名的财经公众号发的人物专访，发表在三天前，标题起得很长，叫《高致远：一个家族办公室掌舵人的长期主义》。我点进去看。"],[0,"排在最前面的一张照片，是在一间高层办公室里拍的。背景是一整面落地玻璃窗，窗外能看见香港维多利亚港的海面，还有对岸的摩天大楼。高致远坐在一张深棕色的皮沙发里，穿着一套剪裁合身的炭灰色西装，没打领带，白衬衫领口解开一颗扣子，双手交叠放在膝盖上，正对着镜头笑。"],[0,"十年的时间在他身上好像没有留下什么粗糙的痕迹。他只是比在费城读书的时候胖了一点，不是中年男人被酒局和熬夜催出来的浮肿，而是一种气色极好的胖，连下颌线都被养得圆润温和。你一眼就能看出来，那种胖是常年有人妥帖照料的胖。"],[0,"写这篇文章的记者显然很喜欢他，用了很长的篇幅描写他办公室里的当代艺术画作，描写他说话时平易近人的语调，还有他手腕上那块低调的旧表。在文章的中间部分，有一句话被编辑特意抽出来，用加粗的黑体字放大印在两段正文之间："],[0,"“钱本身是没有意义的。钱唯一的意义，在于它能不能让一些真正美好的东西在这个世界上被留下来，被记住。”"],[0,"直到文章的最后两段，记者才用一种略带感伤的笔调提到了那个奖学金。文中写到，高致远在沈光去世的那年冬天，就以个人名义出资，在母校设立了一项全额纪念奖学金，专门资助那些研读人文学科与艺术史的中国学生。十年来，这项奖学金已经资助了十位年轻人。那段话的配图是一张去年的合影，高致远站在中间，两边站着七八个往届的获奖学生，每个人脸上都带着好看的笑。"],[0,"记者问他为什么要把这件事坚持做十年。高致远在采访里看着窗外的海，沉默了一会儿，说，那是为了纪念他在美国读书时最好的一个朋友。"],[0,"“他是我见过最干净的人，”高致远对记者说，“我们这些人，在商场上滚久了，身上多少都会沾一点灰。每次我回到费城，看到那些拿了奖学金的孩子，我就会想起他身上那种纯粹。只要这个奖学金还在，他就还活着。”"],[0,"我坐在微凉的地板上，把那篇三千多字的文章从头到尾读了两遍。读完的时候，我心里居然一点讽刺的意思都没有。"],[0,"如果高致远是在演戏，如果他是为了公关、为了洗白、或者为了在财经媒体上给自己立一个儒雅重情的牌坊才说出这些话，那事情反而要简单得多。我可以像十年前在学校里那样，在心里冷笑一声，骂他一句虚伪，然后心安理得地恨他，把他放到我这个故事里最丑陋的那个角落里去。"],[0,"最难办的是，我知道他是真心的。"],[0,"我太了解高致远了。十年前我认识他的时候，他就是这样一个人。他在说沈光是他最好的朋友的时候，胸口是真的会涌起一股悲伤；再过两个星期，在费城的礼堂里，当他走上台去念十周年致辞的时候，念到一半，他真的会红了眼眶，会当着所有人的面掉下眼泪来。"],[0,"至于他设立奖学金的那笔钱是从哪里来的，他父亲那家公司当年在珠三角留下了多少张兑不出钱的纸，那些纸又怎样像一块石头一样砸穿了另一个家庭的房顶，这些事他其实都知道。他不是不知道。他只是打心底里不觉得这两件事之间有什么关系。"],[0,"在他那个宽敞、明亮、看得见维多利亚港的世界里，父亲的生意是父亲的生意，他对朋友的怀念是他对朋友的怀念。这两样东西放在两个不同的抽屉里，互不干扰。所以他才能在十年后的镜头前坐得那么端正，连悲伤都悲伤得那么健康。"],[0,"我把页面拉到最底下。文章的阅读量已经超过了十万，精选评论区里排在第一条的留言，有四千多个人点了个赞。那条评论写着：有钱人里也有这样重情义的，难得。愿逝者安息，也祝高总越来越好。"],[0,"我按了一下手机侧面的电源键。屏幕暗了下去，变成一块漆黑的玻璃。厨房走廊那盏小射灯的光斜打在玻璃上，映出一张有些模糊的脸。他垂着眼皮，嘴角往下抿着，脸颊两侧的肉因为低着头而有些松弛。"],[0,"我盯着那块黑屏看了好几秒钟，才花了一点时间认出来，那是三十二岁的我自己。"],[2,"六"],[0,"那天夜里我没有睡。"],[0,"凌晨一点钟的时候，雨好像停了。十二楼的窗户外面一片安静，对面那栋老高层里所有的格子都已经黑了，只剩下马路上的路灯还亮着。我走到书房，打开台灯，把桌上的笔记本电脑翻开。屏幕亮起来的白光在黑暗里有些刺眼。我在桌面上新建了一个空白的文档。左上角那根黑色的光标一下一下地闪着，不紧不慢，像一个很有耐心的人坐在对面，等我开口。"],[0,"我把手放在键盘上，还没有想好第一句该写什么，手指就已经自己动了起来，在第一行敲出了一串字母。那是一句英文。"],[0,"它不长，只有十几个单词。语法很讲究，中间嵌着一个从句，主语里放着一个有些生僻的意大利文词，带着一点文艺复兴宫廷的味道。那是我在二十二岁以前不会用的词。我一个学工程的学生，写英文邮件向来只用最简单的主谓宾，像搭脚手架一样，能撑住意思就行，从来不会在句子里放那样一个词。"],[0,"这句英文我从来没有写在任何本子上，也没有对任何人念出声过。可这十年里，我居然一个字母、一个逗号都没有忘。它像一根扎进肉里的细铁丝，平时摸不到，只要一按下去，原处还是会疼。"],[0,"我看着屏幕上那行黑色的英文字母，看了很久。然后我伸出右手食指，按住退格键，看着光标从右往左退回来，把那十几个单词一个字母一个字母地吞掉，直到文档重新变回一片空白。"],[0,"现在还不是把这句话写出来的时候。如果我从这句话开始写，你一下子就会知道太多的事。我在前面跟你说过，那样对他们不公平。"],[0,"我把目光从电脑屏幕上移开，拿起放在手边的手机，重新点开和李恩慈的对话框。聊天界面还停在四个小时前她发来的那句“你会来吗”上面。"],[0,"我敲了两个字发过去："],[0,"“会来。”"],[0,"消息发出去的时候，我看了一眼右上角的时间，是凌晨一点十七分。我本来以为她早就睡了，准备把手机放下，没想到才过了十几秒钟，对话框顶上的名字就变成了“对方正在输入…”。"],[0,"她现在住的那个南方二线城市我从来没有去过。我只知道她在当地一家社工机构上班，具体做什么，她很少提，我也没有问过。那个城市和上海隔着几百公里，但至少我们上面是同一片夜空，墙上的钟走的是同一个钟点。"],[0,"十年前在费城的时候，我最怕的就是看时间。那时候费城的冬天跟国内差十三个小时。每次我在西区那间小房间里熬到凌晨两三点，觉得撑不下去、想找个人说句话的时候，国内永远是第二天下午三四点钟的太阳底下。我母亲大概正在讲台上给初二的学生讲文言文，我父亲大概正拎着保温杯坐在某个没有人的公园长椅上。我最难熬的黑夜，永远是他们不得不打起精神过日子的白昼。那十三个小时像一堵看不见的墙，把人堵在另一头，什么话到了嘴边都只能咽回去。"],[0,"屏幕跳了一下，她回了一个字："],[0,"好"],[0,"过了大概半分钟，她又发过来两行字，中间用空格隔开，依然没有标点："],[0,"阿姨也会去"],[0,"沈叔叔还是去不了"],[0,"我盯着那两行字看了一会儿。我不需要问。我知道为什么。十年前那个一月底，当沈光的母亲一个人拖着一只小箱子、从十几个小时的飞机上走下来的时候，沈叔叔就没有能来。十年过去了，有些账大概还是没有算清，有些门一旦关上了，就再也没有打开过。"],[0,"我没有再回李恩慈。我打开购票软件，查了一下一月下旬飞美国的航线。上海没有直飞费城的航班，要在底特律或者纽约转机。我选了一月二十一日出发的那一班，比纪念典礼早两天到。填完护照号，付了款，出票成功的短信很快就跳了出来。"],[0,"做完这些，我从椅子上站起来，走到衣帽间，把那只平时出差用的登机箱从顶柜上搬下来，平放在地板上。我回到书房，拉开最底下那个抽屉，把那把螺丝刀拿出来，走过去，拉开登机箱侧面的拉链，把它放进了那个网眼口袋里。"],[0,"我也不知道自己为什么要带一把螺丝刀去参加一场十周年的纪念典礼。也许到了机场过安检的时候，我还是得把它拿出来办托运；又也许，我只是觉得它本来就该待在那个位置上。"],[0,"我重新坐回书桌前。台灯的罩子有些发热，烘着我的额头。外面的天还是黑的，离天亮大概还有四个多小时。我把双手重新放到键盘上，在那个被我删干净了的空白文档的第一行，敲下了下面这几句话："],[0,"我是八月到的费城。那一年我二十二岁。机场的到达大厅里挂着一块很大的广告牌，上面写着：欢迎来到兄弟之爱之城。"],[0,"我决定就从那里开始。"],[1,"第一部 审美"],[1,"第二章 兄弟之爱之城"],[2,"一"],[0,"写下“欢迎来到兄弟之爱之城”这一行字之后，我的手在键盘上停了很久。那是我打下那几行字的那个夜晚过去三天以后的事了。上海的雨已经停了，窗外吹起了干冷的北风，离我订好的那班飞往美国的航班还有十天。"],[0,"我原本以为，只要把开头的第一句话敲出来，十年前那个八月底的费城就会像一卷倒带的老电影一样，在我眼前放出来。可真到了要往下写的时候，我才发现自己连落地那天的很多大事都已经记不准了。"],[0,"我记不清那天坐的是哪一家航空公司的班机，记不清在底特律转机时等了三个小时还是四个小时；我甚至记不清那天走出航站楼的时候，费城的天上是晴着，还是积着云。接我的那个学长姓什么，我也忘了，只记得他后脑勺的头发有点翘，穿一件洗得发白了的学校卫衣。"],[0,"相反，留在脑子里的全是一些没用的边角料。我记得那块广告牌底色是深蓝的，左下角的灯管大概坏了一截，暗了一小块；我记得过了海关去洗手间，用冷水洗脸，墙上挂着的铁皮盒子吐出来的棕色擦手纸特别硬，带着一股潮湿的木浆味；我还记得推着两只大箱子走过传送带旁边那道自动玻璃门时，轮子压在橡胶防滑垫上发出的沉闷响声。"],[0,"人的记忆就是这么奇怪的东西。它会把你以为重要的日期和名字统统漏掉，却把一张十年前的擦手纸留到现在。"],[0,"所以我得提前跟你说清楚：我接下来要写的这些事，有一部分是我确实记得的，还有一部分，可能只是这十年里我反复在脑子里回想、不知不觉自己补上去的。我会尽量分清楚哪些是哪些。如果有些地方我实在分不清了，我也照实告诉你。"],[2,"二"],[0,"那块写着“欢迎来到兄弟之爱之城”的广告牌，就挂在到达大厅行李转盘斜上方的墙上。我当时推着行李车站在转盘边等第二只箱子，仰着头看了它一会儿。费城的名字在希腊语里是兄弟之爱的意思，这件事我还在国内准备签证的时候就知道。可当那行白色的英文字母真正在头顶上亮起来的时候，我还是觉得有些不真实，好像自己不是飞了一万多公里到了另一个国家，而是走进了一张印在英语教材扉页上的插图里。"],[0,"我从口袋里摸出手机，连上机场断断续续的免费无线网，对着那块广告牌拍了一张照片。点开和母亲的对话框，我已经把照片选好了，手指悬在发送键上面，又停了下来。手机屏幕顶上还显示着北京时间，那是凌晨两点四十分。这个钟点，苏南老家那扇朝南的卧室窗户外面应该是一片漆黑，母亲睡眠浅，手机哪怕只是震一下，她下半夜就很难再睡着了。我把选好的照片取消掉，把手机塞回牛仔裤口袋里。"],[0,"其实在那天早些时候在底特律过海关入境检查的时候，我就已经感觉到那种不真实了。飞机还在太平洋上空飞的时候，我没怎么睡着，把录取通知书、I-20表格和资金证明放在小桌板上，在心里把海关官员可能会问的问题来回预演了十几遍：为什么选这个学校，学制多久，毕业以后什么打算，学费是谁出的。每一个问题我都准备了一个语法严密、挑不出毛病的完整句子。"],[0,"队伍排了将近一个小时。轮到我的时候，玻璃窗后面坐着一个身材很魁梧的黑人官员，制服领口绷得很紧。他接过我的护照和表格，看了一眼电脑屏幕，连头都没有抬，只问了我两个问题。"],[0,"What's your major?"],[0,"Systems Engineering."],[0,"How long is the program?"],[0,"One and a half years. I will graduate in December next year."],[0,"我说得太快了，像在初中的英语课上背诵刚抽查到的课文，连句尾的语调都是僵硬的。那个官员没有听完我后半句关于明年十二月毕业的补充，就已经拿起桌上的金属印章，重重地砸在了我的护照内页上。"],[0,"他把护照递还给我，看了一眼我身后排着的长队，随口说了一句，Welcome."],[0,"我双手接过护照，几乎是条件反射地欠了欠身，大声说，Thank you very much."],[0,"往前走了两步，走出那道黄线的时候，我觉得脸上有点发热。刚才排队排在我前面的几个外国学生，接过护照时都只是笑一下，说声Thanks，或者Good day。只有我，加了一个重重的very much，还弯了一下腰。"],[0,"在中文语境里，我本来不是一个那么局促的人。在国内读本科的时候，跟导师出去开会，或者在饭桌上跟不太熟的同龄人聊天，我知道什么时候该接话，什么时候该开一个不痛不痒的小玩笑把场面圆过去。我母亲以前常说我少年老成，说话有分寸。"],[0,"可跨过那道黄线之后，我发现自己在一瞬间变小了。我脑子里那些有分寸的、得体的中文句子，全都被堵在了喉咙底下。能从嘴里挤出来的英文，只剩下最干瘪的Yes，Thank you，和Excuse me。我像一个原本有一米八的人，突然被塞进了一套十二岁小孩的衣服里，手脚都不知道往哪里放，动一动，就怕把哪里崩开了。"],[0,"在到达大厅门口，我找到了在新生群里联系好的那个接机学长。那是付费接机，一趟三十美元，比自己打车便宜一点，而且不用跟美国司机讲英文。学长开一辆银灰色的旧丰田凯美瑞，后备箱盖子有点松，把我那两只大箱子塞进去之后，他用力往下按了两次才扣死。拉开车门坐进副驾驶的时候，一股廉价柠檬香薰的味道扑面而来，混着一点旧织物座椅在太阳底下晒久了的灰尘气。"],[0,"车子开出机场高速，并进进城的车流里。那个学长倒是个很健谈的人，一路上单手扶着方向盘，嘴里几乎没有停过。他先问了我是什么系的，听说是一年半的系统工程，立刻叹了口气，说一年半的项目时间太紧了，等于你人刚落了地，时差还没倒过来，秋招就已经开始了。"],[0,"他跟我讲了很多词：改简历、刷题库、投行和咨询的社交活动、明年春天的H-1B抽签率、还有系里哪两个印度教授给分极严、选课的时候千万要绕着走。我系着安全带，两只手规规矩矩地放在膝盖上，一边看着挡风玻璃外面飞快掠过的路牌，一边点头说，好，我记一下。"],[0,"其实他说的那些课名和公司名字，我一个也没有记住。坐了十几个小时的经济舱，我的太阳穴一直在跳，耳膜里还留着飞机降落时没散干净的气压。我只记得车子在下高速、停在第一个红绿灯路口的时候，学长转过头看了我一眼，用一种半开玩笑半认真的语气对我说了一句，反正这地方就是这样，一年半一眨眼就过去了，你最好早点想清楚自己要成为什么样的人。"],[0,"我转过头，看向右侧的车窗外面。那是八月底的下午，费城的阳光很烈，晃得人眼睛发酸。车子正开过西区边缘的一条老街。街道两旁全是两三层高的红砖联排老房子，有的门廊台阶已经塌了一角，油漆剥落得厉害，门口的铁艺栏杆上缠着枯黄的藤蔓。街角的阴影里，有一个穿连帽衫的黑人裹着一条脏毯子蜷在水泥地上睡觉；就在离他不远的人行道上，一个穿着白色网球裙的白人女孩正戴着耳机，牵着一条毛色发亮的金毛犬走过去。那条狗脖子上的皮项圈在太阳底下闪着光。所有的东西都挨得那么近，又好像互相看不见。"],[0,"车子停在我租好的那栋公寓楼下时，是下午四点半。我从信封里数出三张十美元的现钞递给学长。那是我出国前在银行换好的新钞票，纸质很脆，上面有一股油墨味。学长接过去便塞进遮阳板上面的夹子里，帮我把两只箱子卸在马路牙子上，挥了挥手就开走了。"],[0,"我站在公寓楼门口的台阶上，连上刚激活的美国电话卡，先在家庭群里发了一条消息：我到了，一切顺利，刚到住的地方。消息发出去不到十秒钟，父亲的头像就跳了出来。那是一张他好几年前在太湖边拍的风景照，连人都没有。他回了四个字：到了就好。"],[0,"紧接着，母亲的视频请求就弹了出来。我把两只大箱子往公寓门廊的角落里推了推，站在门口上按了接听。"],[0,"国内这时候是凌晨。屏幕亮起来的时候，母亲显然是一夜没怎么睡，还穿着那件领口有些松了的浅灰色睡衣，头发也没梳，坐在老家客厅的餐桌旁边。餐厅的顶灯开着，光线把她的脸照得有些发白。"],[0,"一看见我的脸出现在画面里，她立刻就笑了，眼角的皱纹挤在一起，连声问，到了？这就是住的地方啊？累不累？飞机上吃得习惯吗？"],[0,"我说都挺好的，飞机上睡了一觉，接机的学长人也不错，直接送到楼下了。"],[0,"她一边点头一边说，那就好，那就好，你爸半夜十二点多就起来看了一回航班动态，说还没到，到了就好。"],[0,"她说这几句话的时候，嘴角一直往上扬着，可说着说着，尾音里带出了一点鼻音。我看见她下巴上的肌肉抖了一下，眼圈红了起来。她大概是怕我看见，抬起右手在眼睛旁边抹了一把，嘴里含糊地说了一句，哎呀，这网络怎么一卡一卡的，信号不太好。"],[0,"一边说着信号不好，她握着手机的那只手放低了下去，手腕往后一仰。屏幕里的画面晃了晃，她的脸从镜头底下退了出去。取而代之的，是老家客厅那块乳白色的天花板，和正中间那盏圆形的吸顶灯。"],[0,"我就站在费城八月底刺眼的太阳底下，听着手机听筒里传来的、被她压得很轻的吸鼻子的声音，看着屏幕里那盏在凌晨四点半亮着的吸顶灯。"],[0,"那是我第一次在视频里看见我家的天花板。我当时还以为真的是跨洋信号不好，对着麦克风大声说，妈，我不卡，我能听见你说话。"],[0,"她在镜头外面停了好几秒钟，才把声音放平了，说，那你快搬箱子上去吧，先去休息。"],[0,"电话挂断了。街道上有一辆公交车轰隆隆地开过去，排气管喷出一股热烘烘的柴油味。我弯下腰，抓起两只箱子的提手，一阶一阶地往楼上搬。"],[2,"三"],[0,"我租的房子在学校西边四十街开外的一栋三层老公寓楼里，三楼，两室一厅。房子是还在国内的时候，通过校友群的转租信息定下来的。房东是个从来不露面的白人老头，所有的事都归楼下的物业办公室管。推开门进去，一股老木头和柠檬清洁剂混在一起的味道。客厅很小，地上铺着窄条橡木地板，漆面已经磨没了，只要人走上去，脚底下的木板就会发出吱呀的响声，在安静的下午听起来格外清楚。"],[0,"我的房间朝北，窗户是那种老式的上下推拉木窗，木框因为受潮变形，往下压到底也合不严实，底下总留着一道半指宽的缝。窗台下面立着一排笨重的铸铁暖气片，刷着厚厚的白漆，有几处漆皮裂开了，露出里面暗黑色的铁锈。八月底的费城还很热，那排铸铁管子摸上去是冰凉的。"],[0,"我的室友叫李一凡，是读统计学的硕士，比我早到了两个星期。我拖着箱子进门的时候，他正穿着一件大裤衩，光着脚从他的房间里走出来帮我搭手。他是个脸上有点肉、戴着黑框眼镜的北方男生，笑起来很实在，一边帮我把大箱子抬进我那间空屋子，一边指了指窗台底下那排暖气片，跟我说，你现在看它没动静，听学长说，等到了十月底一供暖，这玩意儿半夜会突然自己当当地响，像有人拿铁锤在管子里面敲，到时候你可别被吓着。"],[0,"我说好，我有个心理准备。"],[0,"李一凡比我适应得快得多。他的房间门敞着，我路过的时候往里看了一眼，他的行李早就收拾停当了，宜家买来的白色简易书桌上摆着两台显示器，屏幕上开着代码刷题网站。显示器底座旁边的墙上，贴着一张亮黄色的方形便利贴，上面用黑色的马克笔写着三行字：LeetCode 300题；秋招简历投递 150家；每天Networking 2封邮件。"],[0,"我刚把箱子放平，还没来得及喘口气，他就拉着我去客厅看他刚摆好的微波炉，又问我领英的账号弄好了没有。"],[0,"我说在国内注册过一个，还没怎么填。"],[0,"他立刻让我把手机拿出来，帮我点开个人主页看了一眼，皱起眉头说，许言，你这个头像不行啊。你这直接拿蓝底签证证件照往上放，一看就是刚来的中国学生，HR滑过去连点都不会点开的。"],[0,"我看着手机上自己那张穿着深色衬衫、表情严肃的证件照，问他，那要放什么样的。"],[0,"他说，要笑啊，最好是穿件休闲西装，在户外草坪或者咖啡馆拍的那种，看起来要阳光，要approachable，让人觉得你这人特好合作，随时能进组干活。明天我去学校正好路过主草坪，我拿手机给你拍两张。"],[0,"我还没学会approachable这个词在职场里到底是个什么尺度，但还是点了点头，对他说了声谢谢。"],[0,"那天傍晚，李一凡去图书馆自习了，屋子里只剩下我一个人。我把房门关上，盘腿坐在那块会响的木地板上，拉开两只大箱子的拉链，把里面的东西一件一件往外拿。母亲叠得方方正正的衬衫和毛衣、用保鲜膜包了三层的五袋涪陵榨菜、两盒感冒药和一盒创可贴，还有一本英文原版小说《了不起的盖茨比》，是我出国前在书店买的，塑封都还没有拆开。当时觉得到了美国总该读两本原版书，后来那本书一直到我毕业都没有读过一页。"],[0,"把所有的衣服都挂进壁橱之后，我伸手去摸行李箱侧面的那个网眼口袋。手指碰到了一截缠着胶布的硬塑胶。"],[0,"我把父亲塞进来的那把螺丝刀拿了出来。在费城傍晚斜射进来的太阳光里，那截透明发暗的黄色刀柄显得比在家里的时候更旧了一点，黑色绝缘胶布的边缘因为行李托运的挤压，翘起了一小块。我用拇指把那块翘起来的胶布按平，走到书桌前，拉开最右边那个最深的抽屉，把这把螺丝刀放进了抽屉最里面的角落里。"],[0,"房间里有一张上一任租客留下的铁架床。我把母亲带的床单铺好，刚坐上去试了试，身下就传来咯吱一声轻响，整个床架往左边晃了一下。我趴下来看了一眼。是床头左侧连接横梁和立柱的一颗金属螺丝松了，退出来一截，露着空荡荡的螺纹。只要拿一把螺丝刀，或者随便找个什么工具拧紧两圈，这张床就能稳住。"],[0,"我站在床边，看了一眼书桌紧闭的抽屉，在原地站了几秒钟，没有去拉那个抽屉。我总觉得，我都已经飞了一万多公里到了美国，住进了每个月八百美元房租的公寓里，如果第一天还要像在老家的阳台上那样，蹲在地上拿一把旧螺丝刀去修一张破床，那我好像就从来没有离开过那个地方。"],[0,"我坐到书桌前，打开笔记本电脑，找出了物业办公室的邮箱。为了写那封报修邮件，我查了两个单词，琢磨了半天怎么用礼貌又地道的英文表达“床架连接处的螺丝松动并伴随异响”。短短四行字的邮件，我改了三遍，检查了所有的时态和介词，才点了发送。"],[0,"第二天下午，物业给我回了一封自动确认邮件，说工单已经排入队列，维修人员会尽快上门。后来直到我一年半以后毕业搬走，那个维修人员也一直没有来过。我就睡在那张一翻身就会晃一下的铁架床上，睡了四百多个晚上。人在一个地方待久了就会发现，其实晃一点的东西，习惯了也是能睡着的。"],[0,"发完那封报修邮件，天已经快黑了。我没有开灯，在电脑上新建了一个Excel表格。那是我在飞机上就已经想好要做的事。"],[0,"我在第一个格子里输入了出国前父亲换好美元、转进我美国银行账户里的那笔钱的总数。在下面几行里，我依次减去了已经交掉的第一学期学费、接下来两个学期的预估学费、十八个月的房租和押金、学校的强制医疗保险、还有一年半以后回国的一张单程机票钱。"],[0,"最后剩下的那个数字，是我的全部生活费。我用那个数字，除以五百一十天。回车键按下去的时候，单元格里跳出了一个带小数点的数字：31.42。"],[0,"为了留出一点买课本和万一生病的余地，我把后面的小数抹掉了。三十一美元。这就是我接下来在这座城市里，每一天可以花掉的钱。"],[0,"我从书桌上扯下一张李一凡给我的亮黄色便利贴，拿起水笔，在上面端端正正地写了一个“31”，没有写美元符号，也没有写别的字，然后把它贴在了书桌正前方的白墙上。如果隔着那道墙看过去，它应该正好和李一凡房间里那张写着“LeetCode 300题”的便利贴并排贴在同一个高度。"],[0,"算完这笔账的时候，我心里很平静，既没有觉得委屈，也没有觉得沉重。我学的是工程，把一个系统里的边界条件和可用资源提前算清楚，本来就是本分。只要每天的数字不超过墙上的那个31，我父亲在电机厂干了二十四年的那笔钱就不会出差错，我就能平平安安地拿回那张学位证。"],[0,"我合上电脑，走出房间，去厨房接了一壶冷水放在电水壶底座上，按下了开关。厨房没有窗户，我也没有开灯，就那么两手插在裤子口袋里，靠在流理台边等水开。"],[0,"电水壶的底部亮起一圈蓝色的光，里面的水开始发出嘶嘶声，接着是咕嘟咕嘟的翻滚声，白色的水汽从壶嘴里顶出来，在昏暗的空气里散开。水开了，开关自己跳了回去，蓝光灭了。"],[0,"屋子里重新变得一点声音都没有。我站在原地看着那只冒着白气的水壶，不知道自己在想什么，过了好一会儿，都没有伸手去拿它。"],[2,"四"],[0,"正式开学前的那一个星期是迎新周，学校和院系安排了一连串的破冰活动。去工院参加系里迎新会的前一天晚上，我洗完澡，关紧浴室的门，站在洗手台前面的镜子前练习第二天的自我介绍。"],[0,"浴室里的排气扇坏了，嗡嗡地响得很厉害，镜面上蒙着一层还没散尽的热水汽。我用毛巾把镜子正中间擦出一块干净的圆圈，看着里面的自己，用英文把早就在本子上写好的那段话念了一遍："],[0,"Hi everyone, my name is Xu Yan. I graduated from China, and my major is Systems Engineering. In my spare time, I like running and reading. I'm really excited to be here and look forward to working with all of you."],[0,"（大家好，我叫许言。我在国内读的本科，专业是系统工程。业余时间，我喜欢跑步和阅读。很高兴来到这里，期待与大家共事！）"],[0,"一共四句话，四十一个单词。念第一遍的时候，我发现自己的表情太僵了，眼睛直勾勾地盯着镜子，像在派出所录口供。我想起李一凡说的那个词，approachable，于是试着在念到自己名字的时候，把嘴角往上提一提，露出一小排牙齿。"],[0,"我就那么对着浴室的镜子，把这四十一个单词来回念了二十遍。念到第二十遍的时候，我的发音和停顿已经很流畅了，连在“really excited”那个词上面加重一点语气的节奏都卡得分毫不差。可当我念完最后一个单词，停下来看着镜子里那张脸的时候，我忽然觉得有些陌生。"],[0,"镜子里那个二十二岁的年轻人，嘴角还挂着那个刚刚练习好的微笑，可他的眼睛里一点笑的意思都没有。那个笑像是用胶水从别人的脸上剪下来、硬贴到我嘴角上去的一样。"],[0,"第二天上午，工学院的迎新会在一间阶梯教室里举行。系主任讲完欢迎词之后，让在场的六十多个新生按座位顺序站起来，每人用三十秒钟做一个简单的自我介绍。教室里冷气开得很足，排在我前面的有美国本地学生，有从印度理工过来的男生，也有本科就在美国读的中国同学。他们站起来的时候都很松弛，有的人会拿自己的家乡开个玩笑，引起下面一阵善意的哄笑；有的人会顺带提一句自己暑假在哪家大公司做过实习。"],[0,"轮到我的时候，我握了握出汗的手心，站起来，看着前排椅背的上方，把昨天晚上在浴室里练了二十遍的那四句话，一个词不差地背了出来。我背得太顺了，也太短了，前后只用了不到十五秒钟。"],[0,"我说完“working with all of you”，就坐了下来。教室里很安静，既没有人笑，也没有人提问。主持活动的助教对我礼貌地点了点头，说了一句Awesome，就把手指向了坐我旁边的下一个男生。我知道，只要走出这间教室，不会有一个人记住我刚才说了什么。"],[0,"上午的拘束还不算最难熬的。真正让我觉得无处藏身的，是下午在院子草坪上搞的那场破冰游戏。我们被分成十来个人的小组，围成一个圈坐在草地上，要求每个人除了报名字之外，必须用英文说出一件“在场其他人绝对猜不到的、关于你自己的独特小事”。"],[0,"排在我前面的一个白人女生说她高中的时候养过一条蜥蜴；她旁边的印度男生说他会跳宝莱坞的传统舞蹈；再旁边的一个美本毕业的中国女生，用一口流利的英文说她去年夏天一个人去阿拉斯加开过小型飞机，大家都发出了哇的一声，围着她问了好几个问题。圈子往我这边缩。"],[0,"我坐在草地上，手心抠着草皮，脑子里一片空白。我回想自己过去这二十二年的人生：在苏南的小县城里读完小学、初中、高中，每天五点半起床做题，考上一所还算不错的工科院校，在实验室里画图、写代码，然后拿着父亲的积蓄坐飞机来到这里。我的人生像一把用塑料尺子画出来的直线，规矩、扁平，没有任何一件拿得出手的事，能让一群二十二岁的外国年轻人在草坪上发出“哇”的一声。"],[0,"助教的目光落到了我身上，笑着问，What about you, Yan? Tell us something surprising."],[0,"十几个人的眼睛同时转过来，看着我。那一秒钟里，我脑子里闪过了书桌抽屉最里面那把螺丝刀。"],[0,"我张了张嘴，用有些发干的嗓子说，I know how to fix household appliances. Like radios, fans, and electric cookers."],[0,"我说我会修家用电器。收音机、电风扇、电饭煲。"],[0,"其实我不会修。从小到大，家里任何一样电器坏了，都是我父亲搬一张小塑料凳坐在阳台上，戴上老花镜，把外壳拆开，用焊锡和那把螺丝刀弄好的。我最多只是站在旁边帮他递个零件。"],[0,"可在那个八月底的草坪上，为了不让自己在那十几个人的注视下显得像一张白纸，我把父亲一辈子的手艺借了过来，安在了自己头上。"],[0,"助教果然露出了感兴趣的神色，笑着说，That's cool! If my toaster breaks down, I'll definitely call you."],[0,"大家善意地笑了笑，游戏继续往下传。我跟着大家一起笑，手心里的草叶已经被我掐断了好几根。那是我到美国以后说的第一个谎。它不害人，也没有任何人会去考证，可我坐在那里，觉得自己像一个偷穿了大人外套的小偷。"],[0,"游戏结束以后是自由交流时间，大家端着纸盘子站在树荫底下吃披萨。我和两个美国男生站在同一棵树下。他们正在聊费城的户外运动，其中一个穿运动背心的男生问我平时去不去河边跑步，顺口提到了那条河的名字。"],[0,"我想起自己昨天在地图上看到过那条把城市分成两半的河，为了显得自己也在努力融入话题，我试着把地图上那个满是辅音字母的名字念了出来。音节刚出嘴唇，我就知道自己念错了。"],[0,"那个穿运动背心的美国男生愣了一下，随即反应过来我说的是哪条河。他很有礼貌，一点也没有表现出嘲笑的意思，只是笑着把那个词的正确发音慢速重复了一遍，还耸了耸肩安慰我说，别担心，这个荷兰语名字连很多外州来的美国人都念不对。"],[0,"我也对他笑了笑，说，Thank you."],[0,"然后我就端着那盘还没怎么动过的披萨，退出了他们的谈话圈子。那天接下来的整个下午，直到迎新活动结束，我站在草坪边缘的阴影里，再也没有主动开口说过一句话。"],[0,"我站在那里看草坪上的人。我发现一件事：散在人群里的中国学生，一开始都在努力跟身边的外国同学用英文寒暄，可只要过上二十分钟，大家就会像被磁铁吸住一样，不知不觉地往草坪的同一个角落里靠拢。三四个中国人站到一起，先如释重负地用很快的中文低声聊上几句租房或者选课的事，笑起来的时候肩膀都是松的；可一旦有外国同学或者助教端着杯子走近，大家脸上的肌肉又会收紧，齐刷刷地切换回那种语速偏慢、带着固定微笑的英文模式。"],[0,"我看着他们，觉得我们都像是一群被扔上岸的鱼，只有在凑到一起说母语的那几分钟里，才能偷偷把腮打开，喘一口气。"],[0,"迎新周的最后一天下午，我去系里见了一回我的学业导师。那是个头发花白、说话很快的白人老教授。每个新生的面谈时间只有十分钟，门外还排着四五个人。他低头翻了翻我的本科成绩单和选课计划表，在上面签了个字，正准备递还给我，忽然摘下眼镜，揉了揉鼻梁，像例行公事又像随口一问似的看着我："],[0,"So, Yan, besides getting a job after graduation, what really excites you about this field?"],[0,"（除了毕业找份工作之外，这个领域里到底是什么东西真正让你感到兴奋？）"],[0,"我坐在他办公桌对面的椅子上，背挺得很直。这个问题我在准备留学文书的时候写过无数遍。我几乎是脱口而出，用流利的英文背出了文书第三段里的那套话：关于复杂系统的最优化、关于用数学模型解决现实世界里的效率瓶颈。"],[0,"老教授点了点头，似乎对这个标准答案并不意外，把表格递给我，说了一句Good luck。我拿着表格走出他的办公室，顺着安静的走廊往楼梯口走。"],[0,"走廊的窗户外面是八月底晃眼的树叶。我一边下楼梯，一边在心里把刚才对老教授说的那段话又默念了一遍。每一个词都很大，很正确，可我心里清楚，那里面没有一个字是真的。"],[0,"系统最优化不会让我兴奋。数学模型也不会让我兴奋。"],[0,"我甚至不敢停下来想一想老教授的那个问题。我怕万一想清楚了，会发现这个世界上没有什么东西能让我真正感到兴奋。我来这里，只是因为我走到了二十二岁，前面只有这一条看起来是往高处走的路，而我父亲恰好为这条路攒够了每天三十一美元的门票。"],[2,"五"],[0,"宾大新生交流群（500）"],[0,"Jason Wharton 研一 10:14 请问下大家刚落地都在哪办的手机卡啊？AT&T和T-Mobile哪个信号好一点？"],[0,"桃子不吃桃 10:15 T-Mobile千万别办！我住41街在家里一点信号没有[裂开]"],[0,"Kevin.L 10:15 T-Mobile挺好的啊，我办的家庭计划一个月才30刀，找人拼家庭套餐就行了"],[0,"松鼠桂鱼 10:17 借楼出宜家九成新Queen size床垫+床架，上任学姐留下的，50刀大学城自提，先到先得~"],[0,"小鹿乱撞 10:20 +1 我也想拼手机卡家庭计划，还有空位吗？@Kevin.L"],[0,"大白兔奶糖 11:42 下午两点有没有人一起拼Uber去郊区那个Costco采购的？目前三缺一，平摊车费！"],[0,"李一凡 11:43 我去我去！算我一个，正好要去[强]"],[0,"JZ. 17:54 有人想明天一起去宜家吗 有车"],[0,"Momo 22:18 弱弱问一句，今天我们院orientation的时候学姐提到了一个词叫Penn Face，大家知道是什么意思吗"],[0,"小林不卷了 22:19 哈哈哈哈这个我知道，就是不管你熬夜赶due快猝死了还是找工作被拒麻了，走在路上碰到人必须笑得跟人生赢家一样，死也要死得很体面[捂脸][捂脸]"],[0,"Cindyyyy 22:20 救命，听起来好窒息[流汗]"],[0,"今天也不想写代码 22:21 出刚从国内背过来的全新电饭煲一个，电压看错了用不了，血亏，有没有人要……"],[0,"桃子不吃桃 22:22 国内是220V啊兄弟[笑哭]你背过来干嘛"],[0,"学联小助手 22:30 @所有人 【秋季迎新晚会通知】各位新同学大家好！欢迎来到费城！本周六晚7:00，我们将在中国城东方大酒楼二层宴会厅举办本年度最大规模的新生破冰晚会，现场提供自助晚餐与饮品。 特别鸣谢本次活动赞助商：远洋国际速递、费城留学生租房网、Penn Horizon青年投资俱乐部。 还没报名的同学请抓紧扫下方二维码，名额所剩不多啦！"],[0,"Andy Gao 22:33 周六迎新会结束之后我们在Center City定了个lounge搞after party，酒水全包，名额有限，想来的朋友来找我私聊报名[勾引][啤酒]"],[0,"Cindyyyy 22:34 高总大气！！[打call][打call]"],[0,"Jason Wharton 研一 22:35 带带我[抱拳]"],[0,"许言 研一 23:51 请问有人知道工学院旁边的那个图书馆周末晚上是几点关门吗？官网上写的几个时间不太一样。"],[0,"松鼠桂鱼 08:15 顶一下，之前出的宜家床垫降价到30刀了，今天中午前能搬走的直接送一个落地灯！"],[2,"六"],[0,"那个问题后来一直没有人回我。第二天早上我自己走过去看了一眼门口贴的铜牌，周六晚上六点就关了。"],[0,"九月的第一个星期六，我是在凌晨四点钟醒过来的。时差像一根还没有松开的橡皮筋，白天在太阳底下走动的时候觉得已经适应了，一到后半夜，身体里那个属于苏南老家的生物钟就会准时把我拽醒。"],[0,"房间里一片漆黑，窗帘缝里透进一点街灯惨白的光。我躺在会晃的铁架床上，盯着天花板看了一会儿，伸手从枕头底下摸出手机。凌晨四点十分。因为当时还是夏令时，费城和国内只差十二个小时，国内正好是周六下午四点十分。"],[0,"我点开微信。置顶的那个只有三个人的“相亲相爱一家人”群里，红点刚刚跳了一下。我点进去看。母亲发了一张在菜市场拍的照片，塑料筐里装着几条刚捞上来的鲫鱼，问父亲：今天晚上的鱼是红烧还是烧豆腐汤？过了两分钟，父亲在下面回了两个字：烧汤。母亲又说：那我顺便买把香菜。你在阳台上把那个坏电扇收一收，天要阴了，别等会儿落雨。父亲没有再回。"],[0,"我把手机举在胸口，在黑暗里一动不动地看着那几行字，一直看到屏幕自己暗下去。我的手指在输入框上面停了很久，本来想发一句“你们下午好”，或者问一句“那条鱼多少钱一斤”，可最后还是什么都没有打。"],[0,"如果我这时候冒出来说一句话，他们马上就会算出来我这边是凌晨四点，母亲又会开始担心我是不是睡不好觉、是不是水土不服。为了不让他们在下午四点钟的菜市场里替我操心，我最好还是装作正在睡觉的样子。"],[0,"我在床上躺到六点半，天亮了，才起床洗漱。李一凡昨天刷题刷到两点多，房间里还一点动静都没有。我不想在屋子里弄出木地板的响声吵醒他，就拿上钥匙和钱包，一个人出了门。"],[0,"早上七点多的费城西区很冷清。街道两旁的快餐店和咖啡店都还没开门，只有垃圾清运车停在路口，发出巨大的液压挤压声。我在街上漫无目的地走了两个多小时，等到十点钟街角那家连锁超市开门，才走进去买点吃的。"],[0,"超市的冷气开得像冰库一样。我推着一只小篮子，在货架之间走得很慢。每一排货架的标签上都印着价格，我每拿一样东西，眼睛就会先落在那个数字上，再和书桌墙上那张便利贴上的“31”比对一下。一盒切好的水果要六块九毛九，太贵了；刚烤出来的热帕尼尼要八块五，也犯不着。"],[0,"最后我在冷藏柜最底下那一格，拿了一盒打折处理的火鸡肉三明治，用透明塑料盒装着，三块四毛九；又拿了一大桶一加仑装的鲜牛奶和一袋最便宜的切片吐司，打算留着当接下来三天的早饭。"],[0,"站在自助收银机前面刷条形码的时候，机器屏幕上跳出了加上税以后的总价：8.76。我在脑子里飞快地算了一下：加上今天晚上迎新会要交的十美元入场费，我今天一共只花了十八块七毛六，比三十一美元的额度还省下了十二块多。"],[0,"塑料袋从收银台上提起来的那一瞬间，不知道为什么，我站在超市惨白的日光灯底下，突然很想笑。我真的笑了一下，当然没有发出声音。我只是觉得挺有意思的：我跨过半个地球，考进常春藤名校，站在美国的土地上，每天脑子里运转得最精密的一套算法，就是怎么在冷藏柜里挑出一盒三块四毛九美金的三明治。"],[0,"从超市出来，太阳已经升得很高了。我拎着那只装了牛奶和面包的塑料袋，走到公寓楼所在的那个路口，看了一眼那栋暗红色的三层砖楼，忽然一点也不想上去。上去也是一个人坐在那间朝北的房间里，听着隔壁李一凡敲机械键盘的声音，等着天黑。"],[0,"我转了个身，拎着塑料袋，顺着核桃街的人行道一直往东走。我走过工院的大楼，走过挂着大旗的图书馆，走过周末空无一人的停车场。越往东走，校园里的哥特式建筑就越少，视野变得开阔起来。"],[0,"走了大概二十多分钟，人行道开始往上倾斜。前面出现了一座桥。桥底下是一条很宽的河。"],[0,"那是我到费城以后，第一次走到这条河的边上。九月初的阳光泼在河面上，河水不是我在第一章里跟你说的那种冬天的黑色，而是一种发亮的墨绿色，水面上碎金子似地跳动着无数个光点。"],[0,"河两岸是修剪整齐的绿草坡和树林。西岸的高架桥底下，有一条沿着河边伸向远方的柏油步道。周末的上午，步道上到处都是人：穿紧身骑行服的人踩着公路车骑过去，穿运动背心的年轻人戴着耳机在跑步，还有一家人推着婴儿车、牵着大狗在树荫底下散步。河中心有两艘细长的赛艇，八个穿着红色队服的划桨手喊着号子，船桨整齐地切开绿色的水面，留下一道雪白的长浪。"],[0,"整条河看起来明亮、开阔，连吹上来的风都带着一股青草被太阳晒暖了的香气。它看上去就是一张印在大学招生宣传册上的风景照，一点儿也不像是一条会藏着什么东西的河。"],[0,"我拎着超市的塑料袋，走到桥中间，把手搭在被太阳晒得温热的铁栏杆上，低头看着那两艘红色的赛艇从桥洞底下穿过去。我在桥上站了差不多有半个小时，直到手里的牛奶盒在塑料袋里凝出了一层水珠，把我的裤腿沾湿了一小块，才转过身往回走。"],[0,"下桥的时候，我又看见了立在桥头草坪边的那块墨绿色金属路牌。路牌上面用白色的字母拼着这条河的名字。我停下脚步，站在路牌前面，看着那串挤在一起的S、c、h、u、y、l、k、i、l、l，在心里试着拼了两遍。因为上个星期在系里的迎新活动上念错过一回，那几个字母现在看着更像是一道专门为了难住我而设的口令。我看了很久，直到身后有骑自行车的人按了铃铛，我才让开路，最终还是没有敢把它念出声来。"],[0,"那天晚些回到公寓，我把牛奶放进冰箱，坐在房间里把那盒三块四毛九的三明治吃了。面包片在冷藏柜里放久了，边缘有些发硬，里面的火鸡肉咸得发苦。吃完还没有到去迎新会的时间，我就在那张铁架床上躺了一会儿。"],[0,"隔壁李一凡还在跟人组队做模拟面试，隔着薄薄的石膏板墙，能听见他用很大声、很积极的英文说着“Thank you for the opportunity”。窗外四十街的方向，忽然传来了一阵美国警车刺耳的警笛声，由远及近，在楼下的街口呼啸而过，又一路响着往西边更破败的街区去了，过了好几分钟才听不见。"],[0,"我躺在晃动的床架上，看着窗框底下那道合不拢的缝隙，第一次清楚地感觉到，外面这座城市太大了。它大得像一片没有边的海，而我只是一颗掉进水里的芝麻，连个水花都砸不出来。"],[2,"七"],[0,"晚上六点半，我换了一件干净的浅蓝色衬衫，坐地铁去了中国城。迎新会定在十街一家叫“东方大酒楼”的老粤菜馆二楼。我从地铁站钻出来的时候，天还没全黑，华埠的街道比学校那边要窄得多，到处是挂着繁体字霓虹灯牌的烧腊铺、中药行和奶茶店，空气里飘着一股炸春卷的油烟味和烂菜叶的酸味。"],[0,"酒楼门口已经聚了不少年轻的中国学生。马路边原本画着黄色禁停线的消防栓前面，一溜排停着三四辆擦得锃亮的豪车。排在最前面的是一辆黑色的奔驰大G，方方正正的车身在狭窄的唐人街马路上显得很大，车头还一闪一闪地打着双闪灯。"],[0,"我从那辆大G的车尾旁边绕过去，刚走到酒楼的玻璃门前，就听见站在台阶上抽烟的两个男生互相碰了碰胳膊，其中一个把烟头摁灭在垃圾桶顶上，笑着说了一句，走吧，上去吧，Andy来了。我跟着人群走上二楼。"],[0,"楼梯上铺着一层早就被踩得发黑的暗红色地毯。一推开二楼宴会厅的木门，一股混杂着粤式炒菜、香水和上百个人呼吸的闷热气息就扑了过来。宴会厅很大，天花板上吊着两盏仿水晶大吊灯，靠墙摆着一长排铺着红色塑料桌布的长条桌，上面放着几个大号的不锈钢保温餐盘，里面装着左宗棠鸡、西兰花炒牛肉和扬州炒饭。大厅中间没有放桌子，大家全都一手端着白色泡沫塑料盘，一手端着装了可乐或者橙汁的纸杯，三三两两地聚在地毯上聊天。"],[0,"我领了入场手环，去餐桌边盛了一点炒饭，倒了一杯加冰的可乐，站在靠近立柱的地方，试着跟身边同样落单的几个新生搭话。"],[0,"不到二十分钟，我就摸清了这个大厅里所有人说话的套路。不管是谁走过来跟你碰一下纸杯，开场的永远是那三个按顺序排列的问题："],[0,"你本科是哪里的？"],[0,"在这边读什么项目？"],[0,"毕业以后打算留美还是回国，想做哪一行？"],[0,"这三个问题像是三把看不见的卡尺，只要一分半钟，就能把你这个人从头到脚量出一组精确的尺寸。有的时候，如果对方看你戴的表或者穿的鞋还不错，又或者听说你读的是金融、商科之类的项目，在第三个问题后面，还会用一种看似漫不经心的语气，顺带补上第四个问题："],[0,"家里是在哪边做生意的？"],[0,"而我这把尺子量出来的数字实在太乏味了。我的本科不是清北复交，也不是美本；我读的是一年半的工科硕士；至于以后想做什么，我只能含糊地说想先找找传统工业界或者科技公司的实习。至于第四个问题，甚至没有人向我问起过，大概是因为我身上那件在国内商场打折时买来的浅蓝色衬衫，已经提前替我回答了。"],[0,"连着聊了三四拨人之后，我就发现了一个规律：通常在问完第二个问题、听完我说出本科学校和系统工程之后，站在我对面的人虽然脸上还挂着客气的微笑，嘴里说着“挺好的，工科好找工作”，但他的眼神就已经开始越过我的肩膀，往大厅中间那些更热闹、笑声更大的圈子里飘了。"],[0,"然后对方就会很快掏出手机，点开微信二维码递到我面前，说，来，咱们先加个好友，回头常联系。“滴”的一声，扫码，通过，备注上“姓名-专业”。接着对方就会端着杯子，很自然地转身走向下一个目标。"],[0,"那天晚上我在宴会厅里站了一个小时，微信通讯录里多了十四个带着专业后缀的名字。后来直到我毕业离开美国，那十四个人里，没有一个跟我说过哪怕一句话。"],[0,"大概八点钟的时候，大厅里越来越吵，音响里放着国内正流行的音乐。我手里的那盘炒饭早就凉了，也没吃几口。我把纸盘扔进垃圾桶，只端着那只还剩半杯可乐的纸杯，往大厅右侧靠近窗户的那个角落里退。"],[0,"经过窗边那面厚重的金色绒布窗帘时，我看见窗帘半掩的凹槽里站着一个女生。她背对着大厅里喧闹的人群，瘦高个子，穿一件黑色的无袖连衣裙，肩胛骨在背后凸出两道很薄的线条。她左手抱在胸前，右手举着手机贴在耳边，正在打电话。"],[0,"她讲的是英文，语速很快，不是我们平时在课堂上说的那种课本英文，而是带着明显新英格兰一带口音的美式英语。大厅里太吵，我听不清她具体在跟电话那头争辩什么，只听见她连着说了两个“That's not what I meant”，声音绷得很紧，握着手机的指节都有些发白。"],[0,"我怕撞见别人的私事显得不礼貌，脚步顿了一下，准备从柱子另一侧绕过去。就在我转身的那一秒，那个女生在电话里突然停住了英文。她对着麦克风沉默了两秒钟，吸了一口气，换成了中文，用一种很轻、很平淡的语调说了一句："],[0,"我没事。真的，你别管我了，我先挂了。"],[0,"她按掉电话，在窗边对着黑漆漆的玻璃站了两秒钟，抬手把耳边垂下来的一缕长发别到耳后，然后转过身来。就在她转过身、走出窗帘阴影的那一瞬间，她脸上刚才那种紧绷的、近乎苍白的神情已经不见了。她的嘴角弯起来，露出了一个漂亮、得体的笑容，迎着走过来找她的两个女生，高高兴兴地跟她们抱了一下。"],[0,"那天晚上我不知道她叫什么名字，我们也没有说上话。我只是端着纸杯站在柱子后面，多看了她那个笑容两眼，然后继续往更僻静的角落走。"],[0,"大厅最右侧的角落里放着几把备用的折叠椅，旁边是一台没插电的立式空调。我站在空调旁边，后背靠着贴了金色墙纸的墙壁，双手捧着那只已经不冰了的纸杯，看着眼前乌压压的一片人头。"],[0,"灯光底下，每个人都那么年轻，那么忙。男孩子们端着酒杯围在刚才门口那辆黑色大G的车主周围，大声聊着私募基金和香港的暑期实习；女孩子们凑在一起自拍，灯光在她们精致的妆面上反着光。每个人脸上的笑都像是在镜子前面仔细校准过的。"],[0,"我站在那个离自助餐桌最远的角落里，看着他们，忽然觉得自己不是来参加晚会的。我像是一件仓库管理员搬错了地方的旧家具，既不配套，也没人知道该拿我怎么办，只能暂时先立在墙角，等着散场的时候再被搬走。"],[0,"我低头喝了一口已经没气了的可乐，正盘算着再过十分钟就从侧门溜走，身边忽然多了一个人影。那个人也是一个人走过来的，手里端着一只只装了清水的透明塑料杯，没有往人堆里凑，而是走到我旁边大概一米远的地方，同样把后背靠在了墙上。"],[0,"我下意识地侧过头看了一眼。是个男生，个子很高。在这个所有人都穿着印有学校大字Logo的卫衣、或者穿了修身衬衫的宴会厅里，他穿得很素净，只是一件质地很软的深灰色长袖衬衫，袖口规规矩矩地扣着，下面是一条深色的长裤。握着透明塑料杯的那只手，手指很长，骨节很干净。"],[0,"我以为他只是过来躲个清静，或者是等什么人，就把目光收了回来，准备掏手机看一眼公交的时间。没想到他没有拿手机出来，也没有要扫我二维码的意思。他在我旁边站了一会儿，忽然侧过脸，用很温和的中文问了我一句："],[0,"你刚才站在这儿，一直在看什么？"],[0,"我愣了一下，转过头看他。他也在看我。那不是刚才那些人打量我衬衫和本科学校时的那种眼神。他的眼神很安静，好像这个闹哄哄的宴会厅里只有我们两个人站在一条空旷的走廊上。"],[0,"我有些不好意思地握紧了手里的纸杯，老老实实地说，没看什么，就是在看大家。"],[0,"他笑了一下，喝了一口杯子里的水，又问，那你看出什么来了。"],[0,"这个问题要是换了刚才任何一个端着酒杯来找我networking的人问，我大概都会说一句“大家都很热情、都很优秀”之类的场面话。可不知道为什么，对着他那双安静的眼睛，我嘴里那颗还没来得及磨圆的鹅卵石卡住了。"],[0,"我看了一眼大厅中央那些还在大声说笑、互相扫码的人群，顿了顿，说了一句实话。"],[0,"我说，我觉得大家好像都很厉害，刚来第一天，就已经很确定自己接下来要去哪里了。"],[0,"我说完这句话，有些懊悔，觉得自己听起来像个没见过世面的抱怨者。"],[0,"他听完以后，没有马上接话。他就那么看着我，停顿了半秒钟。"],[0,"那是我第一次遇见他那半秒钟的停顿。在这半秒钟里，大厅里嘈杂的流行音乐、刀叉碰撞不锈钢餐盘的脆响、远处男孩子们哄堂大笑的声音，好像都被推远了一点。你会觉得他真的把你刚才说的那句多少带点自卑的话，接在手心里，替你掂量了一遍。"],[0,"然后他转回目光，看着前面晃动的人影，用很平静的声音对我说："],[0,"“大部分人只是很确定自己不能停下来。”"],[0,"我站在立式空调旁边，看着他的侧脸，一时之间不知道该怎么接。可心里原本紧绷了一整个星期的某根弦，好像被他这一句话拨了一下，就松开了。"],[0,"他转过头，没有问我本科是哪里的，也没有问我以后想去哪家公司，只是指了指我手腕上戴着的那块老式卡西欧电子表，问我是哪个学院的。"],[0,"我说我是工学院的，读系统工程。"],[0,"他说，系统工程，这个名字听起来很像是在管整个世界的运转，具体是学什么的？"],[0,"如果是别人这么问，我多半会觉得对方是在客套。可他问完之后，就把手里的水杯换到左手，侧过身，摆出了一副准备听我讲下去的架势。我一开始还说得有些拘谨，只敢用两三句话概括。可他听得很专注，每隔几句就会在关键的地方点一下头，或者追问一个很外行、却又恰到好处的小问题，比如“如果一个系统里有一个零件不想按最优路线走，你们的模型会把这一部分算成误差，还是直接换掉”。"],[0,"就这么一问一答，我居然不知不觉地站在那个角落里，用中文跟他讲了足足有五六分钟。那是我从八月底落地费城、走过海关那道黄线以来，一口气说过的最长的一段话。在说这段话的时候，我不用在脑子里先翻译一遍时态，不用担心自己笑得够不够approachable，也不用借用我父亲修电器的手艺来装点自己。我重新变回了那个有分寸的、知道自己是谁的许言。"],[0,"讲完之后，我才意识到自己说得太多了，有些窘迫地停下来，问他，那你呢，你是读什么的。"],[0,"他说，我是文理学院的，读艺术史，今年是第二年了，还有一年毕业。"],[0,"我惊讶地看着他。在我的印象里，来美国读研究生的中国学生，十个里有八个半是读计算机、金融、统计或者像我这样的工程类的，我还是第一次在现实里遇见一个读艺术史的男生。"],[0,"我顺口说起自己今天上午为了散心，一路往东走，走到了一条很宽的河边，风景特别好，有很多人在划船。说到这里，我自嘲地笑了一下，跟他说，就是那条河的名字太难念了，我上个星期在系里的迎新活动上念错过一回，今天站在桥头的牌子底下看了半天，还是没敢念出来。"],[0,"他听完，眼睛里露出了一点温和的笑意。他把水杯举到胸前，用带着一点低沉尾音的语调，把那个词念了一遍："],[0,"Schuylkill."],[0,"见我还是有些拿不准嘴型，他又把语速放慢了一点，重新念了一遍，然后看着我说，你不要去想它的拼写。那几个字母本来就不是给英语看的。你只要在喉咙里轻轻叹一口气，把尾音卷起来就行了。"],[0,"我跟着他的样子，在嘴里试了一下。真的就像一声叹息一样，那个难住了我好久的词，顺顺当当地就从舌尖上滑了过去。"],[0,"他说，对，就是这样。其实挺好记的，对吧。"],[0,"他还想再跟我说什么，就在这时候，大厅中间靠近音响的地方，有几个端着红酒杯的男女生同时朝我们这个角落看了过来。其中一个穿白裙子的女生冲他招了招手，隔着半个大厅喊了一声："],[0,"沈光！你躲在那边干嘛呢，快过来，刚聊到你那篇论文呢！"],[0,"那是“沈光”这两个字，第一次落进我的耳朵里。"],[0,"他朝那边抬了抬手，应了一声，然后转过头，有些抱歉地对我笑了笑，说，我先过去一下，待会儿聊。"],[0,"我说好，你去吧。"],[0,"他端着那只只盛了清水的透明塑料杯，从墙角的阴影里走出去，走进了水晶吊灯明亮的光线里。我站在原地看着他的背影。"],[0,"一件奇怪的事发生了。刚才我端着炒饭在人群里穿行的时候，所有人都像是一堵堵墙，我得侧着身子才能挤过去；可当沈光走过去的时候，原本围成一圈正在高声谈笑的那几个人，几乎是在还没有看清他走近之前，就已经下意识地往两边退开了一小步，在圈子中间给他让出了一块空位。好几个人同时转过身，看着他走过来，脸上露出了真心的、甚至带着一点讨好的笑容。刚才在门口被人叫作Andy的那个高个子男生，立刻把手里的酒杯递了过去，亲热地揽了一下他的肩膀。"],[0,"沈光站在那群人的中间，偏着头听他们说话，在开口之前，依然先停顿了半秒钟。"],[0,"我靠在墙角没插电的立式空调旁边，隔着半个宴会厅的喧嚣看着他。那一刻我心里冒出一个很幼稚、却又很真实的念头：如果在这个城市里，我能变成像他那样的人，该有多好。"],[2,"八"],[0,"九点半以后，迎新会开始陆陆续续散场了。那群要去市中心参加after party的人正聚在门口等车，笑闹声一直传到楼梯底下。我没有报名那个派对。就算不花钱我也不会去的，那种地方我一听就知道自己不知道该把手往哪儿放。"],[0,"我拿上我的薄外套，准备顺着人流下楼去赶公交。刚走到二楼楼梯口，身后忽然有人叫住了我。"],[0,"你是叫许言，对吧。"],[0,"我回过头。沈光不知道什么时候从门口那群人里退了出来，正站在铺着红地毯的走廊边看着我。他刚才在聊天的间隙里，居然不知道从谁那里打听到了我的名字。"],[0,"我有些受宠若惊地点了点头，说，是我。你要跟他们去市中心吗？"],[0,"他说，我不去了，我晚上回去还要看两页书。你住哪边？"],[0,"我说我住四十街西边。他说他住在三十八街，正好是一个方向，不过他还有点收尾的事要帮学生组织的人对一下账单，得晚半个小时走。"],[0,"我连忙从裤子口袋里掏出手机，点开微信的二维码界面，像今晚大厅里所有其他人做过的那样，双手递到他面前，说，那我们加个微信吧，等你空了再联系。"],[0,"沈光看了一眼我屏幕上的二维码，没有去掏他的手机。"],[0,"他笑了一下，说，我平时不太看微信，群太多了，我把提醒都关了，发在上面我可能会漏掉。"],[0,"他转过身，从旁边一张还没收拾的签到桌上抽了一张白色的正方形餐巾纸，又向正在收拾餐盘的服务员借了一支别在围裙上的黑色圆珠笔。他把餐巾纸铺在签到桌的一角，低下头，用那只很长的手握着圆珠笔，在粗糙的纸巾表面写下了一串十位数的美国电话号码，然后在号码底下，端端正正地签了“沈光”两个字。"],[0,"纸巾很软，圆珠笔的笔尖又有些涩，但他写得一点也没有划破纸面，字迹瘦长、干净，带着一点硬笔书法的骨力。"],[0,"他把笔还给服务员，双手捏着那张纸巾的两角递给我，说，你给我发短信就行，或者直接打电话。下周如果你去学校东边散步，叫上我，我带你去个地方。"],[0,"我接过那张轻飘飘的餐巾纸，对他说了声好。"],[0,"走出东方大酒楼的时候，已经是晚上十点钟了。九月初的费城，到了夜里依然带着夏末最后一点还没散尽的闷热。我没舍得把那张餐巾纸随手塞进牛仔裤口袋里，怕走路的时候大腿出汗，把上面圆珠笔写的号码蹭花了。我就那么用右手将那张纸巾对折了一次，攥在手心里，一路坐公交回到了四十街，又穿过两条亮着橘黄色街灯的马路，走回了我租的那栋老公寓楼。"],[0,"进门的时候，李一凡也刚从图书馆回来，正在厨房里用微波炉热牛奶，看见我回来，随口问了一句，迎新会怎么样，加了多少个大佬？"],[0,"我说还行，人挺多的。"],[0,"我回到自己那间朝北的房间，反手关上门，打开书桌上的台灯。我把攥了一路的餐巾纸在桌面上摊平。十个数字和“沈光”那两个字都还在，一点也没有花。"],[0,"我拿出手机，点开通讯录，新建了一个联系人，把那十个数字一个一个输了进去。光标跳到“姓名”那一栏的时候，我犹豫了一下。以前在学校里存同学的电话，我习惯在后面加上院系或者认识的场合，比如“沈光-艺术史”；又或者像美国人那样，只存一个名。"],[0,"我想了几秒钟，最后什么后缀也没有加，只是在姓名栏里端端正正地打了两个字：沈光。"],[0,"存好号码，我看了一眼桌上那张餐巾纸，没舍得扔进垃圾桶。我伸手把书架上那本还没拆塑封的《了不起的盖茨比》拿下来，用指甲在塑封侧面划开一道小口，把那张写着电话号码的餐巾纸夹进了扉页和第一页之间，然后重新放回书架上。"],[0,"做完这一切，放在桌上的手机亮了一下。国内这时候已经是星期天上午十点半了。母亲在微信上给我发来一条消息："],[0,"起床了吗？周末自己在那边吃早饭了没有？"],[0,"换作前几天，我大概又会像在机场落地时那样，只回她一句“起了，吃过了，一切都好”。"],[0,"可那天夜里，我坐在那张会晃的铁架床边，看着台灯底下那本夹了一张纸巾的英文小说，手指在屏幕上敲了一行字发过去："],[0,"吃过了，妈。我今天去参加迎新会，认识了一个朋友。"],[0,"那是我到费城这十几天以来，第一次主动跟家里提起一件具体的事。"],[0,"我写到这里的时候，上海的窗外已经快要亮了。我放下键盘，在心里默默算了一下日子。"],[0,"我遇见沈光的那天，是那年九月的第一个星期六。从他在东方大酒楼的签到桌上写下那个电话号码的那个夜晚，到第二年一月他在那条河里被人发现，中间一共是一百四十二天。"],[1,"第三章 门缝"],[0,"九月六日，晴\n迎新会的人都在报自己的价码。角落里有个工科新生没拿手机，把纸杯捏扁了。他念那条河的名字，像在道歉。一张白纸。"],[2,"一"],[0,"那张写着电话号码的餐巾纸，在那本英文小说的扉页里夹了一个多星期。每天晚上从图书馆回来，我坐在书桌前写作业，一抬头，就能看见书架上那本《了不起的盖茨比》，塑封侧面的裂口里露出一小角白色的纸边。"],[0,"我一次也没有打过那个电话。如果当时加的是微信，事情也许要简单得多。我可以在朋友圈里给他点个赞，或者转一条和学校有关的公众号推文过去。可他留给我的是一个十位数的电话号码。"],[0,"在美国，直接给一个刚认识的人打电话，是一件太有重量的事。我在脑子里盘算过拨通之后的情形：电话响几声他会接，接起来第一句该说英文还是中文。万一他正在上课，或者跟朋友说话，接到一个只聊过十分钟的新生的电话，可能根本想不起来许言是谁。"],[0,"到了第二个星期的星期四晚上，我洗完澡坐在床边，打开手机里的备忘录，决定还是给他发一条短信。我像写专业课报告一样，在备忘录里先打了一份草稿。第一版写得很长：沈光学长你好，我是九月初在东方大酒楼迎新会上遇到的工程新生许言，你当时说如果去学校东边散步可以叫上你，不知道你这周末有没有空？"],[0,"打完读了一遍，我觉得太像下属给上司发的工作请示了。我把它删了，重写了一版短一点的，又觉得语气太熟络。那天晚上我对着备忘录改了五遍，最后把客套的称呼和解释全都去掉了，只留下一句话："],[0,"我是那天迎新会上不会念河名的人。"],[0,"我把这句话复制到短信框里，核对了两遍那个十位数的号码，按下了发送。发出去的时候是晚上十点一刻。我把手机放在枕头边，等着屏幕亮起来。"],[0,"一直到夜里十二点关灯睡觉，手机都没有动静。第二天星期五，我上了一整天课，课间把手机掏出来看了好几回，锁屏上只有几封学校系统的垃圾邮件。到了傍晚走出教学楼，我已经差不多说服自己了：那天在酒楼楼梯口他只是随口客套了一句，只有我当了真。"],[0,"直到星期五下午五点半，我正站在超市的冷柜前面挑打折的牛奶，裤子口袋里的手机忽然震了一下。我把牛奶盒夹在胳膊底下，腾出手摸出手机。屏幕上跳出一条新短信，上面显示着“沈光”两个字。"],[0,"他的回复比我的还要短，只有一行字："],[0,"周六下午两点，博物馆台阶下面。"],[0,"后来我才知道，他星期四晚上就看见我那条短信了，只是习惯把回复都放一放，等到第二天下午再发出来。可当时的我站在超市冷柜旁边，看着那十三个字，心里那点因为等了一天而生出来的沮丧，立刻就散了。"],[0,"回到公寓以后，我打开电脑，在地图上查了一下费城艺术博物馆的位置。它就在斯库基尔河东岸，从我们学校走过去，跨过那座桥再走二十分钟就能到。我又顺手点进了博物馆的官网，查了一眼门票价格。学生票是十四美元。如果再加上周六在外面吃一顿午饭，或者买一杯咖啡，这一下午差不多要花掉四十五美元。我抬头看了一眼贴在书桌白墙上的那张黄色便利贴，四十五美元，正好是我一天半的生活费预算。"],[0,"我看着那个数字，没有犹豫，关掉了网页，转身去衣柜里找第二天要穿的衬衫。"],[2,"二"],[0,"九月的第三个星期六，费城是个大晴天。我提前二十分钟走过了斯库基尔河上的那座桥。沿着河岸往北走的时候，远远就能看见那座建在高坡上的美术馆，巨大的浅黄色砂岩建筑，顶着一排希腊神庙式的廊柱，在九月下午的太阳底下亮得有些晃眼。"],[0,"美术馆门前是一道宽阔的石阶，从街道边的广场一直通到顶上的入口大门。还没走到广场边，我就看见那道长长的台阶上到处都是人。"],[0,"那是周末的游客。有穿着运动背心的年轻男人，有背着双肩包的中年夫妇，还有成群结队的高中生。他们一个接一个从第一级台阶开始往顶端跑。跑到最上面那块平台的时候，几乎每一个人都会转过身，面对底下的城市大道高举双拳，在原地蹦跳着让同伴拍照。那是好几十年前一部美国老电影里的镜头：一个落魄的拳击手每天清晨跑上这道台阶，在最高处举起拳头。"],[0,"两点整的时候，我看见沈光从广场北侧的人行道上走了过来。他今天还是穿着一件深灰色的薄针织衫，里面搭着白T恤，两只手插在裤子口袋里，走得不紧不慢。他在台阶最底下的石墩子旁边停住脚步，看见了我，对我笑了一下，然后也转过头，仰起脸看了一眼那些正往台阶顶上冲的游客。"],[0,"那时候正好有三个戴着棒球帽的美国大学生冲到了最上面，正对着下面大喊大叫，把双臂举得老高。沈光看着他们，停顿了半秒钟，像跟我打招呼似的随口说了一句："],[0,"他们都在庆祝一场自己没有打过的胜利。"],[0,"我听见这句话，忍不住笑了一声。可笑完之后，再抬头去看那些在阳光下轮流摆出同一个姿势、拍完照就低头看手机屏幕的人，我又觉得他这句话好像不完全是一个玩笑。"],[0,"我们没有跟着人群跑。沈光把一只手从口袋里拿出来，往台阶右侧比较空的地方指了指，说，走吧，我们走上去。七十二级台阶，我们走了差不多三分钟。"],[0,"到了顶上的平台，我没有像那些游客一样回头去看身后的城市中轴线，而是跟着沈光直接推进了那扇沉重的铜框玻璃门。一进美术馆大厅，外面的热气和喧闹就被厚重的石墙隔断了。大厅里很凉快，空气里是大理石地砖、恒温空调的冷风和旧画框上的清漆混在一起的气味。"],[0,"我去售票处刷卡买了那张十四美元的学生票。沈光拿出来的是一张印着他名字的年度会员卡，连票都不用换。检票口站着一个头发全白了的黑人老保安，穿着深蓝色的制服。沈光走过去的时候，没有说话，只是朝着老保安点了一下头；那个老保安认得他，脸上的表情松动了一下，也抬起两根手指在帽檐边点了一下，说了一句，Good Afternoon。"],[0,"上了二楼的展厅，沈光并没有带我按导览图上的路线去看那些镇馆之宝。他走得很随意，遇到人多的名画反而绕着走，只在几个没什么游客的角落里停一停。"],[0,"在一幅十七世纪的荷兰室内画前面，他停下脚步，指着画角一扇半开的百叶窗对我说，你看那道光在地板砖上的边界，画这幅画的人一辈子没有离开过他出生的那个小镇，但他知道光在下午三点钟是怎么拐弯的。"],[0,"我站在他旁边，看着那块只有指甲盖大小的灰白色油彩，老老实实地跟他说，我以前从来没进过这种美术馆，你说的这些，我一点都不懂。"],[0,"我说这句话的时候，心里做好了他会给我科普一段西方美术史的准备。可沈光只是转过头看了我一眼，说，不懂挺好的。懂太多的人进来看画，看的都是标签上的名字和年份，反而看不见那道光了。"],[0,"那天下午我们穿过了一间又一间高大的展厅。他很少长篇大论地讲什么，只有在我的目光停在哪幅画上的时候，他才会随口提一句画家的名字，或者讲一个很小的细节。我一边听着，一边在心里把那些没听说过的外国名字记下来。遇到太长的发音，我就趁他在前面看另一幅画的时候，假装在回消息，在手机备忘录里敲几个拼音缩写，打算晚上回公寓再去网上查。"],[0,"四点钟左右，我们走到了二楼现代艺术展区的一条长廊里。这条长廊比前面的古典展厅要安静得多，两侧的白墙上挂着几幅色彩很淡的抽象画。长廊的尽头，正对着一幅几乎占满了整面端墙的油画，画的是一群女人在河岸的树林底下洗浴，蓝灰色的树干向中间倾斜着，在画面中央搭出了一个三角形的穹顶。"],[0,"还没走到长廊尽头，沈光就放慢了脚步，转过头对我说，前面有一样东西，我今天叫你出来，主要是想让你看看那个。我先不跟你讲它是什么，你自己去看看。"],[0,"我顺着他的目光往长廊尽头看过去，一眼就看见了那幅巨大的《大浴女》。"],[0,"我说，就是前面那幅画吗？"],[0,"沈光摇了摇头，指了指长廊尽头左手边一个不起眼的门洞，说，不是塞尚。在它旁边那个小房间里。"],[2,"三"],[0,"我顺着他指的方向，拐进了左边那个门洞。那是一间很小、很暗的展室，面积大概还不如我在四十街租的那间卧室大。房间里没有窗户，也没有挂任何一幅画，头顶上只有一盏暗射灯，把四面的灰泥墙壁照出一种青灰色。"],[0,"展室的正前方，嵌在灰墙里的，是一扇旧木门。那是一扇欧洲老木门，深褐色的木头表面布满了干裂的纹路和虫蛀的小眼，周围用一圈旧红砖砌死在墙里。走近两步我才发现，这扇门上既没有门把手，也没有锁孔，连两侧的金属合页都没有。它不是一扇可以推开或者拉开的门，只是一块被封死在砖墙里的木板。"],[0,"木门正中间，大约与一个成年人的眼睛齐平的位置，有两个并排的、硬币大小的小圆孔。小孔周围那一圈的木头，因为常年被无数个人的前额和鼻梁贴过，已经被油脂磨得比别处更深、更亮一些。有两道微弱的光，正从那两个小孔里面透出来。"],[0,"我站在那扇门前面，一时不知道该怎么办。我回过头。沈光已经跟着我走进了这间小展室，他没有往前走，只是停在门口靠近墙壁的阴影里，两手插在口袋里，低声对我说，你凑过去看。一次只能一个人看。"],[0,"我转回身，往前迈了一步，弯下一点腰，把自己的眼睛贴到了那两个冰凉的木头小孔上。刚贴上去的第一秒，因为里面的光线太亮，我的眼睛晃了一下。等瞳孔适应了那道光，门后面的世界撞进了我的视线里。"],[0,"紧挨着木门后面的，不是另一个房间，而是一堵同样用红砖砌成的厚墙。砖墙被人砸开了一个边缘参差不齐的大缺口。透过那个砖墙的缺口往里看，里面是一片亮得有些不真实的夏日风景。"],[0,"最前面是一堆干枯的树枝，就在那些枯枝上面，仰面朝天地躺着一个没穿衣服的女人的身体。我心头跳了一下，本能地想把头缩回来，可眼睛却贴在那两个小孔上，没有动。"],[0,"那个女人躺得很奇怪，躯干正对着砖墙的缺口，皮肤像石膏或者旧皮革一样苍白。一绺金黄色的头发垂下来，连着砖墙缺口的阴影，把她的整张脸挡住了。不管我怎么调整眼睛在木孔上的角度，都看不见她的脸。"],[0,"她的左手向上举着，在一个很别扭的高度，托着一盏老式的煤气灯。灯芯亮着一团绿光。而在她身体后面的远方，是一片画出来的森林，森林中间有一道白色的瀑布，水好像正在无声地往下流，仔细看去，那瀑布的水光其实是靠背后一盏藏在暗处的灯泡透过打孔的圆盘转出来的。"],[0,"里面一点声音都没有。那个没有脸的女人、那盏煤气灯、还有那道假装在流动的瀑布，都停在正午一样的强光里。"],[0,"我把前额抵在被陌生人磨亮的木头上，屏住呼吸，盯着那盏煤气灯看了很久。在这个只能容纳一双眼睛的小孔前面，人很容易产生一种错觉：你会觉得自己变成了一个隐形的人，躲在一扇安全的木门后面，注视着另一个人毫无防备的秘密，而门里面的世界永远不可能知道你的存在。"],[0,"我就那么看了大概有一分多钟。然后，在这个安静的小房间里，我忽然听见自己身后不远处的木地板，发出了一声极轻的响动。只是一下皮鞋鞋底换了一下重心的摩擦声。我把脸从木门上移开，转过头去。"],[0,"展室门口的暗处，沈光还站在刚才那个位置。他并没有看那扇木门，也没有看外面的走廊。他的目光穿过了小展室昏暗的空气，正一眨不眨地落在我身上。"],[0,"在他刚才站立的那一分多钟里，在我把眼睛贴在木孔上、弓着背、伸长脖子往砖墙缺口里张望的每一秒钟里，他一直就在我身后看着我。一股热气从我的脖子根冲上了耳廓。"],[0,"让我觉得无地自容的，并不是因为我刚才在看一个裸体的女人模型，那本来就是美术馆里展出的作品；而是我突然意识到，当我认为自己正躲在暗处窥视着门缝里的东西时，我自己弓着背贴在门上的那个毫无防备的背影，其实正暴露在另一个人的眼睛底下。"],[0,"我以为我是那个看的人。可从头到尾，我才是那个被看的东西。"],[0,"我在原地僵了两秒钟，往旁边退了半步，让开了那两个小孔。沈光并没有笑我。他从门口的阴影里走过来，停在木门前，看了一眼那两个透出微光的小洞。"],[0,"他停顿了半秒钟，用很轻的声音说："],[0,"“每个人都只能从小孔里看别人。”"],[0,"他没有凑过去看那两个孔，显然以前已经看过很多次了。他转过身，和我并排站在这间昏暗的小屋子里，指了指那扇门，跟我说，严格说起来，这其实不是一扇门。它打不开，你也进不去。做这件东西的人叫杜尚，他在纽约一间没有别人进得去的工作室里，偷偷做了二十年。"],[0,"我压下脸上还没退下去的温度，小声问，二十年都没有人知道吗？"],[0,"沈光点了点头，说，那二十年里，全世界都以为他早就放弃做艺术了，每天只知道在咖啡馆里跟人下国际象棋。没有人知道他每天关起门来都在拼这个模型和这盏灯。一直到他死后第二年，人们按照他留下的说明书，才在费城把这扇门立了起来。"],[0,"我回头看了一眼那扇深褐色木门。一想到有一个人用了二十年，在所有人的眼皮子底下过着两套不一样的生活，我就觉得那两个发亮的小孔看着有些发冷。"],[0,"我想起那天在迎新会上，那个穿白裙子的女生喊他过去时提到过他的论文，便顺口问他，那你呢？你的毕业论文也是写这个吗？"],[0,"沈光把两只手插回口袋里，看着对面灰色的墙壁，说，不完全是，但我写的东西跟这个有点像。我写的是观看，关于一百八十多年前一个丹麦人写的一本小说，里面有一篇日记，叫《诱惑者日记》。那是他第一次在我面前提起那本我后来在图书馆里翻得书页都卷了边的书。"],[0,"我问他，那本日记里写了什么？"],[0,"沈光说，写一个叫约翰尼斯的男人，在街上看见了一个年轻的女孩。他没有去追求她，也没有想过要占有她的身体。他只是像设计一座花园一样，每天在暗处看着她，设计每一次偶遇、每一句对话，引导那个女孩爱上他。他最享受的，就是躲在门缝后面，欣赏那个女孩的内心是怎么因为他而一点点发生变化的。"],[0,"我听得有些怔住了，问他，那那个男人后来怎么样了？"],[0,"沈光低下头，看了一眼自己的鞋尖，声音轻了一点。他说，那个男人以为自己一直站在门外面。他以为只要不动心，看就是安全的。"],[0,"我们在这间没有窗户的小展室里又站了一会儿。准备出去的时候，沈光先一步走到了门洞边。我跟在他后面，走了两步，又停下来，转过身，重新把眼睛往那两个木孔上贴了一下。这一次，我只贴上去不到两秒钟就放开了。"],[0,"里面还是那堵破砖墙、那个举着灯的女人、还有那道假瀑布。可这一次我什么都没有看清，因为在那两秒钟里，我脑子里想的全是站在我身后的那个人，想他是不是又在看我的后背。"],[0,"走出小展室，重新回到长廊明亮的光线里时，我出了一口气。沈光走在我左手边，侧过头看了我一眼，说，你刚才在里面看的时候，耳朵是红的。"],[0,"我下意识地抬手摸了一下自己的右耳耳垂，确实还烫得厉害。我把手放下来，看着前面的塞尚大画，有些生硬地辩解了一句，我说，不是，是因为那个小房间里没通空调，太闷了。"],[0,"沈光没有拆穿我，只是应了一声，嗯，里面是有点闷。"],[2,"四"],[0,"费城的秋天很短。十月中旬刚过，几场冷雨落下来，街上的梧桐树叶就掉了一半，风里带上了一种临近冬天的铁锈味。十月下旬的一个星期二夜里，我是被一阵金属敲击声惊醒的。"],[0,"那声音就出在我的床头不远处，又沉又响，在这栋三层老公寓楼里回荡着，真像是有个拿着大铁锤的工人正蹲在我的窗台底下，一下接一下地砸那排铸铁管子，连地板都在跟着发颤。"],[0,"我从那张会晃的铁架床上坐了起来，心脏在胸口直跳。还没等我搞清楚是怎么回事，隔壁房间的石膏板墙后面，就传来了李一凡带着睡意的喊声："],[0,"许言！别慌！供暖了！我跟你说过吧，这就是那个暖气片！"],[0,"我坐在黑暗里喘了两口气，伸手摸了摸窗台底下那排刷着白漆的铸铁管子。八月底进来时还冰凉的铁管，这时候已经开始往外透出一股带着铁锈和灰尘味的热气。管子里面的高压蒸汽顶着冷凝水，还在断断续续地发出哐当的闷响。"],[0,"被这阵铁锤似的声音一闹，我睡不着了。我披上件卫衣，坐到书桌前打开台灯。桌面上摊着一本很厚的英文书。"],[0,"从博物馆回来的那个晚上，我就上网查了沈光在展室里说的那个丹麦人和那篇《诱惑者日记》。那个丹麦哲学家叫克尔凯郭尔，五个字，拗口得像某种化学药剂。学校图书馆里唯一那本英译本一直被人借着，我在系统里排了一个月的队，前些天才轮到我，从主图书馆地下二层的书库里把它借了出来。书很旧了，深蓝色的布面精装封皮已经磨毛了边，翻开来有一股潮湿的旧纸味。"],[0,"以我当时的英文水平，读十九世纪的哲学著作几乎和读天书没什么两样。每一个句子都长得能跨过半页纸，里面塞满了分号、破折号和我在词汇书上都没见过的古典词。我把手机词典摆在手边，每天晚上写完课后的作业，就坐在台灯底下，一个词一个词地往后查。"],[0,"很多段落我查完了每一个单词的意思，连在一起还是看不明白他在说什么。可我还是每天都在读。好像只要我把他在读的那些书也读一遍，我就能弄明白他站在美术馆台阶下面时，为什么能随口说出那样的话。"],[0,"那天夜里，听着暖气片里叮叮当当的敲击声，我读到了中间的一页。那一段写的是那个叫约翰尼斯的男人，每天在街角假装不经意地与那个女孩擦肩而过，用一道目光在她的心里种下一粒种子，然后退回到暗处，等着那粒种子自己在她心里长成一棵树，而那个女孩从头到尾都以为那是她自己长出来的感情。"],[0,"我盯着那几行英文看了很久。我从书桌抽屉里拿出记读书笔记的黑皮本子，拧开钢笔，把那一段里的最后一个长句抄在了本子的第一页上。那句话中间嵌着一个由关系代词引导的从句，句尾用了一个带着冷淡意味的古典动词。抄完一遍，我看着那个动词，觉得它的拼写和发音都很好看，于是另起一行，又在下面抄了第二遍。"],[0,"从那几天起，我身上发生了一点我自己都没有察觉的变化。有一天傍晚，我和李一凡在厨房里一起煮速冻水饺。他一边往锅里倒冷水，一边问我下学期的选修课准备选哪两门，听说数据分析那门课的给分比以前好了不少。"],[0,"我站在冰箱旁边，听他问完，没有像以前那样立刻接话。我看着他手里那袋速冻水饺，在心里先停了一下，把要说的话在舌尖上放了半秒钟，然后才开口回答他。"],[0,"李一凡正拿着锅铲准备搅水，听见我的回答，动作顿了一下，转过头莫名其妙地看了我一眼，说，许言，你最近是不是刷题刷傻了？我怎么觉得你这两天跟我说话老是慢半拍，每次都要先盯着我看一眼才出声，怪瘆人的。"],[0,"我手心里一紧，把冰箱门关上，低头假装去拿桌上的醋瓶子，说，没有，我刚才在想选课系统的截止日期。"],[0,"那个星期四的下午，我下课以后没有直接回四十街，而是坐公交车去了市中心十六街那边的一家百货商场。商场里正在搞换季打折。我在男装区的一排排衣架之间转了将近一个小时，最后在一家中档品牌的角落里，停在了一件深灰色的大衣前面。"],[0,"那不是沈光常穿的那件羊绒大衣。沈光那件衣服的牌子我在网上查过，是意大利的，后面跟着一串我不敢想的零。货架上挂着的这件只是混纺的，摸上去有一点扎手，下摆的剪裁也没有那么挺括。但是它的颜色，还有那个立起来能挡住半截下巴的高领子，隔远了看过去，和沈光那件几乎一样。"],[0,"我把它从衣架上取下来，走进试衣间，脱掉深蓝色连帽卫衣，把大衣套在了身上。试衣间的三面镜子里，出现了一个穿着深灰色高领大衣的年轻人。"],[0,"我学着沈光在梧桐树底下走路的样子，把衣领立起来，两只手插进斜裁的口袋里，偏了一点头，看着镜子里的自己。灯光从头顶打下来，把大衣粗糙的混纺纹理照得柔和了许多。在某一个瞬间，我觉得镜子里那个人看起来居然也有了一点在美术馆里散步一样的味道。"],[0,"我把口袋里的价签翻出来看了一眼。原价两百六十美元，折后价是一百二十四美元。"],[0,"一百二十四。31乘以4，正好等于124。买下这件衣服，等于我接下来四天不能吃一顿饭、不能花一分钱。"],[0,"我在那间狭窄的试衣间里站了十分钟，直到外面有店员敲了敲门问需不需要换个尺码，我才推门出去，走到收银台前，拿出了借记卡。"],[0,"那天傍晚提着纸袋回到公寓，李一凡不在家。我走进自己的房间，把门锁上，从纸袋里拿出那件大衣挂在衣柜门把手上。然后我走到书桌前，拿起水笔，在那张贴在白墙上、写着“31”的亮黄色便利贴的下半截，用很小的字写下了一行数字："],[0,"-124"],[0,"写完之后，我看着那个负数，心里有一种说不清是兴奋还是心虚的发热感。"],[0,"那天夜里十一点多，窗台底下的暖气片又响了起来。我洗完澡，没有穿睡衣，而是把那件刚买来的、还没剪掉内衬备用扣的大衣重新穿在了身上。我没有开大灯，就那么穿着那件立着高领的大衣，坐在铁架床边，两只手插在口袋里，看着对面漆黑的墙壁，坐了很久也没有脱下来。"],[0,"现在想起来，当时的我坐在那间只有暖气片在响的暗屋子里，就像是一个穿好了戏服、独自坐在后台板凳上的替补演员，在等什么人推开门，看我一眼。"],[2,"五"],[0,"宾大新生交流群（500）"],[0,"Penn Horizon俱乐部 12:00 @所有人 【Penn Horizon青年投资俱乐部秋季招新宣讲会】 你想了解一级市场与跨国家族办公室的真实运作吗？你想在秋招中直通顶级买方实习吗？ 周六晚7:00，费城四季酒店三层宴会厅，Penn Horizon首场公开宣讲会正式开启！会后设有高端Networking酒会（Open Bar，无限量香槟与冷餐），请着正装（Business Formal）出席。报名链接见下方二维码。"],[0,"今天也不想写代码 12:05 卧槽四季酒店Open Bar，这俱乐部这么有钱的吗[震惊]"],[0,"桃子不吃桃 12:08 等等，我记得这个Horizon不是前两届几个沃顿的学长办的小社团吗，怎么今天路过主草坪看他们的招新海报，C位全变成Andy的照片了？"],[0,"Jason Wharton 研一 12:10 哈哈哈哈你消息太滞后了，Andy今年刚来第一周就个人出资给俱乐部捐了一大笔赞助费，直接成了联合主席兼最大金主，现在整个社团都是他在攒局[666][666]"],[0,"Hikoy 12:12 Andy学长也太强了吧，听说美本是西海岸名校的，来这边读一年制金融项目，第一周就当上联合主席了[强][强]"],[0,"睡醒再减肥 12:15 学长那辆黑色大G我上周在三十八街见过一次，隔着两条街都能听见声浪[哇]"],[0,"今天也不想写代码 12:17 @Andy Gao 学长宣讲会还有名额吗，想去蹭一杯香槟[可怜]"],[0,"Jason Wharton 研一 12:18 放心报，高总家里在深圳做地产的，周六四季酒店那场管够[笑哭]"],[0,"Cindyyyy 23:40 [图片] [图片] 之前那个after party的返图终于出来啦！感谢Andy高总请客！@Andy Gao"],[0,"冷酷包工头 23:42 哇第二张照片最右边角落沙发上那个侧影，是不是艺术史的沈光学长啊？"],[0,"Cindyyyy 23:44 对！就是沈学长！真没想到他那天晚上居然也去了，我以为他平时只去博物馆和音乐厅呢[捂脸]"],[0,"Jason Wharton 研一 23:46 光哥那是给Andy面子，咱们这边搞的局他基本上都会去坐一会儿，人特随和，不过他去归去，从来不喝多，每次都是喝杯苏打水坐半个小时就自己先走了"],[0,"小鹿乱撞 23:50 弱弱问一句，沈光学长今年还单身吗[doge][doge]"],[0,"Momo 00:15 [吃瓜]"],[0,"冷酷包工头 00:18 [吃瓜]+1，同问，怎么没人敢接这茬了哈哈哈"],[0,"困告羊 09:30 请问下大家，工学院旁边那个图书馆周末晚上到底是几点关门呀？今天想去自习怕跑空~"],[0,"OvO 09:31 周六是下午6点关，周日晚上10点！一楼刷卡就能进！"],[0,"李一凡 09:32 对，周六关得早，你要是周末想刷夜可以去主图，主图一楼通宵开着[强]"],[0,"Kevin.L 09:33 @困告羊 你要去自习吗？我们在二楼研讨室预约了位置，要不要一起？"],[0,"困告羊 09:34 好呀好呀，谢谢大家！！[爱心]"],[2,"六"],[0,"十月的最后一个星期五，下午四点多，沈光给我发了一条短信，问我晚上有没有空一起吃个晚饭，说在唐人街定了一家川菜馆，还有另外两三个朋友。我立刻回了一个“好”字。"],[0,"六点钟准备出门的时候，我站在房间的衣柜前面，把那件大衣拿了下来，穿在身上。走到玄关镜子前照了一眼，我忽然又觉得心里发虚：既然沈光也在，如果他也穿了那件深灰色的大衣，我们两个穿得像双胞胎一样坐在一张桌子上，实在太蠢了。我退回房间，把大衣脱下来扔在床上，换回了那件旧羽绒服。"],[0,"可穿着羽绒服走到公寓一楼楼梯口的时候，外面的冷风从门缝里灌进来，我想了想今晚要去见的还有他的朋友，咬了咬牙，又跑回三楼，脱掉羽绒服，重新把那件大衣套在了身上，还把高领立了起来。"],[0,"沈光说的那家店叫“巴山小馆”，在唐人街北边的一条街上，门脸不大，玻璃门上贴着红底金字的川剧脸谱。"],[0,"我推门进去的时候是六点五十。一楼大堂里坐满了散客，空气里全是滚烫的牛油、花椒和干辣椒在铁锅里爆香的呛人味儿。我顺着木头楼梯走上二楼，二楼没有包间，只是用几扇木雕屏风隔出了四五张圆桌。靠街窗的那张圆桌边，已经坐了三个人。"],[0,"沈光背对着楼梯坐着，他今天穿的是一件米白色的粗针毛衣，并没有穿那件大衣。这让我在楼梯口松了一口气。"],[0,"坐在沈光左手边的主位上、正把两条长腿敞开在桌底下的那个男生，我只看了一眼就认出来了。他穿着一件黑色的潮牌卫衣，袖子撸到手肘上，手腕上戴着一块大表盘的金属机械表。他正拿着桌上的茶壶往自己杯子里倒水，一边倒一边大声说着什么，笑起来的时候声音洪亮，整个二楼都能听见。他就是迎新会那天晚上把黑色大G停在消防栓前面、在群里被所有人叫作Andy的人。"],[0,"而坐在沈光对面、正低着头玩手机的那个女生，我也见过。她今天穿了一件褐色的羊绒开衫，长发松松地挽在脑后，露出一截很细的脖子。她就是九月迎新会那天晚上，躲在金色绒布窗帘后面用英文打电话，挂断前又换成中文说“我没事”的那个女生。"],[0,"我走过去的时候，沈光听见脚步声，回过头站了起来，对桌上的两个人介绍说，这就是我跟你们提过的许言，工学院的高材生。"],[0,"他又转过身，先指了指那个戴表的男生，说，这是高致远，大家都叫他Andy。"],[0,"高致远从椅子上半站起来，隔着桌子伸出手握了一下我的手，笑着说，幸会幸会，光哥的朋友就是我的朋友，坐，别客气。"],[0,"沈光又指了指对面那个女生，说，这是宋以宁，Nina，在教育学院读心理咨询。"],[0,"宋以宁放下手里的竹筷子，抬起头对我笑了笑，说，你好许言。"],[0,"就在她抬起头跟我打招呼的那一秒，她的目光从我的脸上滑下来，落在了我身上那件还没有解开扣子的大衣上。她的视线在那道立起来的高领边缘停顿了一瞬，大概只有半秒钟都不到，然后她的视线很轻地移开了一下，看了一眼坐在她对面的沈光，又看回我脸上。她什么都没有说，脸上的笑容连弧度都没有变过。"],[0,"我脱下大衣挂在椅背上，在沈光右手边那把空椅子上坐了下来。尽管宋以宁什么都没说，可我后背上还是出了一层薄汗。在这张桌子上的四个人里，她是唯一一个在第一秒钟就看穿了我身上那件衣服是从哪里来的人。"],[0,"桌面上摆着两本塑封的红色菜单。就在我刚坐稳的时候，一个穿着餐馆黑色围裙、头上戴着一次性黑色发网的女生，拿着点菜的平板和一壶热茶从楼梯口走了过来。她看起来也是二十出头的中国学生模样，个子不高，脸上一点妆都没有，皮肤因为刚从后厨出来而有些泛红。她把茶壶放在转盘中间，低着头，拿起手里的平板。"],[0,"高致远把面前那本菜单往沈光手边一推，说，光哥，你点吧，这家店是你找的，你熟。"],[0,"沈光没有去翻那本菜单。他先抬起头，看着那个戴发网的女生，用很温和的声音叫了她一声："],[0,"恩慈，这周店里很忙吗，是不是又给你排了三个晚班？"],[0,"那个叫恩慈的女生原本一直垂着眼睛，听见沈光叫她的名字，这才抬起脸来。她看了一眼沈光，又看了一眼桌上的我们，嘴角抿出一个很浅的笑，说，还好，周五人多一点，忙完九点半就能下班了。她的中文带着一点南方口音，听起来像是浙南或者温州一带的人。"],[0,"沈光点了点头，把手搭在桌沿上，想了想，对着她报了三个菜名：水煮江团，干煸四季豆，再来一个樟茶鸭。报完这三个，他又补了一句，再加一份不放辣的鸡豆花，汤清一点。"],[0,"那道不放辣的鸡豆花，显然是给宋以宁点的。他在点这道菜的时候，没有转过头去问宋以宁一声，而宋以宁正低头用纸巾擦着骨碟，听见“鸡豆花”三个字，连眼皮都没有抬一下。"],[0,"恩慈在平板上按完了这四道菜，转头看向坐在一旁的高致远，问他还需要加点什么。"],[0,"高致远连菜单都没打开，把面前那本红色册子一合，靠在椅背上，带着点懒洋洋的语气说："],[0,"我听沈光的，他点什么我吃什么。"],[0,"说完，他像是觉得这样还不够显出东道主的气派，又伸手指了指墙上贴着的本日特色招牌，对恩慈说，对了，把你们那个麻辣大肉蟹和沸腾雪花牛肉也各加一份。"],[0,"恩慈低头在平板上按着，轻声提醒了一句，好的，一共六个菜，有两道大菜，四位吃得完吗。"],[0,"高致远正低头回手机消息，头也没抬地说，吃不完打包呗，尽管上。"],[0,"沈光对她说，就这样吧，你先去忙，茶水我们自己倒就行。"],[0,"她应了一声，收起桌上的两本菜单，转身下了楼。从她走过来到离开，高致远和宋以宁的视线都没有离开过各自的手机屏幕，没有一个人问沈光一句，你刚才叫的那个服务员是谁。在他们眼里，那个系着黑围裙的女生大概就和桌上的醋壶或者屏风一样，只是这家餐馆里的一个物件。"],[0,"菜很快上齐了，摆了一整桌。饭桌上的话几乎从一开始就被高致远一个人接管了。他一边夹着那盘雪花牛肉，一边大声讲着下午在投资俱乐部里面试新生的事。"],[0,"现在的undergrad太卷了，高致远晃着左手的机械表说，大一刚进来就跟我聊long-term value，聊怎么在买方做impact。对了光哥，下个月我在纽约跟几个做家族基金的校友攒了个饭局，你跟我一起过去呗，他们想找个懂行的人帮忙看看年底拍卖会上的几张当代画。"],[0,"沈光给自己的碗里盛了一勺清汤，说，下个月我要交论文初稿，恐怕去不了纽约。你可以找你们系里做艺术品金融的教授。"],[0,"高致远叹了口气，说，教授哪有你懂啊，教授看的那都是学术，我看的是你那个taste（品味）。"],[0,"另一边，宋以宁吃得很少，大部分时间只是用筷子尖在碗里挑着四季豆上的花椒粒。她接高致远的话时，一开始说的还是中文，可只要聊到她最近在咨询中心做的案例实习，或者聊到费城这鬼天气，她嘴里的英文就会越来越多、越来越快，有时候半句话里连着四五个英文形容词，像是在用另一门语言给自己砌一堵墙。"],[0,"而沈光在这一整顿饭里，说的话很少。可我坐在旁边观察了半个小时，发现了一件微妙的事：不管高致远在吹嘘他在西海岸飙车的经历，还是宋以宁在抱怨她督导教授的刻薄，他们两个人在说完每一段话的最后，眼神都会不约而同地往沈光的脸上飘一下。"],[0,"只要沈光看着他们，点一下头，或者笑一下，他们就会显得很安心，接着往下说；要是沈光低着头喝茶没有反应，高致远的声音就会不自觉地降下来一点，换到下一个话题。"],[0,"他们两个人，一个有钱，一个漂亮，却都像是在围着沈光这面镜子转，随时都要从他的眼睛里确认一下自己今天看起来好不好。"],[0,"至于我，我在这张圆桌上找不到插话的缝隙。他们聊的度假村、纽约的拍卖行、还有心理咨询里的移情理论，离我那个每天三十一美元、靠刷题找工作的世界太远了。我只能坐在椅子上，在他们笑的时候跟着笑一下。"],[0,"吃到一半的时候，话题偶然拐到了人工智能和算法上。我抓住了那个空当，放下筷子，清了清嗓子，讲了一个我们工学院教授在课上讲过的、关于系统冗余和墨菲定律的冷笑话。我在开口前还学着沈光的样子，停顿了半秒钟。"],[0,"可我说完最后一句的时候，高致远正低头用湿巾擦手上的蟹黄，没听懂，只是茫然地“啊？”了一声；宋以宁也只是嘴角动了一下，又继续低头喝她碗里的鸡豆花。空气里有一秒钟的冷场。我的手在桌布底下攥紧了。"],[0,"就在那一秒钟里，坐在我左边的沈光忽然低声笑了起来。他不仅笑了，还顺着我那个并不好笑的笑话，接了一句，所以不完美的系统反而更稳定，把话题接了过去，没让我的话掉在地上。"],[0,"那之后，我就没再试着讲笑话了。我开始安静地吃菜，安静地看沈光。"],[0,"然后，我就看见了沈光在看宋以宁。"],[0,"那时候高致远正在打电话跟人确认十点钟去酒吧的卡座。宋以宁侧着身子，右手支着下巴，正用英文跟电话那头高致远的朋友打招呼。餐厅顶上暖黄色的灯光落在她侧脸上。"],[0,"沈光并没有在听高致远打电话。他手里端着一只白色的茶杯，没有喝，目光越过水煮鱼的热气，落在宋以宁的侧脸上。他看她的眼神很安静，没有一点情欲的味道，也没有一般男孩子看漂亮女孩时的那种讨好或者热切。他就那么隔着半张桌子的喧闹看着她，看她在说英文说得太快时蹙起的眉头，看她放下手时垂在耳边的那缕头发。"],[0,"那个眼神我太熟悉了。就在一个多月以前，在那间昏暗的小展室里，当我把眼睛贴在木门的小孔上，然后回过头去的时候，他在暗处看我的，就是这种眼神。"],[0,"他看她，就像是在透过那扇旧木门上的两个小孔，看门后面那片只有他一个人知道的风景。"],[0,"我坐在沈光旁边，顺着他的目光，也朝宋以宁看了过去。在此之前，宋以宁对我来说只是一个离我很远的女生。可当我顺着沈光的目光再看向她的时候，我看清了她褐色毛衣领口下那截凸起的锁骨，看清了她在笑完之后眼底掠过的那一点疲惫。"],[0,"我看得太出神，筷子夹着的一块水煮鱼没留意上面沾着一粒干辣椒籽，送进嘴里一咬，辛辣的油气直接呛进了气管里。我偏过头，用手背捂住嘴，压着嗓子咳了两声。"],[0,"喉咙里像火烧一样疼，眼泪都快呛出来了。可高致远正好挂了电话在跟沈光说酒吧的事，宋以宁正低头补妆，我的咳嗽声被我压得很低，桌上的三个人，没有一个注意到我呛着了。我不好意思伸手去够放在宋以宁那边的茶壶，只能把第三声咳嗽憋回喉咙里。"],[0,"过了大概只有十几秒钟，我右手边的视野里忽然伸过来一只手。一只印着餐馆标志的白瓷杯，放在了我的右手边，正好是我一伸手就能碰到的位置。杯子里盛着八分满的温水，不是美国餐馆里那种加满了冰块的冷水。"],[0,"我愣了一下，抬起头。那个叫恩慈的女生已经收回了手。她什么话也没有跟我说，也没有多看我一眼，只是顺手把桌角一只空了的骨碟收进托盘里，端着托盘转身下楼去了。"],[0,"我端起那只白瓷杯，喝了一大口温水。喉咙里的刺痛平息了下去。"],[0,"九点半的时候，这顿饭吃完了。恩慈拿着账单夹走上来的时候，我下意识地把手伸进裤子口袋里去摸钱包，同时眼睛在账单最底下的那个总数上扫了一眼。"],[0,"加上税和小费，差不多要两百三十多美元。如果四个人平分，我今晚要付五十八美元。我的手指在钱包的边缘捏紧了。加上昨天买大衣透支掉的一百二十四美元，如果今晚再刷掉五十八，我这一个星期的预算账面就会变得很难看。"],[0,"还没等我把钱包掏出来，坐在一旁的高致远已经一把将那个黑色的账单夹拿了过去。他看都没看里面的数字，直接从卡包里抽出一张黑色的金属信用卡夹在里面，递还给恩慈，挥了挥手说，刷这张，小费按百分之二十算。"],[0,"我看着那张黑色的卡，伸进口袋里的那只手松了开来。我松了一口气，可同时又有一股像针扎一样的难堪，顺着脊椎爬了上来。"],[0,"大家站起来穿外套准备下楼。高致远和宋以宁先一步走向了楼梯口。我从椅背上拿起那件大衣往身上套，余光瞥见还站在桌边的沈光。"],[0,"沈光趁着前面两个人下楼的工夫，从裤子口袋里摸出了两张折好的二十美元现金。他没有交给去前台刷卡的李恩慈，只是伸出手，把那只还剩了一半茶水的白瓷茶壶抬起了一点，将那四十美元的纸币压在了茶壶底座下面，只露出一角绿色的纸边。那是不用和餐馆老板分成、单独留给恩慈一个人的钱。"],[0,"他做完就收回手，对我说，走吧，下楼了。"],[0,"我跟在他身后走下木楼梯，回头看了一眼二楼靠窗的那张圆桌。那只白瓷茶壶立在桌面上，底下压着那两张绿色的纸。"],[2,"七"],[0,"走出巴山小馆，十月底的夜风迎面吹过来，带着一股寒气。唐人街那个大牌楼底下，高致远那辆黑色的奔驰大G就停在路边。他按了一下车钥匙，车灯闪了两下。"],[0,"高致远拉开车门，回头招呼我们，走啊，上车，去十九街那个新开的爵士酒吧坐坐，今晚有现场乐队。"],[0,"沈光站在马路牙子上，没有马上动。他转过头，看了一眼站在他旁边的宋以宁。"],[0,"宋以宁把褐色的羊绒开衫往身上裹了裹，双手抱在胸前，摇了摇头说，我今晚不去，下午听了三个小时的案例录音，头疼，想早点回去睡觉。"],[0,"高致远有些遗憾地“啧”了一声，又看向沈光，光哥，那你呢？你总得陪我喝一杯吧，我都跟那边留好位置了。"],[0,"沈光又看了一眼宋以宁，停顿了半秒钟，点了点头说，行，那我陪你去坐半个小时。他又转向我，问我，许言，你去吗，还是直接回大学城？"],[0,"我知道那种爵士酒吧不是我该去的地方，摆了摆手说，我明天早上还有事，我直接坐车回学校那边就行。"],[0,"沈光指了指宋以宁，说，那你正好跟以宁一起走，她也住大学城那边，你们顺路。"],[0,"我们站在牌楼底下看着沈光拉开车门，弯腰坐进了那辆黑色大G的副驾驶。车门关上，排气管轰鸣了一声，黑色的车身拐出唐人街狭窄的路口，消失在了市中心的车流里。马路边安静了下来，只剩下我和宋以宁两个人。"],[0,"公交车站要往南走两个街区。我们并排走在唐人街的人行道上。路两旁的烧腊店已经在收摊了，伙计正提着塑料桶往水沟里泼洗洁精水。我穿着那件大衣，两只手插在口袋里，一路都在脑子里找话题，不知道该跟一个读心理咨询的女生聊什么。"],[0,"走了大概一个街区，一直没说话的宋以宁忽然偏过头，看了我一眼。路灯的光透过行道树的枝丫落下来。她没有问我任何关于学院或者我自己的事，开口的第一句话就是："],[0,"许言，你认识他快两个月了，你觉得他是个什么样的人？"],[0,"她没有提名字。可在这个十月底的冷风里，我们两个人都知道她嘴里的那个“他”是谁。"],[0,"我看着前面斑马线上的红灯，想了一会儿。我想起迎新会那个角落里他递过来的目光，想起美术馆那扇木门后面他站在暗处的样子，老老实实地说："],[0,"我觉得他跟别人不一样。他很会看人，好像什么事都看得很清楚。"],[0,"宋以宁听完我的话，脚步没有停，嘴角忽然往上扯了一下，露出了一个很轻、很短的笑。她转回脸看着正前方，没有再用中文，而是用那种语速很快的美式英语，低声说了一句："],[0,"He sees everyone. That's the problem."],[0,"（他能看见每一个人。这就是问题所在。）"],[0,"她的声音很轻，又正好有一辆送外卖的摩托车从旁边开过去，我只听清了她说的这几个单词，却没有听明白她这句话背后的意思。能看见每一个人，为什么会是一个问题？"],[0,"我侧过头看着她的侧脸，有些迟疑地用中文问她，你说什么问题？我没太听懂。"],[0,"这时候我们已经走到了市场街的大路口。宋以宁在路边的消防栓旁边停下了脚步。她转过身看着我。就在她停下脚步转过身的那一秒，刚才她说那句英文时脸上露出的那一点冷峭和疲惫，像被擦掉了一样，不见了。"],[0,"她换成了一种温和的中文语调，对我弯了弯眼睛，说："],[0,"算了，没什么。我就是今天有点累，随口瞎说的。我没事。"],[0,"那个笑容，跟将近两个月以前在东方大酒楼二楼那面金色绒布窗帘后面，她挂掉电话转过身去拥抱同学时的那个笑容一样。"],[0,"她说她不坐公交车了，她住的公寓离地铁口更近，就在这个路口下去坐地铁蓝线。我们在那个路口道了别。她往地铁口走，我继续往西走去公交车站。"],[0,"往前走了几十米，快到公交站牌的时候，我停下脚步，回头往刚才那个路口看了一眼。宋以宁并没有下地铁站。"],[0,"她还站在那个红色的消防栓旁边，站在路灯底下。夜风把她褐色的毛衣下摆吹得贴在腿上，她左手抱在胸前，右手举着手机贴在耳朵边，又在给什么人打电话。隔着夜色和车流声，我能看见她的嘴唇在飞快地动着。从她那个急促的口型和昂着下巴的姿势，就能看出来，她现在在电话里说的又是英文。"],[0,"我站在公交站牌底下看了她几秒钟，直到42路公交车闪着大灯停在我面前，挡住了我的视线，我才收回目光，刷卡上了车。"],[0,"回到四十街的公寓时，已经是晚上十一点了。李一凡的房间门关着，从门缝底下透出一线光，里面传来他敲键盘的声音。我走进自己的房间，把那件穿了一晚上的大衣脱下来，挂在房门后面的铁钩上。"],[0,"我坐在书桌前的椅子上，没有开电脑，只是转过头，看着挂在门后的那件大衣。空荡荡的袖子垂在白色的门板上，高高的领子还保持着立起来的形状，在台灯昏暗的余光里，像是有另一个人正背对着我站在门后。"],[2,"八"],[0,"写完巴山小馆的那个夜晚，我从上海的书桌前站起来，走进衣帽间，拉开了最靠里侧的那个防尘衣柜。柜子最右边挂着一排早就不穿了的旧衣服。我把手伸进去，拨开两件旧西装，在最角落的地方，摸到了一件深灰色的大衣。"],[0,"它还在。这九年里我搬过三次家，扔掉了许多件衣服，可每一次打包的时候，我都没有把这一件大衣扔掉。"],[0,"我没有把它从衣架上取下来，只是伸手摸了摸它的领子。在柜子里挂了十年，早就失去了当年的挺括，那道高领已经软塌塌地折了下来，摸上去有一点潮，还有一股樟脑丸放久了的苦味。我松开手，把衣柜门重新推上。"],[0,"这十年里，我有时候会在后半夜做同一个梦。在梦里，我又回到了费城艺术博物馆二楼那间青灰色的小展室，站在那扇没有把手、也没有锁的旧木门前面。我弯下腰，把眼睛贴到那两个被人磨亮的小孔上往里看。"],[0,"可每一次在梦里，我透过那堵破砖墙看见的，都不是那个举着煤气灯、没有脸的女人，也不是那道假瀑布。我看见的是一间没有开灯的小卧室。窗台底下的铸铁暖气片正在当当地响，有一个穿着深灰色高领大衣的人坐在床边，背对着那扇门。"],[0,"我每次都想看清那个坐在床边的人到底是谁，是沈光，还是二十二岁的我自己。可还没等那个人回过头来，我就会醒过来。"],[0,"有一件事，我一直没有跟任何人说过。"],[0,"自从一月那个星期天下午，我和沈光最后一次从那座石阶上走下来之后，我在费城又待了将近一年。我住的地方离那座美术馆只有几站公交车的距离，有好几次去河东岸办事，公交车就直接从那七十二级台阶下面开过去。"],[0,"可我一次也没有再进去过。"],[0,"我回到书房，看了一眼电脑右下角的时间。离我一月二十一日飞往费城的航班，只剩下四天了。我订的机票比十周年纪念典礼早到了两天。我想，这一次到了费城，在去那个礼堂之前，我大概应该抽一个下午，自己再走上那道台阶，去那扇门前面看一眼。"],[0,"我坐回椅子上，把双手放在键盘上，算了算日子。我们在巴山小馆二楼吃饭、沈光在茶壶底下压下那两张二十美元现金的那一天，是那年十月的最后一个星期五。"],[0,"从那天晚上算起，到第二年一月他在河里被人发现，还剩下八十七天。"]]},pittsburgh:{zh:'匹兹堡没有海',en:'Pittsburgh Has No Sea',img:'assets/pittsburgh.jpg',t:[[1,"第一章 借过一下"],[0,"八月底的匹兹堡，傍晚已经有了点凉意。"],[0,"雨不大，细细密密地落着，没必要专门撑伞，却足够把一个没带伞的人淋得狼狈。我站在宿舍楼前，把第三只行李箱往上推了一级台阶，另外两只便沿着斜坡慢慢往下滑。"],[0,"我赶紧用脚抵住。"],[0,"手机就是这时候响的。"],[0,"屏幕上跳出“老妈”两个字。我腾不出手，只好先用手腕抹掉额头上的水，按下接听，把手机夹在肩膀和耳朵之间。"],[0,"“屿屿，到学校了嘛？”"],[0,"她的声音有些哑，话说完，还压着嗓子咳了一声。"],[0,"匹兹堡和国内差十二个小时。我这边天还没黑，她那边应该刚亮。她平时没这么早起，昨晚却反复问我落地时间，说自己醒了就顺便看一眼。"],[0,"“到了，别担心，一切都挺顺利的。”"],[0,"我看着箱子上被雨泡软的行李条，把“顺利”两个字说得尤其清楚。"],[0,"转了三次飞机，在入境柜台前被问到怀疑自己连学校名字都念错了，最后又拖着三个箱子挤上28路公交车。我在机场查过打车的价格，觉得刚来美国，还是应该先体验一下公共交通。"],[0,"这一体验，就是一个多小时。"],[0,"网上的留学生好像总在开跑车、坐头等舱。至于我，十几个小时的经济舱坐下来，最想要的东西已经从锦绣前程变成了一张能把腿伸直的床。"],[0,"“吃饭了没有？”"],[0,"“吃了。”"],[0,"“吃的什么？”"],[0,"我想了想飞机上那盒飞机餐。"],[0,"“鸡肉饭。”"],[0,"“那就好。宿舍怎么样？”"],[0,"“马上进去了。”"],[0,"我用膝盖顶住最外面的箱子，伸手拉开玻璃门。"],[0,"“Morewood Gardens。妈，我运气挺好的，听说有的宿舍卫生间要一层的人一起用，有的连空调都——”"],[0,"“同学。”"],[0,"一个女声在旁边响起。"],[0,"“你走错了，Morewood在隔壁。”"],[0,"我拉着门，停了两秒。"],[0,"电话那头，我妈立刻问：“什么走错了？”"],[0,"“没什么，碰到个同学。”我赶紧说，“我先搬东西，等收拾好了给你发照片。你再睡会儿啊。”"],[0,"“你慢一点，别——”"],[0,"“知道，知道。”"],[0,"我挂断电话，松开门。玻璃上映出一个头发被雨打塌、背包歪在肩上、裤脚湿了一截的人。"],[0,"实在很难和出发前亲戚们口中的“优秀孩子”联系起来。"],[0,"“谢谢提醒。”我转过头，“我说怎么刷卡没反应。”"],[0,"其实我还没刷。"],[0,"女生看了一眼被我拉开的门，又看了一眼我手里的手机，嘴角轻轻动了动，没说什么。"],[0,"她化着淡妆，扎了个高马尾，穿一件红色的CMU卫衣，袖口拉到手背。胸前的新学生卡挂绳翻了个面，被风吹得贴在衣服上。"],[0,"周围的砖墙、路面和天空都湿成了差不多的颜色，那件红卫衣显得格外鲜亮。"],[0,"我正想把自己的挂牌从背包带下面拽出来，脚下忽然一滑。摞在箱子上的被子顺着塑料袋往外倒，我下意识伸手，碰翻了拉杆。"],[0,"她先一步把被子抱住了。"],[0,"另外一只箱子“咚”地倒在地上。"],[0,"我们一起低头看着它。"],[0,"“你这些行李，”她说，“好像跟你不太熟。”"],[0,"我愣了一下，才明白她的意思。"],[0,"“第一次跟我出远门，没什么默契。”"],[0,"她笑了。"],[0,"我蹲下扶箱子，忽然觉得刚才那句话说得还行，至少不像我本人现在这么狼狈。"],[0,"“我帮你一起搬过去吧。”她把被子往怀里拢了拢。"],[0,"“不用不用，这也太麻烦了。”"],[0,"她低头看了看怀里的被子。"],[0,"“那你打算怎么拿？”"],[0,"我试着把三个拉杆靠在一起。其中两个朝左，另一个坚定地朝右。"],[0,"她等了片刻，直接往门外走。"],[0,"“走吧。”"],[0,"我只好跟上。"],[0,"隔壁确实不远，隔着一小段湿漉漉的人行道。但一个刚认识的女生替我抱着被子，我两手拖着箱子跟在旁边，还是觉得这段路长得需要说点什么。"],[0,"“今天这雨……”"],[0,"我开了个头，忽然不知道雨有什么可说的。"],[0,"“嗯？”她看我。"],[0,"“匹兹堡挺潮湿的。”"],[0,"说完我就想把自己也塞进行李箱。"],[0,"她抿了抿嘴，最后还是没忍住。"],[0,"“是，比晴天湿一点。”"],[0,"我也跟着笑，笑得有些认命。"],[0,"“今天太谢谢你了。我叫陈屿，岛屿的屿。”"],[0,"“林见夏。看见的见，夏天的夏。”"],[0,"“你也是新生？”"],[0,"她低头看了一眼自己胸前和我一模一样的迎新挂牌。"],[0,"“不是，我在这儿留级很多年了。”"],[0,"这次我是真的笑了。"],[0,"“我今天脑子可能不太好用。”"],[0,"“哪个专业？”"],[0,"“Stat ML，统计与机器学习。你呢？”"],[0,"“Information Systems。”"],[0,"“那以后说不定能一起上课。”"],[0,"“可以。”她看了一眼我脚边，“不过找教室的时候，你别带路。”"],[0,"我们拐过路口，Morewood门前停着一辆黑色凯雷德。"],[0,"车身很长，占着门前大半截视线，湿亮的漆面映出楼里的灯。一个穿深色西装的中年白人男人正从后备厢往下搬箱子，手上戴着白手套，放稳一只，才回身去拿下一只。"],[0,"我低头看了看自己的手。右手食指被行李拉杆勒出一条红印，指甲边上还沾了点不知道在哪儿蹭到的黑灰。"],[0,"刚来美国，耳朵对中文格外敏感。还隔着几步，一句带着江浙口音的话就飘了过来。"],[0,"“承远啊，你们卡梅这个宿舍，阿是不是有点旧的啦？”"],[0,"车边站着一对母子。女人背对着我们，穿一件浅色外套，肩上搭着丝巾，手里的伞大半偏向旁边的男生。"],[0,"“你住不住得惯的呀？不行让助理看看，市里面租一套。不要搞得读书已经辛苦了，回来还休息不好。”"],[0,"“妈，我住学校挺好的。”"],[0,"男生比她高一截，白T恤，灰色运动裤，正低着头看手机。"],[0,"“再说市里离这儿多远，我每天来上课还是来上班？”"],[0,"女人抬手替他掸了掸肩膀，那里其实没什么雨。"],[0,"“妈妈又不是一定要你搬，就是先看看。”"],[0,"“先别看了。”他收起手机，伸手去拿她手里的伞，“你快去酒店休息吧。”"],[0,"他转身时看见我们，先让开了一步，接着伸手抵住玻璃门。"],[0,"“谢谢。” 我下意识用中文回答着。"],[0,"我的第三只箱子偏偏又卡在门槛上。我往前拽了一下，没拽动，正准备回头，他已经抓住侧面的把手，往上一提。"],[0,"他替我把箱子拎进去，落地的时候手背蹭到了门框，留下了一道水痕。"],[0,"“你这里面装的什么，挺实在。”"],[0,"“我妈怕美国没被子盖。”"],[0,"林见夏抬了抬怀里那一大包：“被子在我这儿。”"],[0,"他看了看我，又看了看箱子。"],[0,"“那里面不能是还装了张床吧？”"],[0,"我笑出了声。"],[0,"白手套司机正把最后两只箱子推过来。他向司机道了谢，又回头问我：“你住哪间？”"],[0,"我报了房号。"],[0,"“那就在我隔壁。我张承远。”"],[0,"他说着抬了抬胸前的新生挂牌。我这才看到上面除了英文名，他还用笔写了三个中文字。"],[0,"“陈屿。” 我说到"],[0,"“你们先上去，我送一下我妈。以后有空可以一起吃饭。”"],[0,"我点点头。他已经转身走回雨棚下，把伞重新往母亲那边偏过去。"],[0,"玻璃门合上，外面的雨声轻了。"],[0,"我办好入住，和林见夏一起把东西挪到电梯前。她终于把被子放在我的箱子上，袖口上印着一小片深色的湿痕。"],[0,"“你衣服湿了。”我说。"],[0,"“没事，一会儿就干了。”"],[0,"“要不加个微信？改天请你吃饭。”"],[0,"这句话比刚才那句雨说得顺畅，但说完我又怕显得自己帮一次忙就要联系方式。"],[0,"好在她没怎么犹豫，拿出手机。"],[0,"“饭先记着。”"],[0,"她的头像是一棵树，绿色的叶子里漏着一点光。昵称就是林见夏。"],[0,"我发送申请。她点了通过，收起手机。"],[0,"“我还得回去拿东西。你这次能自己上去了吧？”"],[0,"“这次应该不会错。”"],[0,"“那也注意看楼层，” 她笑着说到。"],[0,"电梯门开了。她替我挡着门，等我把三个箱子依次拖进去，才往后退了半步。"],[0,"“陈屿。”"],[0,"“嗯？”"],[0,"“到了记得给你妈妈回个电话。”"],[0,"门慢慢合上，我原本准备说的那句“回头见”，最后只说出一个“好”。"],[0,"电梯升上去的时候，我看了两遍她的名字。"],[0,"然后想起来，我连她住哪栋楼都没问。"],[3,""],[0,"宿舍门虚掩着。"],[0,"我刚把第一只箱子推进去，就听见里面有人说：“真不用寄，这边都有。”"],[0,"窗边坐着一个戴黑框眼镜的男生，面前支着手机。他的床已经铺好，蓝灰色床单压得很平，桌上放着插排、水杯和一本翻开的笔记本。"],[0,"“辣酱也有？”"],[0,"手机里的女人声音不大，带着口音。"],[0,"“有，中国超市有。”"],[0,"“多少钱啊？”"],[0,"他顿了顿：“差不多。”"],[0,"门被箱子顶开，他回过头，立刻站了起来。"],[0,"“你到了？陈屿吧？”"],[0,"“对，周其成？”"],[0,"我们在微信上聊过几句。来之前，他问过我带不带路由器，又发过一次入住提醒。头像是中年人常用的风景，我一直以为他会比照片里的山更严肃一些。"],[0,"“妈，我室友来了。”"],[0,"他把手机转向我。"],[0,"屏幕那头是一间亮着灯的屋子，一个女人凑近镜头，后面还站着个端搪瓷杯的男人。"],[0,"“阿姨好，叔叔好。”"],[0,"“你好你好。”她一下笑起来，“你们住一起，相互照顾啊。我们其成不太会说话，有什么你就直接跟他说。”"],[0,"“妈，我会。”"],[0,"“我又没说你不会说话。”"],[0,"后面的男人也笑了，叫她别耽误我们收拾。电话挂断以后，周其成弯腰帮我把箱子拖过门槛。"],[0,"“左边给你留着了，不知道你习不习惯靠门。”"],[0,"“我都行。”"],[0,"“插座在桌子后面，我刚找了半天。卫生间在那边。”"],[0,"我探头看了一眼，终于确认，自己在电话里吹出去的宿舍条件至少有一部分是真的。"],[0,"“你吃饭了没？”他问。"],[0,"“飞机上吃了点。”"],[0,"“那就是没吃。”"],[0,"“你呢？”"],[0,"“等你。”"],[0,"我愣了愣。"],[0,"他指了指手机：“你不是说快到了吗？反正我也不饿。”"],[0,"那条“快到了”，是我在公交车上发的，距今至少一个多小时。"],[0,"“走错楼了。”我有点不好意思。"],[0,"“看出来了。”"],[0,"“这也能看出来？”"],[0,"“我刚下楼扔垃圾，看你从另一边过来的。”"],[0,"他说得一本正经，我分不清他是不是在开玩笑。"],[0,"我打开箱子，最上面是我妈塞的拖鞋，鞋底朝上，里面各卷着一双袜子。旁边是一袋药，每一盒上都贴了中文标签。"],[0,"我把东西往床上放。周其成重新坐回桌前，我瞥见他电脑上开着好几个学校网页，笔记本里记着课程编号，还有一行被划了两道线的“ECE”。"],[0,"“你不是土木吗？”"],[0,"“现在是。”他说，“想转ECE，先看看要求。”"],[0,"“这就开始看了？”"],[0,"“早弄清楚一点，选课方便。”"],[0,"我把一只拖鞋从塑料袋里拔出来。"],[0,"“喜欢电路？”"],[0,"“喜欢工资。”"],[0,"他说完，自己先笑了一下。"],[0,"“以后想去硅谷。工作多，钱也多。”"],[0,"他说这些的时候很自然，像是在说下楼吃饭。我反而有点佩服。换成我，大概还要补两句人工智能改变世界之类的话，把赚钱放到一个不那么显眼的位置。"],[0,"“你呢？Stat ML？”"],[0,"“嗯。”"],[0,"“挺好的。也是想往那边走？”"],[0,"“差不多。”我说，“先保证别被数学送走。”"],[0,"他笑着把电脑合上。"],[0,"走廊里响起两下敲门声。"],[0,"张承远站在门口，已经换掉了刚才那件白T恤，手里拎着一个纸袋。"],[0,"“没打扰吧？我妈买多了，放不下，你们要不要？”"],[0,"里面是几瓶玻璃瓶装的水和一些包装精致的饼干。"],[0,"“谢谢。”我接过来，“阿姨走了？”"],[0,"“回酒店了。再不走，她要替我把室友的床也铺了。”"],[0,"周其成起身和他打招呼。张承远走进来，看了一圈，目光落在我摊开的箱子上。"],[0,"“带了点国内土特产。”我拿起那袋药，“感冒、发烧、拉肚子，一条龙。”"],[0,"“挺好，咱这层医疗有保障了。”"],[0,"周其成给他拉开椅子。他没坐，问我们吃没吃饭。"],[0,"我和周其成对视了一眼。"],[0,"“正准备去。”"],[0,"“一起？我今天中午跟我妈吃的，吃了快两个小时还没吃饱，她一直跟我说注意事项。我一看她要讲到怎么交女朋友了，就赶紧结账。”"],[0,"“你什么专业？”"],[0,"“BA，商科。”"],[0,"“以后搞金融？”"],[0,"“还不知道。”他说，“先把课上明白吧。”"],[0,"“你们BA毕业都做什么？”周其成问。"],[0,"“有去银行的，有咨询的，都有吧。”张承远想了想，“我家是做生意的，我爸觉得我先学点商科，以后再说。”"],[0,"周其成点点头，像是把这条信息也归进了某个文件夹。"],[0,"张承远拿出手机：“附近有家店我妈说还可以，要不要——”"],[0,"周其成伸手拿起桌上的迎新日程。"],[0,"“今晚好像有迎新晚餐。”"],[0,"张承远停了一下。"],[0,"我看向那张纸。事实上，我刚才还在想，有他一起吃饭，大概不用担心看不懂菜单了；紧接着又开始担心，那家“还可以”的店到底得多少钱。"],[0,"“学校的近一点吧。”我说，“而且我衣服还湿着，吃完想早点回来。”"],[0,"“行啊。”张承远收起手机，“学校的在哪儿？”"],[0,"周其成把日程递给他。"],[0,"三个人围着那张纸看了半天，最后发现，没一个人知道间叫做McConomy的教室怎么走。"],[0,"“陈屿不是认识人？”张承远忽然说。"],[0,"“谁？”"],[0,"“刚才帮你搬被子的。”"],[0,"“我们刚认识。”"],[0,"“刚认识就帮你搬被子？”"],[0,"“主要是我的行李比较有个人想法。”"],[0,"他笑了：“那你问问她去不去，正好一起。”"],[0,"我拿起手机，又放下，弯腰把床上的衣服往旁边挪了挪。"],[0,"“人家可能有安排。”"],[0,"周其成在一旁说：“问一下不就知道了。”"],[0,"他说完就去换鞋了，仿佛这确实是一道可以用最短步骤解决的题。"],[0,"我重新拿起手机，点开那个刚备注完的聊天框。"],[0,"对话框里还停在刚刚成为好友的提示。我打了一句“在吗”，觉得不好，又删掉，改成“你吃饭了吗”。"],[0,"还没发出去，上面忽然跳出“对方正在输入”。"],[0,"我停住了。"],[0,"林见夏发来一张照片。"],[0,"一把深蓝色的折叠伞，伞柄上系着一条细绳。"],[0,"“你的？刚才放在被子袋子里的，掉出来了。”"],[0,"我看着那把伞，终于想起出门前我妈往袋子里塞东西，我还嫌她多此一举。"],[0,"“是我的。”"],[0,"紧接着又来一条。"],[0,"“所以你刚才有伞？”"],[0,"我没忍住笑了，尴尬地回她：“哈哈哈哈哈”"],[0,"“下来拿吧，我在门口。”"],[0,"张承远瞥见我的表情，问：“她去不去？”"],[0,"“她在楼下。”"],[0,"“那你倒是早点说。”"],[0,"周其成已经穿好鞋，伸手把房门拉开。我从箱子里翻出件干外套，披上，又想起什么，退回来，拍了一张床铺的照片。"],[0,"避开地上乱七八糟的行李，也避开自己湿透的鞋。"],[0,"我发给我妈。"],[0,"“进宿舍了。室友挺好的，现在跟他们去吃饭。”"],[0,"消息旁边的小圆圈转了一下，消失了。"],[0,"她很快回了过来。"],[0,"“那就好，吃点热的。”"],[0,"后面又跟着一句："],[0,"“伞在被子袋子里，别找不着。”"],[0,"我站在门口，看着那条消息笑了一会儿。"],[0,"“走不走？” 张承远在走廊里催。"],[0,"“来了。”"],[0,"窗外还在下雨。楼下的玻璃门前，林见夏抱着胳膊站在灯光里，替我拿着那把我带过了半个地球、却一直没想起来的伞。"],[0,"这是我到匹兹堡的第一个傍晚。"],[0,"我还没记住回宿舍的路，已经开始怕让一个人等太久了。"],[1,"第二章 散场以后"],[0,"我后来发现，人在刚认识一个女生的时候，连不小心点开聊天框，都要先想好一个合理的理由。"],[0,"林见夏把伞还给我的那天晚上，我们四个人一起吃了Orientation晚餐。"],[0,"她和周其成聊选课，和张承远聊从国内带了什么，轮到我，话题只剩下了那把伞。我原本想再找点别的说，结果刚开口，咬了一半的披萨掉回纸盘里，溅了卫衣上一小块番茄酱。"],[0,"林见夏递来一张纸巾。"],[0,"“你的行李箱不针对你了，轮到食物了？”"],[0,"于是我在她那里的第一印象，大概彻底定了型。"],[0,"接下来几天，学校把我们的时间排得很满。领东西，听介绍，认路，在各种页面上确认自己已经确认过的事情。我的微信列表多出几十个人，大部分名字后面都跟着一个专业，仿佛我们还没来得及长成一个完整的人，就已经先被归好了类。"],[0,"林见夏没有后缀。"],[0,"我想给她加一个，又觉得不加也认得。"],[0,"周五下午，张承远在我们三个人的小群里转来一张海报。"],[0,"“中国学生会新见会，晚上六点。去不去？”"],[0,"周其成问：“有吃的吗？”"],[0,"“你对每一项课外活动的评价标准都很统一。”我说。"],[0,"“还有一个标准。”他回，“冲不冲突。”"],[0,"“跟什么？”"],[0,"“学习。”"],[0,"张承远发来一个鼓掌的表情，过了一会儿又说：“问了，有吃的。”"],[0,"周其成：“去。”"],[0,"我点开林见夏的聊天框。上一次聊天还是三天前，我问她洗衣房在哪儿，她回了一张楼层指示牌，圈得很仔细。"],[0,"我打了句“晚上去新见会吗”，还没决定要不要补一个表情，她的回复已经过来了。"],[0,"“去呀。你们也去？”"],[0,"我看着那个“们”，回：“嗯，一起过去？”"],[0,"“好，门口见。”"],[0,"我放下手机，去洗手间照了一眼镜子。"],[0,"张承远正好推门进来。"],[0,"“洗个手还整理头发？”"],[0,"“挡眼睛。”"],[0,"他看了看我额头，没说话，笑得非常影响我们本就脆弱的邻居关系。"],[3,""],[0,"我们刚走出宿舍，就听见一阵低沉的发动机声。"],[0,"一辆阿布扎比蓝的宝马M8停在路边，车窗降下来，驾驶座上的男生探出头，冲着门口一个正在看手机的工作人员喊："],[0,"“别看了，来接一下！我后排都塞满了。”"],[0,"他穿着黑色短袖，一只胳膊搭在窗框上，笑起来眼睛微微眯着，像是隔着半条街都能跟人熟起来。"],[0,"张承远先认出了车。"],[0,"“M8。”"],[0,"“你认识？”我问。"],[0,"“车认识，人不认识。”"],[0,"男生推门下车，打开后备厢，露出两箱水、几袋零食和一团缠在一起的线。他抱起一箱水，看见我们胸前的挂牌，顺口问："],[0,"“你好！新同学吗？去新见会？”"],[0,"我们点头。"],[0,"“太好了。”他把水往张承远手里一放，“想不想提前体验一下学生会工作，核心内容就是搬东西。”"],[0,"张承远愣了一下，接住了。"],[0,"“有工资吗？”"],[0,"“有。待会儿披萨让你先挑。”"],[0,"“那你这组织留不住人才。”"],[0,"他又拎起一袋东西，用指尖轻轻碰上后备厢的按钮。"],[0,"林见夏在这时从门里出来。她今天没穿那件红卫衣，换了件米白色针织外套，头发松松地扎着。看见我们手里的东西，她先往旁边让了让。"],[0,"“你们已经找到兼职了？”"],[0,"“无薪实习。”我说，“含一顿披萨。”"],[0,"男生笑了一声：“别败坏我名声啊。我孟嘉言，大四的，中国学生学者联合会这届会长。”"],[0,"他说完看向我们，挨个问了名字。"],[0,"轮到周其成的时候，周其成刚说完，他便重复了一遍：“其成，哪个其？”"],[0,"“其他的其，成功的成。”"],[0,"“好记。”"],[0,"我当时以为他只是随口客气。"],[0,"直到进了活动室，签到桌那边喊缺人帮忙搬椅子，孟嘉言隔着半个房间叫了一声“其成，搭把手”，我才发现，他是真的记住了。"],[0,"房间里已经来了不少人，空气里混着披萨、纸箱和新衣服的味道。大家站成几个松散的小圈子，每当有人靠近，就重复一遍来自哪里、什么专业。"],[0,"我端着纸杯，刚听完一个男生的名字，转头就忘了。"],[0,"孟嘉言不一样。"],[0,"他从音响旁边走到签到桌，再从签到桌走到门口，谁找不到人、谁没有座位、哪个插座没电，好像都能喊他一声。嘴里还不耽误开玩笑。"],[0,"六点过一点，他拿着话筒走到前面。"],[0,"“欢迎各位来到匹兹堡。先说明一下，今天没有考试，不计出勤，披萨也管够，大家不用这么严肃。”"],[0,"底下笑起来。"],[0,"“我叫孟嘉言，学长学姐你们慢慢认，认识我就好了。以后有什么事，可以在群里问，也可以直接找我。能解决的我尽量解决，解决不了的——”"],[0,"他停了一下。"],[0,"“我替你们一起着急。”"],[0,"活动室里又是一阵笑声。"],[0,"他讲话没有那种照着稿子往下念的郑重，倒像是我们已经认识很久，只是今天恰好聚在一起。原本靠墙站着的几个人，也慢慢往前挪了挪。"],[0,"接着是分组介绍。每个人除了姓名和专业，还要说一件来美国以后最不适应的事。"],[0,"有人说时差，有人说吃饭，有人说别人随口一句“How are you”，自己真想了半天该怎么回答。"],[0,"轮到周其成，他说：“好多东西标的价格都不是最后付的钱。”"],[0,"我们这组的人都笑了。"],[0,"张承远点头：“这个确实。”"],[0,"轮到我，我看了林见夏一眼。"],[0,"“建筑物长得有点像。”"],[0,"她低下头笑，我忽然觉得这句话说得很值。"],[0,"张承远说自己暂时没有，非要选的话，行李还没收拾完。"],[0,"林见夏拿着话筒，想了想。"],[0,"“每个人好像都很清楚自己以后要干什么。”"],[0,"这句话让桌边安静了半秒。"],[0,"她随即笑起来：“可能是我还没倒好时差。”"],[0,"“没事。”坐在旁边的孟嘉言接过话，“我大三，每次开学也要倒好久。”"],[0,"大家跟着笑，话题就过去了。"],[0,"我却记住了她拿着话筒时，指尖轻轻蹭过塑料外壳的样子。"],[0,"后来小组里聊到课程，周其成问起转ECE的事。一个学长正说得起劲，听见他现在是土木，顺口笑了句：“曲线救国啊，懂的。”"],[0,"周其成也笑了一下。"],[0,"“还没——”"],[0,"“他刚才问的是选课。”孟嘉言把一包纸巾放到桌上，语气跟之前没什么两样，“具体要求别凭印象说，我回头帮你问问人，你自己再跟advisor确认。”"],[0,"他说完，把手机递给周其成。"],[0,"“加我，晚点提醒一下。我这个脑子，活动一多就不好用了。”"],[0,"周其成低头扫码，刚才没说完的那句话也就不用说了。"],[3,""],[0,"新见会结束的时候，天已经黑了。"],[0,"大部分人收拾东西回宿舍，剩下几个学长学姐站在门口商量下一场。有人提议去附近一位学长租的房子坐坐，地址很快发进了临时群里。"],[0,"张承远问我们去不去。"],[0,"周其成看了眼时间：“我就不去了，电脑还有东西没弄好。”"],[0,"“少学两个小时，工作又跑不掉。”张承远说。"],[0,"“万一呢。”"],[0,"他把剩下的纸杯摞好，跟孟嘉言打了招呼，又问我带没带钥匙。"],[0,"“带了。”"],[0,"“那我不等你。”"],[0,"说完他就走了，毫无留恋。"],[0,"我看向林见夏。"],[0,"她把手机放进包里：“我想去坐一会儿。”"],[0,"“那我也去。”我说。"],[0,"张承远低头笑。"],[0,"我已经懒得解释。"],[0,"聚会的房子离学校不远。进门先是一段有点窄的楼梯，走到楼上，音乐声和说话声一起扑过来。客厅里摆着旧沙发，餐桌被推到墙边，零食、汽水和酒混放着，窗边有一串亮着暖光的小灯。"],[0,"孟嘉言比我们晚到几分钟，手里拎着一袋冰。"],[0,"有人问他的车呢。"],[0,"“停回去了。等会儿走着回。”"],[0,"他说着把袋子搁进厨房水槽，又从某个人手里接过一杯酒。刚喝一口就皱眉。"],[0,"“谁调的？跟我有仇？”"],[0,"客厅里的笑声盖过了音乐。"],[0,"起初，我和林见夏坐在沙发边，各自捧着一罐汽水，像两个被临时安排来参观别人青春的人。张承远倒很快融了进去，有人问他哪里人，又聊到刚才学校门口那辆宝马M8。"],[0,"“那车是嘉言学长的？”他问。"],[0,"“对。你也玩车？”"],[0,"“挺喜欢的。”"],[0,"“你国内开什么？”"],[0,"“我爸送过一辆911。”"],[0,"说这句话的时候，他正在拆一包薯片。包装袋没撕开，他换了一边，继续跟那条封口较劲。"],[0,"“卧槽，911？”"],[0,"旁边的人立刻坐直了。"],[0,"“自己买的还是家里买的？”"],[0,"“家里。十八岁生日送的。”"],[0,"这下连另一边聊天的几个人都转过来了。"],[0,"“什么叫十八岁生日？我十八岁生日收到的是五年高考三年模拟。”"],[0,"“哥，你家缺儿子吗？”"],[0,"“看看照片。”"],[0,"张承远笑着骂了句有病，还是把手机拿了出来。"],[0,"照片是一辆银灰色的车，他说叫做GT银，停在一处很整齐的院子里。有人把手机接过去放大，问配置，问落地价，又问他准备在这边开什么。"],[0,"“还没买，想再看辆跑车。”"],[0,"“还看什么，直接上超跑啊。”"],[0,"“我得先看停车。”他说，“而且这边冬天……”"],[0,"“有钱人的烦恼。”一个男生举起杯子，“来，敬有钱人的冬天。”"],[0,"大家都笑，我也跟着笑。"],[0,"那时候我确实很羡慕他。"],[0,"我的十八岁生日是在家过的。我妈订了个蛋糕，我爸给我换了一部手机。收到手机的时候我高兴了很久，到现在都还用得小心翼翼。"],[0,"所以我听到 “一辆911” 时，第一反应并不是什么复杂的阶层差异，只是忍不住在心里算：那得是多少部手机。"],[0,"“你爸对你是真好。”"],[0,"有人把手机还给他。"],[0,"张承远接过来，说：“嗯，挺好的。”"],[0,"“生日当天开回来的？”"],[0,"“车提前到了。”"],[0,"“那生日肯定搞挺大吧？”"],[0,"“没有，在家吃的饭。”"],[0,"“你爸不得亲自教你开一圈？”"],[0,"张承远低头按灭屏幕。"],[0,"“他那天出差。”"],[0,"话停了很短的一下。"],[0,"“那也值了。”旁边的人说，“我爸要送我911，他出差一年都行。”"],[0,"笑声重新起来。"],[0,"张承远也笑，抬手跟那人碰了一下杯子。"],[0,"“你这算盘打得太响了。”"],[0,"薯片袋终于被他撕开，里面有两片碎屑落在裤子上。他低头拍了拍，顺手把袋子递给旁边的人。"],[0,"话题很快转到了车标和排气声。"],[0,"林见夏起身去厨房拿纸巾。我靠回沙发，看见张承远又亮了一次手机，打开聊天列表，停了一会儿，什么也没发。"],[0,"孟嘉言这时走过来，拿走桌边一只快被碰倒的空杯。"],[0,"“行了啊，一辆车让你们聊半小时。人家名字记住没有？”"],[0,"“记住了，Chad嘛。”"],[0,"“中文名。”"],[0,"那人卡了一下。"],[0,"张承远笑着接过去：“张承远。张是弓长张，承是——”"],[0,"“承包今晚所有羡慕的承。”孟嘉言说，“来，换个话题。谁刚才说要玩牌？”"],[0,"他把一副牌扔到桌上，俯身挪开酒瓶，腾出一块地方。动作很快，大家跟着往中间凑，热闹便换了个方向。"],[0,"张承远坐着没动，直到孟嘉言拿牌角碰了碰他的膝盖。"],[0,"“会不会？”"],[0,"“会。”"],[0,"“那正好，过来帮我。我刚才已经把未来三年的运气输了。”"],[0,"张承远这才把手机扣在桌上，坐过去。"],[0,"我当时只觉得孟嘉言挺会带气氛。"],[3,""],[0,"玩了几轮小姐牌以后，房间里渐渐热起来。"],[0,"我喝了些酒，没到头晕的程度，只觉得大家说的话都比平时更好笑。我靠在沙发边，正想给林见夏让个位置，才发现她不在客厅。"],[0,"手机上多了一条消息。"],[0,"“我出去透口气。”"],[0,"发来已经有三分钟。"],[0,"我拿起自己的外套，走到门口，又退回去拿了一瓶没开过的水。"],[0,"孟嘉言正在厨房找垃圾袋，看见我，往楼梯那边抬了抬下巴。"],[0,"“她在前门。”"],[0,"我顿了一下。"],[0,"“我没问。”"],[0,"“我也没说谁。”"],[0,"他低头继续翻柜子。"],[0,"我出了门，听见身后传来一声很轻的笑。"],[0,"林见夏坐在门廊的台阶上，旁边留着一小块干净地方。头顶的灯有点暗，远处偶尔开过一辆车，轮胎压在路面上的声音很快又远了。"],[0,"她看见我手里的水。"],[0,"“给我的？”"],[0,"“嗯。”"],[0,"“谢谢。”"],[0,"我把外套垫在台阶上，坐下。"],[0,"里面的音乐隔着门，剩下一点模糊的低音。刚才一直没注意到的虫鸣，这时候忽然听得清楚了。"],[0,"“怎么出来了？”我问。"],[0,"“有点吵。”"],[0,"“我也觉得。”"],[0,"她拧开瓶盖，喝了一口。"],[0,"“你刚才笑得挺开心的。”"],[0,"“有的人吵得比较好笑。”"],[0,"她偏过头笑了一下，然后把瓶盖慢慢拧回去。"],[0,"我想起新见会上她说的那句话。"],[0,"“你下午说，不知道以后想干什么。”"],[0,"“嗯。”"],[0,"“真的假的？”"],[0,"“这个有什么好装的。”"],[0,"“我以为你就是随便说一个，让大家放松一下。”"],[0,"“那是孟嘉言学长的工作。”"],[0,"她把水瓶放到膝盖上，看着路边的一小片灯光。"],[0,"“今天至少五个人问我，以后想去大厂还是做咨询。我还没弄清楚下周在哪间教室上课呢。”"],[0,"“你可以学周其成。”我说，“喜欢工资。”"],[0,"她笑出声。"],[0,"“他挺好的，想要什么会直接说。”"],[0,"“我也想。”"],[0,"“想要工资？”"],[0,"“想直接说。”"],[0,"她看了我一眼，没接话，像是真的在等我说下去。"],[0,"我低头抠了抠水泥台阶边上的一点碎屑。"],[0,"“我妈昨天问我，学校里是不是很多特别厉害的人。”"],[0,"“你怎么说？”"],[0,"“我说还行，我也不差。”"],[0,"“挺好的。”"],[0,"“可我今天听自我介绍，左边一个高中就做过研究，右边一个已经做了个什么软件。还有人一张嘴，我只能听懂里面的介词。”"],[0,"林见夏笑起来，笑完又问：“你急什么，才刚来。”"],[0,"“道理我知道。但我不太敢让家里觉得，我这么早就发现自己不行了。”"],[0,"话说到这里，我忽然有点后悔。"],[0,"我们认识还不到一周。这种话在脑子里转的时候没什么，真说出口，显得既矫情，又不太争气。"],[0,"林见夏却没立刻安慰我。"],[0,"她低头转了转瓶子，才说：“我昨天给我妈发了张照片。”"],[0,"“什么照片？”"],[0,"“校园。拍了好几张，选了一张最好看的。她问我开不开心，我说特别开心。”"],[0,"“然后呢？”"],[0,"“然后我在洗衣房等了四十分钟，因为把洗衣服和烘衣服的时间记反了。”"],[0,"我侧过头看她。"],[0,"“那四十分钟特别不开心。”她说。"],[0,"我笑了。"],[0,"她也笑，脚尖轻轻碰了一下下面那级台阶。"],[0,"“我觉得可以晚一点再告诉她。先把洗衣服搞明白。”"],[0,"“那我先把教室找明白。”"],[0,"“这个你是得抓紧。”"],[0,"我们坐了一会儿，谁都没再继续讲自己有多迷茫。"],[0,"她问我刚才喝的东西是什么，我说不知道，红色的，有点甜。她说这种回答很难让人相信我是来学统计的。"],[0,"我问她那棵树的头像在哪儿拍的。"],[0,"“家门口。”"],[0,"“挺好看的。”"],[0,"“我爸前几天修枝，已经没这么好看了。”"],[0,"“那头像算绝版了。”"],[0,"“嗯。所以暂时不换。”"],[0,"门被推开，暖光从我们背后铺出来。"],[0,"张承远站在门口，拿着手机。"],[0,"他看见我们，脚步顿了一下。"],[0,"“你们坐，我打个电话。”"],[0,"他往旁边走了几步，低头把手机放到耳边。"],[0,"客厅里有人探出头，喊他回去继续玩。"],[0,"“等会儿。”他说。"],[0,"电话似乎没接通。"],[0,"他站了不到半分钟，就把手机拿下来，指尖在屏幕上停了停，发了条语音。"],[0,"“没事，就问问你们在干吗。我这边挺好的，刚认识了几个朋友。”"],[0,"说完，他抬头看见我在看他，笑了一下。"],[0,"“国内这会儿都忙。”"],[0,"我点点头。"],[0,"门里又有人喊：“Chad，赶紧，给你留着位呢！”"],[0,"“来了。”"],[0,"他把手机揣回裤兜，转身进了屋。"],[0,"门关上以后，林见夏拿起水瓶，说：“差不多回去吧？”"],[0,"“好。”"],[3,""],[0,"散场的时候，孟嘉言站在门口，一个个问住哪里。"],[0,"“顺路的结伴，车到了看清楚车牌。手机没电的先别走，我这儿有充电线。”"],[0,"他嗓子已经有些哑，手里还拿着半袋没吃完的薯片。"],[0,"有人在楼梯上喊他去下一场。"],[0,"“不了，明天还得来收拾。你们别把朋友落下。”"],[0,"张承远说自己跟另一个学长再坐会儿，让我先回。"],[0,"孟嘉言听见，朝我摆了摆手：“去吧，我最后跟他一起走。”"],[0,"我和林见夏沿着人行道往学校宿舍走。"],[0,"路上没什么人。她把两只手缩进针织外套的袖子里，步子比来的时候慢了一点。我原本想问她冷不冷，低头看见自己搭在胳膊上的外套，后背的位置刚在台阶上蹭了一层灰。"],[0,"算了。"],[0,"她顺着我的视线看了一眼。"],[0,"“垫得挺值。”"],[0,"“主要是这件衣服好穿。”"],[0,"“回去记得洗。”"],[0,"“先洗还是先烘？”"],[0,"她笑着推了我胳膊一下，很轻。"],[0,"我们在岔路口分开。"],[0,"“到了发个消息。”我说。"],[0,"她点点头，又问：“你认得回去的路吧？”"],[0,"“今天认得。”"],[0,"“那就好。”"],[0,"回到宿舍时，周其成还没睡。"],[0,"桌上只亮着一盏小灯。他戴着耳机，看见我进来，摘下一边。"],[0,"“好玩吗？”"],[0,"“还行。”"],[0,"“喝酒了？”"],[0,"“一点。”"],[0,"他看了看我，又看了看我手里的外套。"],[0,"“衣服怎么了？”"],[0,"“接触了一下美国的土壤。”"],[0,"他点点头，没有追问，指了指桌角。"],[0,"“给你留了个面包。拿回来多了，明早可以吃。”"],[0,"我坐到床边，手机刚好亮起来。"],[0,"林见夏：“到了。”"],[0,"我回：“我也到了。”"],[0,"过了一会儿，她又发来一条。"],[0,"“今天跟你在外面坐着聊天，比里面好玩一点。”"],[0,"我把那句话看了两遍，删掉打好的“哈哈”，重新回她："],[0,"“下次找个有椅子的地方。”"],[0,"“行。”"],[0,"我把手机扣在床上，去洗漱。"],[0,"刷牙的时候没忍住，又拿起来看了一眼。"],[3,""],[0,"那晚以后，我们没有突然变得无话不谈。"],[0,"起初，她偶尔问我一道选课页面上的问题，我偶尔把食堂里看不懂的东西拍给她。消息有时候马上回，有时候消息通知隔了两三个小时才跳出来。"],[0,"我学会了不在每句话后面补一个问题，也渐渐不需要从“在吗”开始。"],[0,"有天上午，她发来一张电脑屏幕的照片。"],[0,"“我找了二十分钟的错误。”"],[0,"光标旁边，少了一个括号。"],[0,"我回：“它可能有自己的想法。”"],[0,"她发来一个翻白眼的表情。"],[0,"第二天，我在一间坐满人的教室里听了十分钟，越听越不对。等投影上的课程名换出来，才发现自己早到了一节课。"],[0,"我把这件事告诉她。"],[0,"她回：“又走错地方了？”"],[0,"那是我第一次见她时说的话。"],[0,"我坐在最后一排，盯着手机笑了一会儿，前面的人回头看我，我赶紧装作咳嗽。"],[0,"也有不那么好笑的时候。"],[0,"她说小组讨论跟不上，等自己把一句话组织好，大家已经聊到下一件事。我说今天本来准备去office hours，走到门口，听见里面的人问得都很深，最后又转身走了。"],[0,"她没有回 “加油”。"],[0,"她说：“那明天再去？”"],[0,"我说：“你明天也再说一次？”"],[0,"她回：“成交。”"],[0,"第二天下午，我真的敲了那扇门。里面的人给我解释了十几分钟，问题比我想象中基础，也没有人因此露出不耐烦的表情。"],[0,"出来以后，我站在走廊里给她发消息。"],[0,"“问到了。”"],[0,"她隔了一会儿才回。"],[0,"“我今天也说了。有人接了我的话。”"],[0,"我回了一个击掌的表情。"],[0,"手机另一边也发来一个。"],[0,"这些事都很小，小到打电话回家时根本不值得专门提起。可它们一点点挤进了我们的聊天记录，夹在课程截图、天气预报和不好吃的午饭之间。"],[0,"我开始知道，她说“烦死了”的时候，不一定真需要一个解决办法；她也知道，我发来一张窗外的照片，多半是作业写不下去了。"],[0,"某个晚上，我妈问最近怎么样。"],[0,"我说挺好的，交到了几个朋友。"],[0,"这一次，说得比刚落地时顺畅一些。"],[0,"挂断电话，张承远正在群里问周末有没有人陪他去看车。周其成问远不远，我问几点。"],[0,"手机上方又弹出林见夏的消息。"],[0,"“陈屿，你睡了没？”"],[0,"我坐直了一点。"],[0,"“还没，怎么了？”"],[0,"“我刚才跟家里打电话，有点烦。”"],[0,"我看着屏幕，没急着问原因，先把耳机从背包里拿了出来。"],[0,"“要不要说说？”"],[0,"她发来一条语音，只有两秒。"],[0,"“打字有点累。”"],[0,"我盯着那个小小的气泡，听了一遍，又听了一遍。然后起身走出宿舍，轻轻带上门。"],[0,"走廊尽头没有人，窗玻璃上映着头顶的灯。"],[0,"我给她拨了过去。"],[0,"电话接通，她先叫了我的名字。"],[0,"我靠着窗台，低声应了一句。"],[0,"“嗯，我在。”"],[1,"第三章 顺路"],[0,"“嗯，我在。”"],[0,"说完这句话，我才发现自己站的位置正对着走廊的出风口。"],[0,"冷气沿着衣领往里钻。我往旁边挪了两步，背靠住窗台，听见电话那头一阵窸窸窣窣的声音，像是她也在找一个能坐下来的地方。"],[0,"“你方便吗？”林见夏问。"],[0,"“方便。”"],[0,"“你室友呢？”"],[0,"“他在屋里。我出来了。”"],[0,"“是不是吵到你了？”"],[0,"“没有，我本来就准备起来活动一下。”"],[0,"实际上，我刚才已经躺下了，鞋也是临时从床底下勾出来的，左右脚穿反了都没注意。"],[0,"她安静了一会儿。"],[0,"“也不是什么大事。”"],[0,"“嗯。”"],[0,"“我今天想报名一个拍短片的小组，就学生自己弄的。刚才跟我妈聊天，顺嘴说了。”"],[0,"“她不同意？”"],[0,"“她先问我这个跟专业有没有关系。我说不太有，她又问能不能写进简历。”"],[0,"“能吧？”"],[0,"电话那头没声音了。"],[0,"我闭了闭眼。"],[0,"“对不起。我这句特别像你妈。”"],[0,"她笑了一下，声音很轻地笑了一声。"],[0,"我蹲下来，把拖鞋换了个方向。"],[0,"“后来呢？”"],[0,"“后来她说，刚去还是先把专业课学好。拍片子什么时候不能拍，别把时间浪费在这种事上。”"],[0,"“你怎么说？”"],[0,"“我说知道了。”"],[0,"她停了一下，又说：“然后她给我发了几个IS毕业生的去向。”"],[0,"走廊另一头有人推门出来，端着杯子往饮水机走。我把声音压低了一点。"],[0,"“你特别想参加？”"],[0,"“嗯。”"],[0,"“为什么？”"],[0,"“就是想看看，一群人怎么把一件想出来的事真的做出来。拍得好不好先不说，至少最后有个东西。”"],[0,"我没接话。"],[0,"“而且我以前拍过一点。”她说，“拿手机，和朋友拍着玩。我挺喜欢剪片子的。”"],[0,"“你没跟你妈说过？”"],[0,"“说过。所以她说，既然高中已经玩过了，现在可以收心了。”"],[0,"我看着窗外。楼下路灯照着一小块人行道，有人背着书包走过去，影子很快拖出光圈。"],[0,"“那报名截止了吗？”"],[0,"“明晚。”"],[0,"“你还想去吗？”"],[0,"“想。”"],[0,"“那先去看看呢？又不是报名以后就不能退。”"],[0,"她没马上说话。我有点担心自己又出了个跟简历一样糟糕的主意，赶紧补了一句："],[0,"“当然，你要是本来只想骂两句，我也可以不出主意。”"],[0,"林见夏笑了，这次比刚才清楚。"],[0,"“我没有想骂她。”"],[0,"“嗯。”"],[0,"“她今天还问我冷不冷，让我去买件厚外套。然后我们就吵到选课上了。挂完电话我又觉得，她可能只是担心我。”"],[0,"“这两件事应该可以一起吧。”"],[0,"“什么？”"],[0,"“她担心你，你还是觉得烦。”"],[0,"她轻轻“嗯”了一声。"],[0,"饮水机前的人走了。走廊重新安静下来，我把手机换到另一只手上，才发现已经通了十分钟。"],[0,"“你爸妈会这样吗？”她问。"],[0,"“会问，但没你家这么具体。”"],[0,"“他们都问什么？”"],[0,"“这个专业能找什么工作，毕业以后在哪儿，工资够不够交房租。”"],[0,"“你怎么答？”"],[0,"“往好里答。”"],[0,"“他们相信？”"],[0,"“我说得挺像那么回事。”"],[0,"她笑了。"],[0,"我也笑，随后又说：“主要是他们已经交了钱了。我总不能现在告诉他们，产品说明书可能夸大了一点。”"],[0,"这一次，她没有马上接玩笑。"],[0,"“你也不用每次都负责让他们放心吧。”"],[0,"我低头看了看拖鞋，鞋边有一点开胶。"],[0,"“习惯了。”"],[0,"电话那边有东西轻轻碰了一下，像杯子落在桌面上。"],[0,"我们都没说话，但那段安静不太难熬。我第一次发现，跟一个人打电话，并不一定要一直找话题。"],[0,"最后是她先看了时间。"],[0,"“都这么晚了，你快回去睡吧。”"],[0,"“你呢？”"],[0,"“我填一下报名表。”"],[0,"“行。”"],[0,"“陈屿。”"],[0,"“嗯？”"],[0,"“你今天比那天我第一次见到你的时候，表达能力进步了一点。”"],[0,"“谢谢。我专业里有机器学习，本人也在学。”"],[0,"她笑着说晚安。"],[0,"电话挂断以后，我又在窗边站了几秒。"],[0,"回到宿舍，周其成正准备关台灯。"],[0,"他看了看我。"],[0,"“活动完了？”"],[0,"我一愣。"],[0,"“你出去的时候说活动一下。”"],[0,"“嗯。”"],[0,"“快四十分钟，活动量挺大。”"],[0,"我拉开被子，决定今天不再解释任何事。"],[3,""],[0,"周六上午，孟嘉言开车来接我们。"],[0,"张承远约了去看车，孟嘉言正好有空，答应陪他跑一趟。周其成本来只打算让我带点超市的东西回来，听说会顺路去一趟，也跟着来了。"],[0,"四个人，两扇车门。"],[0,"我站在他的M8旁边，看着向前翻起的副驾驶座椅，第一次认真思考跑车和人类关节的关系。"],[0,"“你坐前面吧。”我对周其成说。"],[0,"“没事，我能进去。”"],[0,"他弯腰钻了进去，动作相当利索。"],[0,"我跟着试了一次，膝盖先碰到座椅，背包又挂住安全带。张承远站在旁边，十分缺德地掏出了手机。"],[0,"“你别拍。”"],[0,"“留个纪念。以后买车知道自己需要几扇门。”"],[0,"孟嘉言伸手接过我的背包。"],[0,"“先把这个卸了，你当登机呢。”"],[0,"我终于坐进去，膝盖顶着前排椅背，整个人规矩得像是被学校处分了。"],[0,"张承远坐进副驾驶。"],[0,"“嘉言哥，开双门车是不是都这样？”"],[0,"“你今天看完再决定。”孟嘉言把背包放好，“别买的时候只管帅，回头天天让我替你接人。”"],[0,"车开出学校，沿路的建筑慢慢变低。我隔着车窗看见几间带木门廊的房子，草坪修到一半，割草机停在边上，像主人忽然改变了主意。"],[0,"张承远和孟嘉言聊车，我听懂的不多。周其成倒不时问两句，从保险问到养护，再问一辆旧车能不能一直开到毕业。"],[0,"“能。”孟嘉言说，“前提是你别只给它交学费，不给它看病。”"],[0,"“我就想买辆能开的。”"],[0,"“那咱们看的不是一类。”张承远笑。"],[0,"“所以我是蹭车只去超市。”"],[0,"车里几个人都笑了。"],[0,"开到一个红灯前，孟嘉言忽然说：“其成，我昨天给你发那个联系方式，看了吧？”"],[0,"“看了，已经约了下周聊。谢谢学长。”"],[0,"“问清楚再选课，别为了想象中的要求，把自己课表排成刑具。”"],[0,"“嗯。”"],[0,"他说完又跟张承远聊回了车。我靠在后排，想起新见会那句“活动一多脑子就不好用“，觉得学长这张嘴，至少有一半不能按字面理解。"],[3,""],[0,"车行的玻璃擦得很亮。"],[0,"门一推开，里面有股淡淡的皮革味。几辆车斜着停在灯下，地面干净到让我进门时下意识看了一眼鞋底。"],[0,"张承远约的销售过来跟他握手，几句话之后，把我们带到一辆深灰色的阿斯顿马丁DB11旁边。"],[0,"车头上的银色翅膀在灯下很亮。张承远走近以后，嘴角先扬了一下，像是在人群里看见了一个等了很久的人。"],[0,"那车很低，长长的发动机盖在灯光下泛着一点冷色。我站在旁边，努力让自己看起来像是陪朋友来的，而不是第一次见到这种价签。"],[0,"张承远反而比聚会上安静。"],[0,"他绕着车看了一圈，蹲下来摸了摸轮毂边缘，又坐进驾驶座，伸手调了座椅。"],[0,"“这颜色怎么样？”他问。"],[0,"“挺好看。”我说。"],[0,"“除了好看呢？”"],[0,"我认真想了想。"],[0,"“显干净。”"],[0,"孟嘉言在旁边笑出了声。"],[0,"张承远也笑，转头去问销售。他问得很细，车的历史、保养记录、之前换过什么，都要看一眼。对方拿资料过来，他便靠在桌边一页页翻。"],[0,"我本来以为他这种富家公子买东西不需要这么仔细。"],[0,"这个念头冒出来，我有点不好意思。毕竟刚才在车里，我还希望别人别觉得我没见过世面。"],[0,"销售去拿另一份文件的时候，周其成低头看了看挡风玻璃旁的价格。"],[0,"他没有说话，只掏出手机算了两下，又锁上屏幕。"],[0,"张承远看见了。"],[0,"“吓着了？”"],[0,"“没有。”周其成说，“在算这辆车的保险够我买多少辆买菜车。”"],[0,"“算出来了吗？”"],[0,"“够我把车开坏之前，先把自己开退休。”"],[0,"张承远笑得弯了下腰。"],[0,"“那你别买这个。”"],[0,"“本来也没打算。”周其成顿了顿，“不过你喜欢，就买你喜欢的。”"],[0,"张承远看了他一眼。"],[0,"“这句挺公道。”"],[0,"我们又去看另一辆。孟嘉言陪销售聊着车况，张承远手机响起来，便示意我们先看，自己走到靠窗的地方。"],[0,"他没有走很远，我断断续续听见几句。"],[0,"“嗯，在看。”"],[0,"“知道，资料会查。”"],[0,"“不是现在就买，先看看。”"],[0,"说着，他把摄像头转向车身，往后退了几步。"],[0,"“这个颜色，你觉得……”"],[0,"他停住，听了一会儿。"],[0,"“嗯，那你先忙。”"],[0,"手机很快放回了口袋。"],[0,"我站在一旁，假装正在研究车门。"],[0,"他走过来。"],[0,"“我爸。”"],[0,"“嗯。”"],[0,"“他说预算不用卡那么死，买个喜欢的。”"],[0,"“挺好的。”"],[0,"话出口，我忽然想起聚会那晚，自己也跟别人一起说过差不多的话。"],[0,"张承远低头按了按车钥匙的远程启动，V8的轰鸣声响彻了展厅，又递还给销售。"],[0,"“就这个灰色，我喜欢。”他终于说。"],[0,"孟嘉言陪他把剩下的资料看完，又一起出去试了车。回来时，张承远脸上的笑藏也藏不住，站在那辆DB11旁边，伸手沿着车顶比了一下。"],[0,"“还是这个线条好看。”"],[0,"销售问他怎么决定。"],[0,"这回他没再看手机。"],[0,"“就它了。”"],[0,"办完当天的手续，已经比预计晚了不少。车还要准备一下，约好下周来提。"],[0,"销售送到门口，跟张承远约了后续联系。他答应得挺爽快，走回M8旁边，却站着没动。"],[0,"“怎么？”孟嘉言问。"],[0,"“没什么。”"],[0,"他抬头看了一眼天，又低头看手机。"],[0,"“我刚才就想让他看看颜色。”"],[0,"孟嘉言没接“你爸也是忙”之类的话，只把车解了锁。"],[0,"“你自己更喜欢哪个？”"],[0,"“灰的。”"],[0,"“那就没选错。下周陪你来提。”"],[0,"张承远点点头，拉开车门。"],[0,"我弯腰往后排钻，这一次提前卸了背包。"],[3,""],[0,"我们在附近一家小店吃午饭。"],[0,"菜单上的价格比我想象中友好，我偷偷松了口气，点完以后才发现自己是真的饿了。"],[0,"张承远把手机靠在水杯旁边，时不时看一眼。"],[0,"孟嘉言去取餐，周其成在看超市购物单。我犹豫了一下，还是问："],[0,"“你爸刚才说什么了？”"],[0,"“没什么，问钱够不够。”"],[0,"“哦。”"],[0,"我本来想安慰两句，结果脑子里最先浮上来的，居然是“至少他给钱”。"],[0,"我把这句话咽了回去。"],[0,"张承远看着我，忽然笑了。"],[0,"“是不是觉得我挺矫情的？”"],[0,"“没有。”"],[0,"他抬了抬眉毛。"],[0,"我只好说：“可能有一点。我还没体验过预算不用卡太死。”"],[0,"“也是。”"],[0,"他拿起杯子喝水，没有生气。"],[0,"隔着窗，一辆皮卡慢慢倒出车位。张承远盯着看了几秒，才又说："],[0,"“我知道他对我好。”"],[0,"我点头。"],[0,"“就是有时候问什么，最后都能聊成够不够钱。”"],[0,"“他可能比较擅长回答这个。”"],[0,"话说完，我有点担心自己又站到了父母那边。"],[0,"张承远却笑了一下。"],[0,"“那也不能每次都考同一道题吧。”"],[0,"我也笑了。"],[0,"孟嘉言端着餐盘回来，纸包里的薯条散了一小撮。他把其中一份推给张承远，又伸手拿走一根。"],[0,"“别想了，先吃。下午超市关门之前，还得把你们运回去。”"],[0,"“这才几点。”周其成说。"],[0,"“你们三个购物，我对时间没把握。”"],[0,"我放在桌上的手机亮了。"],[0,"林见夏发来一张报名成功的截图。"],[0,"下面写着：“交了。”"],[0,"我回：“恭喜入学第二所学校。”"],[0,"“什么学校？”"],[0,"“跟简历暂时没关系大学。”"],[0,"她回了个笑得倒在地上的表情。"],[0,"张承远隔着桌子看我。"],[0,"“人跟我们吃饭，魂在外面。”"],[0,"我扣住手机。"],[0,"“你刚才也看。”"],[0,"“我在等家长批作业，能一样吗？”"],[0,"他说完，终于把自己的手机从杯子旁边拿开，塞进了口袋。"],[3,""],[0,"超市比车行更容易让我放松。"],[0,"在这里，我至少知道自己买得起什么，以及哪些东西需要换算成人民币之后再放回去。"],[0,"周其成拿着单子一路找，孟嘉言负责指出哪些看着差不多、吃起来完全不一样。张承远推车，路过零食区，胳膊一伸就是一袋。"],[0,"“拿这么多？”我问。"],[0,"“放宿舍，你们来吃。”"],[0,"“你这跟诱捕有什么区别？”"],[0,"“区别是你会主动敲门。”"],[0,"我的手机又震了一下。"],[0,"林见夏问我是不是在超市。"],[0,"“你怎么知道？”"],[0,"“你发的照片后面有一排酱油。”"],[0,"我往上翻了一眼。刚才为了证明这边真的有某种奇怪口味的薯片，我拍照时把半条货架都拍进去了。"],[0,"“有事？”"],[0,"“能不能帮我带一瓶醋？小瓶就行。我转你。”"],[0,"“什么醋？”"],[0,"她发来一张图。"],[0,"我照着瓶身找到了，拿起旁边的小号，又忽然觉得只带一瓶醋有点单薄。"],[0,"当然，买醋本来就不需要隆重。"],[0,"可我还是在旁边多转了一圈。"],[0,"购物车经过零食架，我看见一包酸梅，拿起来看了看。前两天林见夏吐槽食堂的甜点，说甜得需要吃点酸的压一压。"],[0,"我把酸梅放进车里。"],[0,"张承远瞥了一眼。"],[0,"“你不是不爱吃酸的？”"],[0,"“换换口味。”"],[0,"他点点头，脸上那种影响邻里关系的笑又出现了。"],[0,"结账时，我们把各自的东西分开。"],[0,"我把醋和酸梅放到自己这一边，张承远正在另一头装袋，没说话。倒是孟嘉言看了眼那只小瓶，顺手多拿了个袋子垫在下面。"],[0,"等东西全塞进后备厢，车里几乎没有多余的地方。我抱着一袋纸巾，周其成脚边挤着洗衣液，张承远回头看了我们一眼。"],[0,"“我是不是该买个四门的？”"],[0,"“不用。”周其成说，“你少买两包薯片就行。”"],[0,"“别。”我说，“车是买了，零食再不让买，我们今天白出来了。”"],[0,"张承远笑着转回去。"],[0,"车开出停车场，他又拿起手机。我以为他还在等家里的回复，结果三个人的小群里，很快多了一张照片。"],[0,"是我早上钻进后排、整个人卡在门边的样子。"],[0,"配文：“中国留学生适应美国生活实录。”"],[0,"我伸手拍了一下他的座椅。"],[0,"车里笑得很响。"],[3,""],[0,"回学校后，我给林见夏发消息，说醋带回来了。"],[0,"她回：“我马上下楼，你现在方便吗？”"],[0,"我说方便，然后站在箱子旁边，重新分了分袋子。"],[0,"周其成从我身后经过。"],[0,"“你今天活动又开始了？”"],[0,"“送东西。”"],[0,"“嗯。”"],[0,"他那个“嗯”说得毫无感情，比张承远笑还让人心虚。"],[0,"林见夏在门口等我，手里拿着一本书。"],[0,"我把小袋子递过去，她先看到醋，又看见旁边那包酸梅。"],[0,"“这个也是我的？”"],[0,"“看见了，顺手拿的。你不是说想吃点酸的。”"],[0,"“多少钱？”"],[0,"“醋我一会儿看小票。这个不用，没多少。”"],[0,"她低头看了看包装，没有继续争。"],[0,"“谢谢。”"],[0,"我说没事，手一下空了，不知道该放哪里。"],[0,"她把袋子换到另一只手上。"],[0,"“报名以后，他们回我了，下周有第一次见面。”"],[0,"“挺快。”"],[0,"“嗯，周三晚上。”"],[0,"她说着笑了一下，跟昨晚在电话里的声音不太一样。"],[0,"“你妈呢？”"],[0,"“还没说。等去了再讲吧，免得我们俩先替一个没去过的地方吵一架。”"],[0,"我点点头。"],[0,"“今天车看得怎么样？”她问。"],[0,"“买了辆阿斯顿马丁，下周提。”"],[0,"“他开心吗？”"],[0,"“试完车挺开心的。讲了一路。”"],[0,"她没有再追问，低头翻了一下手里的书。书页里掉出来一张折起的纸，她接住，夹回去。"],[0,"我本来准备说，那我先上楼。"],[0,"可她还站着，也没有要走的意思。"],[0,"“你还有事？”我问。"],[0,"“没有。”她看了看时间，“我本来想找个地方看一会儿书。你忙吗？”"],[0,"我脑子里先过了一遍今天的安排。"],[0,"作业还有几道，衣服还没洗，床上堆着刚买的东西。"],[0,"“也还好。”"],[0,"“那一起坐会儿？”"],[0,"她说得自然，我反而有点不敢相信。"],[0,"“去哪儿？”"],[0,"“有椅子的地方。”"],[0,"我看着她，想起聚会散场那晚自己发的消息。"],[0,"她先笑了。"],[0,"“要求不是你提的吗？”"],[3,""],[0,"我们最后去了学校附近一家咖啡店，就在Craig St上。"],[0,"她点热茶，我点了最便宜的那款咖啡。窗边刚好有张两人桌，桌面不大，放下书和电脑以后，两只杯子就只能挤在旁边。"],[0,"我上楼拿电脑时，张承远问我去哪儿。"],[0,"我说学习。"],[0,"他看了看我，又看看站在门外等的林见夏，郑重地点了下头。"],[0,"“好好学。”"],[0,"现在坐下了，我倒真的想认真写一点。"],[0,"前十分钟，我们谁都没说话。她翻书，我盯着题目，店里的咖啡机偶尔响一阵，窗外有人牵着狗经过。那只狗在门口停了停，主人拽它，它不肯走。"],[0,"林见夏抬头看见了，轻轻碰了碰我的电脑边缘，示意我看。"],[0,"我们隔着玻璃看了一会儿，直到那人弯腰跟狗商量完，才各自低下头。"],[0,"我忽然觉得，这样待着也挺好。"],[0,"不用每句话都好笑，也不用担心某个话题结束以后，下一句该接什么。"],[0,"做完一道题，我拿起杯子喝了一口。咖啡已经凉了一半，有点酸，我皱了皱眉。"],[0,"“难喝？”她问。"],[0,"“可能还没学会欣赏。”"],[0,"她从袋子里拿出刚才那包酸梅，拆开，推到桌子中间。"],[0,"“那吃这个，酸得比较明确。”"],[0,"我拿了一颗，咬下去，脸立刻皱得更厉害。"],[0,"林见夏笑得趴低了一点，怕吵到旁边的人，抬手挡住嘴。"],[0,"“你不吃酸啊？”"],[0,"“偶尔。”"],[0,"“偶尔就是今天？”"],[0,"我没答上来。"],[0,"她看了我一眼，笑意慢慢收住，把包装袋往自己这边挪了挪。"],[0,"“那剩下的我吃。”"],[0,"又过了半个多小时，她合上书，问我一道题。"],[0,"我看了一会儿，没看懂，再看了一会儿，依旧没懂。"],[0,"“这个……”我说。"],[0,"“不会？”"],[0,"“目前属于我的知识盲区。”"],[0,"“那算了。”"],[0,"她准备收回去，我按住纸角。"],[0,"“等会儿，我查一下。”"],[0,"我们一起对着屏幕找了很久，中途还争了两句，最后发现是把题目里的一个条件看漏了。"],[0,"她用笔把那一行圈起来，我靠回椅子，长出一口气。"],[0,"“终于能向家里交代一点学费去向了。”"],[0,"她笑着把本子合上。"],[0,"窗外的光不知什么时候暗下来，玻璃上渐渐能看清我们这张桌子的倒影。她的杯子空了，那包酸梅也少了几颗。"],[0,"她收东西的时候，我忽然有点舍不得起身。"],[0,"这念头来得很小，却很明确。"],[0,"就在两个小时前，我还只是给一位朋友下楼送一瓶醋。"],[3,""],[0,"回去的路上，她问我小票找到了没有。"],[0,"我掏出手机，翻出拍的照片，把醋的价格发给她。"],[0,"她很快转了过来。"],[0,"“收一下。”"],[0,"我点了收款。"],[0,"走到岔路口，她拎了拎袋子。"],[0,"“酸梅很好吃，下次我请你喝别的。那家咖啡你别点了。”"],[0,"“行。”"],[0,"她往前走了两步，又回过头。"],[0,"“周三你晚上有课吗？”"],[0,"我想了想。"],[0,"“没有。怎么？”"],[0,"“他们说第一次活动可以带朋友，想看看就行，不一定加入。”她停了一下，“你要不要陪我去？”"],[0,"“拍片子那个？”"],[0,"“嗯。”"],[0,"我几乎已经准备答应，手机却在手里震了一下。"],[0,"是我妈转来的一张截图。"],[0,"一个亲戚的孩子介绍的学长，说愿意周三晚上和我视频，聊聊专业和以后找实习的事。前两天她提过，我答应了，只是没往日历里记。"],[0,"下面还有她刚发的消息。"],[0,"“时间约好了，你别忘记。人家特意腾出来的。”"],[0,"我看了一眼，又看了眼林见夏。"],[0,"她见我没接话，先说：“有事也没关系，我就问问。”"],[0,"“我确认一下时间，晚点告诉你。”"],[0,"“好。”"],[0,"她挥了挥手，转身往宿舍走。"],[0,"我站在原地，给我妈回了一个“知道了”。"],[0,"屏幕上方，张承远又在群里发了张照片。"],[0,"深灰色的阿斯顿马丁停在展厅灯下，挡风玻璃里放了一张已经售出的牌子。"],[0,"“下周提车，第一顿我请，谁都别跑。”"],[0,"周其成回了一个收到。"],[0,"我也回了一个，点开照片看了看。张承远站在车边，笑得比聚会那天自在。"],[0,"隔了一会儿，我退出群聊，重新打开自己的日历。"],[0,"周三那一格本来是空的。"],[0,"我先把视频的时间填进去，接着在下面写了几个字。"],[0,"“见夏，见面。”"],[0,"两个安排挤在同一段时间里。"],[0,"我看着它们，没舍得删掉任何一个。"]]}};
+function readerHTML(id){return `<section class="rd" id="rd" data-b="${id}" aria-label="Book preview">
+  <div class="rd-head mono"><span><b>●</b> ${U('rdK')}</span><div class="rd-toc" id="rdToc"></div><span id="rdCount">—</span></div>
+  <div class="rd-stage" id="rdStage"><div class="rd-book closed" id="rdBook"><div class="rd-pg rd-l" id="rdL"></div><div class="rd-pg rd-r" id="rdR"></div></div></div>
+  <div class="rd-foot mono"><button type="button" id="rdPrev">${U('rdPrev')}</button><div class="rd-bar"><i id="rdBar"></i></div><button type="button" id="rdNext">${U('rdNext')}</button></div>
+  <p class="rd-hint mono">${U('rdHint')}</p></section>`}
+const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+var RD=null;
+function initReader(){
+  const root=document.getElementById('rd'); if(!root){RD=null;return} const BK=BOOKS[root.dataset.b], BOOK=BK.t;
+  const st={pages:[],s:0,i:0,busy:false,single:false,chap:[],inView:false};RD=st;window.__RD=st;
+  const book=$('#rdBook'),Lp=$('#rdL'),Rp=$('#rdR');
+  function size(){
+    const vw=root.clientWidth, vh=innerHeight; st.single=vw<760;
+    let pw,ph;
+    const R=1.5;
+    if(st.single){pw=Math.min(vw-32,440);ph=pw*R;if(ph>vh*.76){ph=vh*.76;pw=ph/R}}
+    else{pw=Math.min((vw-100)/2,520);ph=pw*R;if(ph>vh*.84){ph=Math.max(vh*.84,560);pw=ph/R}}
+    root.style.setProperty('--pw',Math.floor(pw)+'px');root.style.setProperty('--ph',Math.floor(ph)+'px');
+    book.classList.toggle('single',st.single);
+  }
+  function paginate(){
+    const m=document.createElement('div');m.className='rd-pg rd-measure';m.innerHTML='<div class="pc"><div class="tx"></div></div>';$('#rdStage').appendChild(m);
+    const tx=m.querySelector('.tx'), over=()=>tx.scrollHeight>tx.clientHeight+1;
+    const pages=[{t:'cover'},{t:'title'}]; let cur='', chap='', chapIdx=[];
+    const flush=()=>{if(cur){pages.push({t:'tx',h:cur,c:chap});cur='';tx.innerHTML=''}};
+    for(const [ty,t] of BOOK){
+      if(ty===1){
+        flush();
+        const sp=t.indexOf(' '), a=sp>0?t.slice(0,sp):t, b=sp>0?t.slice(sp+1):'';
+        if(/部/.test(a)&&!/章/.test(a)){pages.push({t:'part',a,b});continue}
+        chap=t; chapIdx.push([a,b,pages.length]);
+        cur=`<div class="ch1"><span>${esc(a)}</span><b>${esc(b)}</b></div>`;tx.innerHTML=cur;continue;
+      }
+      if(ty===3){const add='<div class="sep">✦</div>';tx.innerHTML=cur+add;if(over()){flush();continue}cur=tx.innerHTML;continue}
+      if(ty===2){const add=`<h4>${esc(t)}</h4>`;tx.innerHTML=cur+add;if(over()){flush();tx.innerHTML=add}cur=tx.innerHTML;continue}
+      let rest=t, cls='';
+      while(rest){
+        tx.innerHTML=cur+`<p class="${cls}">${esc(rest)}</p>`;
+        if(!over()){cur=tx.innerHTML;break}
+        let lo=0,hi=rest.length;
+        while(lo<hi){const mid=(lo+hi+1)>>1;tx.innerHTML=cur+`<p class="${cls}">${esc(rest.slice(0,mid))}</p>`;if(over())hi=mid-1;else lo=mid}
+        if(lo<4&&cur){flush();continue} if(lo<1)lo=Math.min(rest.length,40);
+        cur=cur+`<p class="${cls} br">${esc(rest.slice(0,lo))}</p>`;flush();rest=rest.slice(lo);cls="cn";
+      }
+    }
+    flush(); pages.push({t:'end'}); m.remove(); st.pages=pages; st.chap=chapIdx;
+    $('#rdToc').innerHTML=chapIdx.map(([a,b,i])=>`<button type="button" data-p="${i}">${a}</button>`).join('');
+    $('#rdToc').querySelectorAll('button').forEach(x=>x.onclick=()=>jump(+x.dataset.p));
+  }
+  const N=()=>st.pages.length;
+  function pageHTML(i){
+    const p=st.pages[i]; if(!p) return '';
+    const num=i>1&&p.t!=='end'?`<span class="pn">${i-1}</span>`:'';
+    if(p.t==='cover') return `<img class="cv" src="${BK.img}" alt="${BK.zh} cover">`;
+    if(p.t==='title') return `<div class="pc ttl"><span class="mono">A NOVEL</span><b>${BK.zh}</b><i>${BK.en}</i><span>张西峤 著</span><em class="mono">${U('rdTitle')}</em></div>`;
+    if(p.t==='part') return `<div class="pc ttl part"><span class="mono">PART ONE</span><b>${esc(p.a)}</b><i>${esc(p.b)}</i></div>${num}`;
+    if(p.t==='end') return `<div class="pc ttl end"><svg><use href="#star"/></svg><b>${U('rdEnd')}</b><span>${U('rdEnd2')}</span></div>`;
+    return `<div class="pc"><div class="rh mono">${BK.zh} · ${esc(p.c)}</div><div class="tx">${p.h}</div></div>${num}`;
+  }
+  function fill(el,i){el.innerHTML=pageHTML(i);el.classList.toggle('empty',!st.pages[i]);el.classList.toggle('isCover',st.pages[i]&&st.pages[i].t==='cover')}
+  function show(){
+    if(st.single){fill(Rp,st.i);Lp.innerHTML='';book.classList.remove('closed')}
+    else{fill(Lp,2*st.s-1);fill(Rp,2*st.s);book.classList.toggle('closed',st.s===0)}
+    const cur=st.single?st.i:Math.min(2*st.s,N()-1), tot=N();
+    $('#rdCount').textContent=String(cur+1).padStart(3,'0')+' / '+String(tot).padStart(3,'0');
+    $('#rdBar').style.transform=`scaleX(${cur/(tot-1)})`;
+    const pi=st.single?st.i:2*st.s; let ci=-1; st.chap.forEach((c,k)=>{if(pi>=c[2]-1)ci=k});
+    $('#rdToc').querySelectorAll('button').forEach((x,k)=>x.classList.toggle('on',k===ci));
+  }
+  function leaf(side,front,back){
+    const l=document.createElement('div');l.className='leaf '+side;
+    l.innerHTML=`<div class="fa rd-pg">${front}<i class="shd"></i></div><div class="fb rd-pg">${back}<i class="shd"></i></div>`;
+    book.appendChild(l);return l;
+  }
+  function anim(l,from,to,done){
+    const D=reduce||!G?0:.95, fa=l.querySelector('.fa .shd'), fb=l.querySelector('.fb .shd');
+    if(!D){done();l.remove();return}
+    gsap.set(l,{rotateY:from});
+    gsap.to(l,{rotateY:to,duration:D,ease:'power2.inOut',onComplete:()=>{done();l.remove();st.busy=false}});
+    gsap.fromTo(fa,{opacity:0},{opacity:.45,duration:D,ease:'power1.in'});
+    gsap.fromTo(fb,{opacity:.45},{opacity:0,duration:D,ease:'power1.out'});
+  }
+  function next(){
+    if(st.busy)return;
+    if(st.single){if(st.i>=N()-1)return;st.busy=true;const f=pageHTML(st.i);fill(Rp,st.i+1);const l=leaf('sl',f,'');anim(l,0,-180,()=>{st.i++;show()});return}
+    if(2*st.s+1>N()-1)return; st.busy=true;
+    const f=pageHTML(2*st.s),b=pageHTML(2*st.s+1); fill(Rp,2*st.s+2);
+    if(st.s===0)book.classList.remove('closed');
+    const l=leaf('rt'+(st.pages[2*st.s].t==='cover'?' cvl':''),f,b); anim(l,0,-180,()=>{st.s++;show()});
+  }
+  function prev(){
+    if(st.busy)return;
+    if(st.single){if(st.i<=0)return;st.busy=true;const l=leaf('sl',pageHTML(st.i-1),'');anim(l,-180,0,()=>{st.i--;show()});return}
+    if(st.s===0)return; st.busy=true;
+    const f=pageHTML(2*st.s-1),b=pageHTML(2*st.s-2); fill(Lp,2*st.s-3);
+    if(st.s===1)book.classList.add('closed');
+    const l=leaf('lt'+(st.s===1?' cvl':''),f,b); anim(l,0,180,()=>{st.s--;show()});
+  }
+  function jump(i){if(st.single)st.i=i;else st.s=Math.floor((i+1)/2);show()}
+  st.next=next;st.prev=prev;
+  $('#rdNext').onclick=next;$('#rdPrev').onclick=prev;
+  Rp.addEventListener('click',()=>st.single?next():next());
+  Lp.addEventListener('click',prev);
+  let tx0=null;const stg=$('#rdStage');
+  stg.addEventListener('touchstart',e=>{tx0=e.touches[0].clientX},{passive:true});
+  stg.addEventListener('touchend',e=>{if(tx0==null)return;const dx=e.changedTouches[0].clientX-tx0;tx0=null;if(Math.abs(dx)>40)(dx<0?next:prev)()});
+  new IntersectionObserver(([e])=>st.inView=e.isIntersecting,{threshold:.35}).observe(root);
+  function build(){const frac=st.pages.length?(st.single?st.i:2*st.s)/st.pages.length:0;size();paginate();const i=Math.round(frac*st.pages.length);if(st.single)st.i=Math.min(i,N()-1);else st.s=Math.min(Math.floor((i+1)/2),Math.floor(N()/2));show()}
+  build();
+  if(document.fonts&&!(initReader._f||{})[root.dataset.b]){const txt=BOOK.map(x=>x[1]).join('');document.fonts.load('400 16px "Noto Serif SC"',txt).then(()=>document.fonts.load('900 16px "Noto Serif SC"',BK.zh+BOOK.filter(x=>x[0]===1).map(x=>x[1]).join(''))).then(()=>{(initReader._f=initReader._f||{})[root.dataset.b]=1;if(RD===st)build()})}
+  let rt;st.onResize=()=>{clearTimeout(rt);rt=setTimeout(()=>{if(RD===st)build()},250)};
+}
+addEventListener('resize',()=>RD&&RD.onResize&&RD.onResize());
+addEventListener('keydown',e=>{if(!RD||!RD.inView||!lb.hidden||!BOOKS[current])return;if(e.key==='ArrowRight'){e.preventDefault();RD.next()}if(e.key==='ArrowLeft'){e.preventDefault();RD.prev()}});
+function enterAnim(){if(!G||reduce)return;if(dTitleEl)rollAll(dTitleEl,.045,.05);
+  gsap.from(detail.querySelectorAll('.d-intro p, .d-intro .terms>span, .nv-r>*, .nv-l .shell'),{y:40,opacity:0,stagger:.06,duration:1,ease:'expo.out',delay:.25})}
+let lenis=null;
+function jump(y){if(lenis)lenis.scrollTo(y,{immediate:true,force:true});scrollTo(0,y)}
+const wipe=$('#wipe');
+function route(first){
+  const id=location.hash.slice(1), target=ROUTES[id]?id:'home';
+  if(target==='home'&&current==='home'&&!first&&pendingAnchor==null) return;
+  const swap=()=>{
+    if(target==='home'){detail.hidden=true;detail.innerHTML='';dTitleEl=null;home.hidden=false;current='home';sizeAll();
+      const anc=pendingAnchor||(document.getElementById(id)?id:null);pendingAnchor=null;const el=anc&&anc!=='home'?document.getElementById(anc):null;
+      jump(el?(anc==='top'?0:el.getBoundingClientRect().top+scrollY-70):homeScroll);
+    } else {if(current==='home')homeScroll=scrollY;current=target;renderDetail(target);home.hidden=true;detail.hidden=false;jump(0)}
+  };
+  if(first||!G||reduce){swap();if(target!=='home')enterAnim();return}
+  const label=target==='home'?'ZXQ':(HOB.find(h=>h.id===target)||{en:target==='gallery'?'Gallery':target==='contact'?'Hello':'Novel'}).en;
+  $('#wipeT').innerHTML=charsHTML(label.toUpperCase()); $('#wipeS').textContent='#'+(target==='home'?'ZXQ':target).toUpperCase();
+  gsap.timeline()
+    .set(wipe,{visibility:'visible',clipPath:'inset(100% 0 0 0)'})
+    .to(wipe,{clipPath:'inset(0% 0 0 0)',duration:.7,ease:'expo.inOut'})
+    .add(()=>rollAll($('#wipeT'),.04),'-=.45')
+    .add(swap,'+=.45')
+    .to(wipe,{clipPath:'inset(0 0 100% 0)',duration:.8,ease:'expo.inOut'})
+    .set(wipe,{visibility:'hidden'})
+    .add(()=>{if(target!=='home')enterAnim()},'-=.5');
+}
+addEventListener('hashchange',()=>route(false));
+
+const lb=$('#lb'); let lbList=[], lbI=0;
+function showLB(){const k=lbList[lbI],d=PH[k];$('#lbImg').src='assets/'+k+'.jpg';$('#lbImg').alt=L([d[0],d[1]]);$('#lbCap').textContent=L([d[0],d[1]]);$('#lbKey').textContent=String(lbI+1).padStart(2,'0')+' / '+String(lbList.length).padStart(2,'0');
+  if(G&&!reduce) gsap.fromTo('#lbImg',{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0 0 0% 0)',duration:.8,ease:'expo.inOut'})}
+function openLB(list,k){lbList=list;lbI=Math.max(0,list.indexOf(k));lb.hidden=false;lenis&&lenis.stop();showLB();$('#lbClose').focus()}
+function closeLB(){lb.hidden=true;lenis&&lenis.start()}
+$('#lbClose').onclick=closeLB;$('#lbPrev').onclick=()=>{lbI=(lbI-1+lbList.length)%lbList.length;showLB()};$('#lbNext').onclick=()=>{lbI=(lbI+1)%lbList.length;showLB()};
+addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')closeLB();if(e.key==='ArrowRight')$('#lbNext').click();if(e.key==='ArrowLeft')$('#lbPrev').click()});
+
+/* ================= scroll + loop ================= */
+if(!reduce&&window.Lenis){lenis=new Lenis({lerp:.085});(function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(performance.now())}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);
+  if(ROUTES[id])return;
+  if(current!=='home'){pendingAnchor=id||'top';return}
+  e.preventDefault(); const tg=id===''||id==='top'?0:document.getElementById(id);
+  if(tg!==null){const y=tg===0?0:tg.getBoundingClientRect().top+scrollY-70; lenis?lenis.scrollTo(y,{duration:1.8,easing:t=>1-Math.pow(1-t,4)}):scrollTo({top:y,behavior:'smooth'})}});
+let lastY=scrollY, vs=0;
+const inView=el=>{const r=el.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0};
+function loop(now){
+  const t=now/1000, y=scrollY, v=lenis?lenis.velocity:(y-lastY); lastY=y; vs+=(v-vs)*.15;
+  if(current==='home'){
+    if(W.vis) drawWaves(t);
+    if(R.vis) drawRoom();
+    if(B.vis) drawGrid(B,lens.works,.35,64);
+    if(inView($('#frames'))) sceneUpdate();
+    const ab=$('#about').getBoundingClientRect(); if(ab.top<innerHeight&&ab.bottom>0) $('#col').style.transform=`translate3d(0,${ab.top*-.06}px,0)`;
+  } else if(dTitleEl&&!reduce){dTitleEl.style.transform=`scaleY(${Math.max(.3,1-scrollY/900).toFixed(3)})`}
+  requestAnimationFrame(loop);
+}
+
+/* ================= boot ================= */
+buildHero(); buildScene(); applyLang(false); readColors(); tiltCovers(document);
+$('#wTitle').innerHTML=charsHTML('WORKS'); hoverRoll($('#wTitle'));
+$('#ctTitle').innerHTML=charsHTML('SAY HELLO'); hoverRoll($('#ctTitle'));
+$('#catTitle').innerHTML=charsHTML('KABU'); hoverRoll($('#catTitle'));
+function boot(){
+  sizeAll(); addEventListener('resize',sizeAll);
+  route(true);
+  requestAnimationFrame(loop);
+  if(G&&!reduce){
+    gsap.from('.hd>*',{yPercent:-100,opacity:0,stagger:.05,duration:1,ease:'expo.out'});
+    gsap.to(intro,{p:1,duration:2.4,ease:'expo.inOut',delay:.15});gsap.to(intro,{z:1,duration:2.8,ease:'power3.inOut',delay:1.2});
+    rollAll(HT,.06,.5);
+    const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){io.unobserve(en.target);rollAll(en.target,.08)}}),{threshold:.3});
+    io.observe($('#wTitle')); io.observe($('#ctTitle')); io.observe($('#catTitle'));
+  } else {intro.p=1;intro.z=1}
+}
+(document.fonts?document.fonts.ready:Promise.resolve()).then(boot);
+})();
+</script>
+
+</body>
+</html>
